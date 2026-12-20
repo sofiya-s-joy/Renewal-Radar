@@ -1,0 +1,401 @@
+Retention_Action_ID,Customer_ID,Subscription_ID,Identified_Customer_Concern,Recommended_Action,Action_Priority,Assigned_Owner,Department,Action_Due_Date,Action_Status,Completion_Date,Action_Outcome
+ACT0001,CUST0341,,Low customer engagement,Schedule a customer success review,Critical,Rohan Gupta,Sales,2026-01-28,In Progress,,
+ACT0002,CUST0097,,Low feature adoption,Conduct a customer satisfaction follow-up,Critical,Meera Joshi,Customer Success,2026-10-12,In Progress,,
+ACT0003,CUST0328,SUB0484,Billing concerns,Schedule a customer success review,Medium,Sneha Iyer,Sales,2026-11-11,Planned,,
+ACT0004,CUST0357,,Upcoming subscription renewal,Arrange an account health assessment,High,Meera Joshi,Sales,2025-03-05,Planned,,
+ACT0005,CUST0276,,Low feature adoption,Conduct a technical issue review,Critical,Arjun Patel,Customer Success,2026-03-10,Completed,2026-09-17,Renewal discussion initiated
+ACT0006,CUST0117,SUB0155,Unresolved customer complaints,Arrange an account health assessment,Critical,Meera Joshi,Sales,2025-08-03,Planned,,
+ACT0007,CUST0056,,Frequent technical support requests,Schedule a renewal discussion,Medium,Rahul Mehta,Sales,2025-09-25,In Progress,,
+ACT0008,CUST0355,SUB0549,Negative customer feedback,Arrange product training session,High,Priya Nair,Account Management,2025-12-22,In Progress,,
+ACT0009,CUST0092,SUB0456,Upcoming subscription renewal,Conduct a technical issue review,High,Rohan Gupta,Account Management,2025-08-01,In Progress,,
+ACT0010,CUST0103,SUB0205,Upcoming subscription renewal,Schedule a customer success review,Medium,Rahul Mehta,Customer Success,2025-07-30,Planned,,
+ACT0011,CUST0023,,Upcoming subscription renewal,Provide product adoption guidance,Low,Ananya Rao,Technical Support,2026-10-09,Completed,2026-11-27,Product training completed
+ACT0012,CUST0144,SUB0529,Billing concerns,Schedule a renewal discussion,Medium,Ananya Rao,Sales,2026-10-28,Cancelled,,Action cancelled
+ACT0013,CUST0204,SUB0332,Declining product usage,Conduct a technical issue review,Medium,Sneha Iyer,Technical Support,2026-08-30,Completed,2026-11-22,Issue escalated for further review
+ACT0014,CUST0049,SUB0007,Low customer engagement,Arrange product training session,High,Kavya Menon,Technical Support,2026-11-26,Completed,2026-12-19,Product training completed
+ACT0015,CUST0333,SUB0498,Upcoming subscription renewal,Arrange an account health assessment,High,Rahul Mehta,Account Management,2025-02-14,In Progress,,
+ACT0016,CUST0027,SUB0358,Negative customer feedback,Conduct a technical issue review,Medium,Rahul Mehta,Sales,2025-12-08,In Progress,,
+ACT0017,CUST0019,,Billing concerns,Arrange product training session,High,Priya Nair,Technical Support,2025-08-31,Planned,,
+ACT0018,CUST0314,SUB0509,Negative customer feedback,Arrange an account health assessment,High,Rahul Mehta,Technical Support,2026-11-03,Completed,2026-12-11,Product training completed
+ACT0019,CUST0138,SUB0126,Unresolved customer complaints,Schedule a renewal discussion,Low,Sneha Iyer,Sales,2026-01-19,In Progress,,
+ACT0020,CUST0487,SUB0186,Upcoming subscription renewal,Schedule a renewal discussion,High,Meera Joshi,Account Management,2026-08-28,Completed,2026-11-03,Product training completed
+ACT0021,CUST0153,,Low customer engagement,Conduct a customer satisfaction follow-up,Critical,Ananya Rao,Technical Support,2026-08-17,Completed,2026-08-22,Customer follow-up completed
+ACT0022,CUST0465,,Frequent technical support requests,Escalate unresolved customer concerns,Critical,Arjun Patel,Customer Success,2026-10-01,Cancelled,,Action cancelled
+ACT0023,CUST0296,,Low customer engagement,Schedule a customer success review,Low,Priya Nair,Account Management,2025-11-08,In Progress,,
+ACT0024,CUST0414,,Low customer engagement,Schedule a customer success review,High,Arjun Patel,Sales,2026-02-27,Completed,2026-09-15,Customer follow-up completed
+ACT0025,CUST0274,,Frequent technical support requests,Provide product adoption guidance,Critical,Rahul Mehta,Customer Success,2025-05-17,Planned,,
+ACT0026,CUST0130,SUB0239,Declining product usage,Escalate unresolved customer concerns,Critical,Meera Joshi,Account Management,2025-09-02,Completed,2026-06-22,Customer concern addressed
+ACT0027,CUST0430,SUB0455,Low feature adoption,Arrange product training session,Critical,Vikram Singh,Technical Support,2025-09-05,In Progress,,
+ACT0028,CUST0427,SUB0469,Frequent technical support requests,Schedule a renewal discussion,Critical,Rahul Mehta,Account Management,2025-04-22,Planned,,
+ACT0029,CUST0348,,Frequent technical support requests,Provide product adoption guidance,Low,Sneha Iyer,Sales,2025-10-04,Planned,,
+ACT0030,CUST0070,SUB0050,Frequent technical support requests,Schedule a renewal discussion,Medium,Rahul Mehta,Customer Success,2025-10-22,Planned,,
+ACT0031,CUST0008,SUB0359,Frequent technical support requests,Provide product adoption guidance,Medium,Ananya Rao,Sales,2026-04-04,Completed,2026-06-30,Renewal discussion initiated
+ACT0032,CUST0032,SUB0421,Frequent technical support requests,Arrange an account health assessment,Low,Arjun Patel,Customer Success,2025-08-27,In Progress,,
+ACT0033,CUST0326,,Negative customer feedback,Escalate unresolved customer concerns,Critical,Vikram Singh,Customer Success,2025-07-08,Completed,2026-04-15,Issue escalated for further review
+ACT0034,CUST0461,SUB0547,Unresolved customer complaints,Escalate unresolved customer concerns,Critical,Priya Nair,Sales,2026-08-17,Cancelled,,Action cancelled
+ACT0035,CUST0002,SUB0034,Unresolved customer complaints,Escalate unresolved customer concerns,Critical,Aarav Sharma,Technical Support,2025-02-10,Completed,2026-03-18,Product training completed
+ACT0036,CUST0249,,Frequent technical support requests,Escalate unresolved customer concerns,Low,Priya Nair,Account Management,2025-12-09,In Progress,,
+ACT0037,CUST0382,,Frequent technical support requests,Provide product adoption guidance,Medium,Sneha Iyer,Account Management,2026-03-16,Planned,,
+ACT0038,CUST0363,SUB0546,Upcoming subscription renewal,Schedule a renewal discussion,Medium,Rohan Gupta,Technical Support,2026-07-11,Completed,2026-08-26,Additional monitoring required
+ACT0039,CUST0033,SUB0371,Frequent technical support requests,Schedule a renewal discussion,Medium,Ananya Rao,Customer Success,2025-06-19,Planned,,
+ACT0040,CUST0101,SUB0191,Declining product usage,Escalate unresolved customer concerns,Medium,Rahul Mehta,Account Management,2025-06-17,Planned,,
+ACT0041,CUST0349,,Upcoming subscription renewal,Arrange product training session,High,Rahul Mehta,Sales,2025-02-13,Completed,2025-05-22,Customer follow-up completed
+ACT0042,CUST0174,,Upcoming subscription renewal,Arrange an account health assessment,Medium,Arjun Patel,Account Management,2026-08-28,Cancelled,,Action cancelled
+ACT0043,CUST0346,,Upcoming subscription renewal,Escalate unresolved customer concerns,Medium,Rahul Mehta,Technical Support,2026-08-13,Completed,2026-11-10,Customer concern addressed
+ACT0044,CUST0101,SUB0191,Unresolved customer complaints,Arrange an account health assessment,High,Rohan Gupta,Technical Support,2025-04-26,In Progress,,
+ACT0045,CUST0107,SUB0465,Declining product usage,Arrange an account health assessment,High,Ananya Rao,Customer Success,2026-10-02,Planned,,
+ACT0046,CUST0297,SUB0527,Low customer engagement,Schedule a customer success review,High,Rohan Gupta,Technical Support,2026-07-29,In Progress,,
+ACT0047,CUST0177,,Unresolved customer complaints,Schedule a customer success review,Critical,Aarav Sharma,Account Management,2025-05-13,Planned,,
+ACT0048,CUST0003,SUB0214,Billing concerns,Conduct a customer satisfaction follow-up,Critical,Vikram Singh,Account Management,2026-09-10,Completed,2026-11-13,Customer follow-up completed
+ACT0049,CUST0369,SUB0265,Unresolved customer complaints,Arrange an account health assessment,Medium,Arjun Patel,Sales,2026-09-27,Planned,,
+ACT0050,CUST0022,SUB0539,Declining product usage,Conduct a technical issue review,Medium,Sneha Iyer,Technical Support,2026-11-12,Completed,2026-12-11,Additional monitoring required
+ACT0051,CUST0347,SUB0590,Low customer engagement,Escalate unresolved customer concerns,Low,Rahul Mehta,Sales,2025-04-24,Completed,2025-06-26,Customer follow-up completed
+ACT0052,CUST0037,SUB0589,Declining product usage,Provide product adoption guidance,Critical,Aarav Sharma,Sales,2026-04-02,In Progress,,
+ACT0053,CUST0292,,Billing concerns,Provide product adoption guidance,Critical,Rahul Mehta,Sales,2025-02-06,Planned,,
+ACT0054,CUST0432,,Low customer engagement,Provide product adoption guidance,Medium,Ananya Rao,Technical Support,2025-06-09,Planned,,
+ACT0055,CUST0209,,Declining product usage,Schedule a renewal discussion,High,Kavya Menon,Customer Success,2025-08-14,In Progress,,
+ACT0056,CUST0177,,Low feature adoption,Arrange an account health assessment,High,Arjun Patel,Technical Support,2025-07-14,Completed,2025-08-27,Renewal discussion initiated
+ACT0057,CUST0334,,Frequent technical support requests,Conduct a technical issue review,High,Sneha Iyer,Technical Support,2025-09-04,Completed,2025-10-13,Additional monitoring required
+ACT0058,CUST0378,,Negative customer feedback,Schedule a customer success review,Critical,Arjun Patel,Account Management,2025-10-10,Completed,2026-03-03,Issue escalated for further review
+ACT0059,CUST0334,SUB0540,Billing concerns,Schedule a renewal discussion,High,Aarav Sharma,Account Management,2025-10-16,Planned,,
+ACT0060,CUST0338,SUB0452,Frequent technical support requests,Provide product adoption guidance,Low,Vikram Singh,Customer Success,2025-02-10,Completed,2025-03-19,Customer concern addressed
+ACT0061,CUST0191,SUB0123,Negative customer feedback,Provide product adoption guidance,Medium,Meera Joshi,Customer Success,2025-04-18,Planned,,
+ACT0062,CUST0014,,Frequent technical support requests,Schedule a renewal discussion,Low,Priya Nair,Sales,2025-02-25,Completed,2025-04-29,Issue escalated for further review
+ACT0063,CUST0470,SUB0059,Billing concerns,Provide product adoption guidance,High,Aarav Sharma,Sales,2026-08-06,Completed,2026-08-10,Additional monitoring required
+ACT0064,CUST0044,SUB0046,Unresolved customer complaints,Arrange product training session,Critical,Aarav Sharma,Sales,2025-02-11,Completed,2025-11-19,Additional monitoring required
+ACT0065,CUST0190,,Negative customer feedback,Arrange an account health assessment,Medium,Aarav Sharma,Account Management,2025-04-01,In Progress,,
+ACT0066,CUST0213,SUB0576,Upcoming subscription renewal,Schedule a renewal discussion,Critical,Sneha Iyer,Customer Success,2026-01-02,Completed,2026-05-18,Customer concern addressed
+ACT0067,CUST0171,SUB0468,Declining product usage,Conduct a technical issue review,Low,Priya Nair,Sales,2025-09-30,Completed,2026-05-22,Issue escalated for further review
+ACT0068,CUST0399,SUB0163,Low feature adoption,Arrange product training session,Low,Priya Nair,Account Management,2025-04-18,Cancelled,,Action cancelled
+ACT0069,CUST0090,,Low customer engagement,Schedule a renewal discussion,Critical,Vikram Singh,Customer Success,2025-04-09,In Progress,,
+ACT0070,CUST0019,SUB0526,Low customer engagement,Arrange an account health assessment,High,Ananya Rao,Customer Success,2025-01-11,Completed,2026-06-05,Product training completed
+ACT0071,CUST0435,,Low feature adoption,Conduct a technical issue review,Critical,Rahul Mehta,Customer Success,2025-07-24,In Progress,,
+ACT0072,CUST0225,SUB0170,Upcoming subscription renewal,Schedule a customer success review,High,Rohan Gupta,Account Management,2025-11-25,Completed,2026-12-12,Product training completed
+ACT0073,CUST0369,SUB0565,Unresolved customer complaints,Escalate unresolved customer concerns,Critical,Aarav Sharma,Customer Success,2026-11-22,Completed,2026-12-02,Product training completed
+ACT0074,CUST0345,SUB0543,Upcoming subscription renewal,Schedule a customer success review,Low,Aarav Sharma,Customer Success,2026-08-28,Cancelled,,Action cancelled
+ACT0075,CUST0085,,Frequent technical support requests,Conduct a technical issue review,Critical,Rohan Gupta,Account Management,2025-04-24,Cancelled,,Action cancelled
+ACT0076,CUST0440,,Frequent technical support requests,Arrange an account health assessment,Low,Vikram Singh,Technical Support,2025-12-10,Completed,2026-04-20,Renewal discussion initiated
+ACT0077,CUST0153,,Upcoming subscription renewal,Conduct a technical issue review,Low,Kavya Menon,Technical Support,2025-06-02,In Progress,,
+ACT0078,CUST0273,,Upcoming subscription renewal,Arrange product training session,Critical,Priya Nair,Customer Success,2026-10-03,Completed,2026-11-22,Issue escalated for further review
+ACT0079,CUST0172,SUB0396,Unresolved customer complaints,Schedule a customer success review,Medium,Arjun Patel,Account Management,2026-12-17,Completed,2026-12-18,Customer follow-up completed
+ACT0080,CUST0242,SUB0489,Low feature adoption,Schedule a customer success review,Critical,Kavya Menon,Customer Success,2026-04-12,In Progress,,
+ACT0081,CUST0262,SUB0446,Low customer engagement,Arrange product training session,High,Ananya Rao,Technical Support,2025-02-25,Completed,2025-10-11,Additional monitoring required
+ACT0082,CUST0381,,Frequent technical support requests,Schedule a renewal discussion,High,Arjun Patel,Account Management,2026-04-11,Completed,2026-04-25,Renewal discussion initiated
+ACT0083,CUST0043,SUB0528,Frequent technical support requests,Arrange an account health assessment,Medium,Priya Nair,Technical Support,2025-01-17,Planned,,
+ACT0084,CUST0196,SUB0066,Billing concerns,Arrange product training session,Low,Priya Nair,Customer Success,2026-11-30,Completed,2026-12-13,Renewal discussion initiated
+ACT0085,CUST0284,SUB0200,Negative customer feedback,Escalate unresolved customer concerns,Low,Kavya Menon,Technical Support,2026-08-05,Planned,,
+ACT0086,CUST0388,,Low customer engagement,Schedule a customer success review,Critical,Arjun Patel,Account Management,2025-08-23,Completed,2025-12-06,Product training completed
+ACT0087,CUST0360,SUB0226,Declining product usage,Schedule a customer success review,Critical,Aarav Sharma,Sales,2025-01-09,Completed,2025-12-23,Customer follow-up completed
+ACT0088,CUST0426,,Billing concerns,Conduct a technical issue review,Low,Sneha Iyer,Customer Success,2026-07-16,Planned,,
+ACT0089,CUST0355,SUB0549,Low feature adoption,Provide product adoption guidance,High,Priya Nair,Technical Support,2026-01-15,Completed,2026-06-15,Customer follow-up completed
+ACT0090,CUST0134,SUB0297,Frequent technical support requests,Schedule a customer success review,Critical,Kavya Menon,Account Management,2025-02-19,In Progress,,
+ACT0091,CUST0048,SUB0060,Negative customer feedback,Provide product adoption guidance,High,Meera Joshi,Customer Success,2026-09-18,Completed,2026-10-14,Issue escalated for further review
+ACT0092,CUST0122,SUB0044,Low feature adoption,Arrange product training session,Critical,Kavya Menon,Account Management,2026-03-30,In Progress,,
+ACT0093,CUST0225,SUB0170,Negative customer feedback,Arrange an account health assessment,Low,Ananya Rao,Customer Success,2025-10-13,Planned,,
+ACT0094,CUST0171,SUB0468,Unresolved customer complaints,Escalate unresolved customer concerns,Medium,Aarav Sharma,Technical Support,2025-07-01,Completed,2025-08-23,Additional monitoring required
+ACT0095,CUST0485,,Billing concerns,Conduct a customer satisfaction follow-up,Medium,Sneha Iyer,Account Management,2026-03-11,In Progress,,
+ACT0096,CUST0242,,Low customer engagement,Schedule a renewal discussion,Medium,Vikram Singh,Account Management,2025-11-29,Cancelled,,Action cancelled
+ACT0097,CUST0146,SUB0389,Negative customer feedback,Schedule a customer success review,Critical,Aarav Sharma,Technical Support,2025-01-02,Completed,2025-06-25,Customer concern addressed
+ACT0098,CUST0253,,Frequent technical support requests,Schedule a customer success review,Low,Rohan Gupta,Technical Support,2025-04-29,Planned,,
+ACT0099,CUST0434,,Declining product usage,Conduct a customer satisfaction follow-up,Low,Sneha Iyer,Account Management,2026-02-19,Planned,,
+ACT0100,CUST0361,,Declining product usage,Conduct a customer satisfaction follow-up,High,Arjun Patel,Sales,2025-04-27,Completed,2026-06-09,Customer concern addressed
+ACT0101,CUST0160,,Upcoming subscription renewal,Escalate unresolved customer concerns,Low,Priya Nair,Account Management,2025-10-15,Planned,,
+ACT0102,CUST0491,,Negative customer feedback,Conduct a customer satisfaction follow-up,Medium,Rahul Mehta,Account Management,2026-12-08,Planned,,
+ACT0103,CUST0054,,Billing concerns,Schedule a customer success review,High,Rahul Mehta,Sales,2026-10-26,Completed,2026-10-28,Product training completed
+ACT0104,CUST0436,SUB0238,Low feature adoption,Arrange an account health assessment,High,Arjun Patel,Account Management,2026-08-22,Planned,,
+ACT0105,CUST0463,,Low customer engagement,Schedule a renewal discussion,Medium,Meera Joshi,Customer Success,2025-07-16,Completed,2026-10-19,Customer follow-up completed
+ACT0106,CUST0273,SUB0346,Low feature adoption,Provide product adoption guidance,High,Vikram Singh,Sales,2026-07-24,In Progress,,
+ACT0107,CUST0115,SUB0261,Declining product usage,Schedule a customer success review,Critical,Rohan Gupta,Sales,2025-08-26,In Progress,,
+ACT0108,CUST0225,SUB0170,Unresolved customer complaints,Arrange product training session,High,Rohan Gupta,Technical Support,2026-03-30,In Progress,,
+ACT0109,CUST0335,SUB0568,Frequent technical support requests,Conduct a customer satisfaction follow-up,Low,Rohan Gupta,Sales,2025-01-14,Planned,,
+ACT0110,CUST0081,SUB0385,Low feature adoption,Conduct a technical issue review,Critical,Priya Nair,Account Management,2026-11-06,Planned,,
+ACT0111,CUST0252,SUB0348,Billing concerns,Escalate unresolved customer concerns,Critical,Sneha Iyer,Account Management,2025-02-15,Planned,,
+ACT0112,CUST0258,SUB0067,Frequent technical support requests,Schedule a renewal discussion,Medium,Rohan Gupta,Sales,2026-01-14,Completed,2026-07-17,Renewal discussion initiated
+ACT0113,CUST0129,SUB0587,Unresolved customer complaints,Escalate unresolved customer concerns,High,Ananya Rao,Technical Support,2025-10-29,Completed,2025-11-07,Additional monitoring required
+ACT0114,CUST0383,,Upcoming subscription renewal,Provide product adoption guidance,Critical,Meera Joshi,Account Management,2026-09-10,Completed,2026-11-15,Customer concern addressed
+ACT0115,CUST0023,SUB0408,Unresolved customer complaints,Arrange product training session,High,Sneha Iyer,Technical Support,2025-08-19,Planned,,
+ACT0116,CUST0012,SUB0411,Upcoming subscription renewal,Conduct a customer satisfaction follow-up,Low,Rohan Gupta,Account Management,2026-09-25,Planned,,
+ACT0117,CUST0484,SUB0415,Unresolved customer complaints,Provide product adoption guidance,Low,Sneha Iyer,Customer Success,2026-06-12,Completed,2026-11-22,Product training completed
+ACT0118,CUST0092,SUB0382,Low feature adoption,Schedule a renewal discussion,High,Ananya Rao,Account Management,2025-12-22,In Progress,,
+ACT0119,CUST0287,SUB0366,Low customer engagement,Schedule a customer success review,Critical,Kavya Menon,Sales,2025-11-11,Planned,,
+ACT0120,CUST0114,SUB0310,Declining product usage,Conduct a customer satisfaction follow-up,Low,Rohan Gupta,Account Management,2025-07-24,Completed,2025-09-22,Additional monitoring required
+ACT0121,CUST0229,SUB0507,Low customer engagement,Schedule a renewal discussion,High,Sneha Iyer,Account Management,2025-01-01,Planned,,
+ACT0122,CUST0408,,Unresolved customer complaints,Schedule a renewal discussion,Critical,Arjun Patel,Customer Success,2025-03-03,Completed,2026-04-08,Issue escalated for further review
+ACT0123,CUST0138,SUB0126,Low customer engagement,Arrange product training session,Critical,Arjun Patel,Technical Support,2025-10-15,Planned,,
+ACT0124,CUST0077,,Frequent technical support requests,Provide product adoption guidance,Critical,Ananya Rao,Account Management,2026-03-02,Completed,2026-07-20,Renewal discussion initiated
+ACT0125,CUST0155,SUB0232,Negative customer feedback,Arrange an account health assessment,Critical,Kavya Menon,Account Management,2026-06-25,Planned,,
+ACT0126,CUST0104,SUB0210,Low feature adoption,Conduct a customer satisfaction follow-up,Low,Vikram Singh,Customer Success,2025-09-24,Completed,2026-04-12,Customer concern addressed
+ACT0127,CUST0305,,Frequent technical support requests,Arrange an account health assessment,Low,Arjun Patel,Technical Support,2025-03-03,Planned,,
+ACT0128,CUST0464,,Negative customer feedback,Schedule a renewal discussion,High,Rohan Gupta,Account Management,2026-09-07,Completed,2026-10-31,Product training completed
+ACT0129,CUST0245,SUB0278,Upcoming subscription renewal,Conduct a customer satisfaction follow-up,High,Priya Nair,Sales,2025-01-01,Planned,,
+ACT0130,CUST0177,,Declining product usage,Conduct a technical issue review,Medium,Rohan Gupta,Technical Support,2026-04-08,In Progress,,
+ACT0131,CUST0215,SUB0197,Unresolved customer complaints,Escalate unresolved customer concerns,Critical,Kavya Menon,Sales,2025-12-17,Planned,,
+ACT0132,CUST0199,SUB0209,Unresolved customer complaints,Provide product adoption guidance,High,Meera Joshi,Technical Support,2025-12-16,Completed,2026-04-27,Customer concern addressed
+ACT0133,CUST0310,SUB0461,Upcoming subscription renewal,Conduct a technical issue review,High,Rahul Mehta,Customer Success,2025-08-31,In Progress,,
+ACT0134,CUST0439,,Upcoming subscription renewal,Conduct a customer satisfaction follow-up,Critical,Arjun Patel,Sales,2025-02-04,In Progress,,
+ACT0135,CUST0259,,Low feature adoption,Conduct a customer satisfaction follow-up,Medium,Arjun Patel,Technical Support,2026-09-17,Completed,2026-12-16,Customer concern addressed
+ACT0136,CUST0428,,Frequent technical support requests,Conduct a customer satisfaction follow-up,High,Priya Nair,Sales,2025-09-03,Completed,2026-02-19,Additional monitoring required
+ACT0137,CUST0394,,Unresolved customer complaints,Schedule a customer success review,Medium,Rahul Mehta,Account Management,2025-10-05,Completed,2026-09-02,Customer follow-up completed
+ACT0138,CUST0461,SUB0547,Declining product usage,Conduct a technical issue review,High,Meera Joshi,Sales,2025-10-04,Completed,2026-01-02,Customer follow-up completed
+ACT0139,CUST0420,,Billing concerns,Schedule a customer success review,Low,Rohan Gupta,Account Management,2025-11-05,Completed,2026-07-26,Renewal discussion initiated
+ACT0140,CUST0206,SUB0560,Negative customer feedback,Conduct a customer satisfaction follow-up,Medium,Priya Nair,Customer Success,2026-05-15,Planned,,
+ACT0141,CUST0180,SUB0496,Low customer engagement,Escalate unresolved customer concerns,Medium,Priya Nair,Account Management,2026-05-07,Completed,2026-09-21,Customer concern addressed
+ACT0142,CUST0081,SUB0385,Low feature adoption,Schedule a renewal discussion,Medium,Rohan Gupta,Account Management,2026-01-23,Cancelled,,Action cancelled
+ACT0143,CUST0102,,Low feature adoption,Escalate unresolved customer concerns,Low,Arjun Patel,Account Management,2026-12-17,Completed,2026-12-18,Customer concern addressed
+ACT0144,CUST0444,SUB0511,Billing concerns,Escalate unresolved customer concerns,Critical,Kavya Menon,Account Management,2025-06-23,In Progress,,
+ACT0145,CUST0089,,Upcoming subscription renewal,Conduct a customer satisfaction follow-up,Low,Meera Joshi,Technical Support,2026-05-30,Planned,,
+ACT0146,CUST0065,,Billing concerns,Conduct a customer satisfaction follow-up,Critical,Aarav Sharma,Account Management,2026-10-30,Cancelled,,Action cancelled
+ACT0147,CUST0053,SUB0207,Low customer engagement,Conduct a customer satisfaction follow-up,Low,Meera Joshi,Technical Support,2026-10-16,In Progress,,
+ACT0148,CUST0171,SUB0468,Frequent technical support requests,Schedule a customer success review,Medium,Aarav Sharma,Technical Support,2025-07-16,Cancelled,,Action cancelled
+ACT0149,CUST0150,,Low customer engagement,Provide product adoption guidance,Medium,Rahul Mehta,Sales,2026-03-29,Planned,,
+ACT0150,CUST0245,SUB0278,Frequent technical support requests,Arrange product training session,Low,Rohan Gupta,Customer Success,2025-12-21,Completed,2026-09-12,Product training completed
+ACT0151,CUST0424,,Declining product usage,Conduct a customer satisfaction follow-up,Low,Aarav Sharma,Account Management,2026-04-01,Planned,,
+ACT0152,CUST0234,SUB0438,Billing concerns,Provide product adoption guidance,Medium,Sneha Iyer,Technical Support,2025-04-30,Planned,,
+ACT0153,CUST0284,SUB0562,Declining product usage,Schedule a renewal discussion,High,Sneha Iyer,Technical Support,2025-06-15,In Progress,,
+ACT0154,CUST0125,,Frequent technical support requests,Arrange an account health assessment,Medium,Vikram Singh,Account Management,2025-04-01,Planned,,
+ACT0155,CUST0231,SUB0229,Negative customer feedback,Conduct a customer satisfaction follow-up,High,Aarav Sharma,Technical Support,2026-08-17,Completed,2026-11-02,Customer follow-up completed
+ACT0156,CUST0049,SUB0169,Frequent technical support requests,Arrange an account health assessment,Low,Rohan Gupta,Technical Support,2026-01-05,In Progress,,
+ACT0157,CUST0096,SUB0314,Billing concerns,Schedule a renewal discussion,Medium,Arjun Patel,Account Management,2025-12-04,In Progress,,
+ACT0158,CUST0316,SUB0494,Billing concerns,Provide product adoption guidance,Critical,Vikram Singh,Sales,2026-05-28,In Progress,,
+ACT0159,CUST0460,SUB0190,Unresolved customer complaints,Conduct a technical issue review,Low,Arjun Patel,Account Management,2026-11-09,In Progress,,
+ACT0160,CUST0390,SUB0256,Frequent technical support requests,Provide product adoption guidance,Low,Rahul Mehta,Technical Support,2026-01-22,Completed,2026-02-02,Customer follow-up completed
+ACT0161,CUST0388,,Unresolved customer complaints,Arrange an account health assessment,Medium,Aarav Sharma,Account Management,2025-09-30,In Progress,,
+ACT0162,CUST0309,,Negative customer feedback,Conduct a technical issue review,Medium,Priya Nair,Customer Success,2025-03-03,Completed,2025-10-01,Renewal discussion initiated
+ACT0163,CUST0071,,Unresolved customer complaints,Schedule a customer success review,Medium,Priya Nair,Sales,2026-06-08,Planned,,
+ACT0164,CUST0456,,Upcoming subscription renewal,Conduct a customer satisfaction follow-up,High,Arjun Patel,Customer Success,2026-09-29,In Progress,,
+ACT0165,CUST0223,SUB0148,Unresolved customer complaints,Schedule a customer success review,Critical,Vikram Singh,Customer Success,2026-06-10,Planned,,
+ACT0166,CUST0004,,Upcoming subscription renewal,Escalate unresolved customer concerns,High,Rohan Gupta,Customer Success,2026-11-30,Cancelled,,Action cancelled
+ACT0167,CUST0041,SUB0024,Unresolved customer complaints,Escalate unresolved customer concerns,Low,Aarav Sharma,Sales,2025-10-08,Planned,,
+ACT0168,CUST0253,,Low customer engagement,Provide product adoption guidance,Medium,Meera Joshi,Sales,2025-04-15,Completed,2025-08-03,Customer concern addressed
+ACT0169,CUST0318,,Negative customer feedback,Arrange product training session,Medium,Meera Joshi,Account Management,2026-08-15,Planned,,
+ACT0170,CUST0432,,Upcoming subscription renewal,Arrange product training session,Low,Kavya Menon,Account Management,2026-09-09,Completed,2026-10-09,Issue escalated for further review
+ACT0171,CUST0163,,Low customer engagement,Provide product adoption guidance,Medium,Rohan Gupta,Technical Support,2025-01-19,Cancelled,,Action cancelled
+ACT0172,CUST0403,SUB0558,Low feature adoption,Arrange an account health assessment,Low,Ananya Rao,Account Management,2026-03-07,Completed,2026-03-13,Customer concern addressed
+ACT0173,CUST0010,SUB0416,Unresolved customer complaints,Provide product adoption guidance,Medium,Meera Joshi,Account Management,2026-09-16,In Progress,,
+ACT0174,CUST0107,SUB0465,Low customer engagement,Schedule a renewal discussion,Critical,Sneha Iyer,Technical Support,2025-02-04,Cancelled,,Action cancelled
+ACT0175,CUST0412,,Low customer engagement,Escalate unresolved customer concerns,Low,Rahul Mehta,Sales,2026-01-03,Planned,,
+ACT0176,CUST0347,,Negative customer feedback,Schedule a customer success review,Low,Vikram Singh,Account Management,2025-11-04,Cancelled,,Action cancelled
+ACT0177,CUST0142,SUB0296,Low feature adoption,Escalate unresolved customer concerns,High,Meera Joshi,Technical Support,2025-12-31,Cancelled,,Action cancelled
+ACT0178,CUST0084,,Upcoming subscription renewal,Arrange product training session,Low,Priya Nair,Technical Support,2025-12-07,Completed,2026-10-29,Issue escalated for further review
+ACT0179,CUST0190,,Low feature adoption,Escalate unresolved customer concerns,Low,Arjun Patel,Account Management,2026-10-04,Planned,,
+ACT0180,CUST0226,,Low customer engagement,Escalate unresolved customer concerns,High,Rohan Gupta,Customer Success,2025-06-08,Planned,,
+ACT0181,CUST0134,SUB0297,Frequent technical support requests,Arrange an account health assessment,High,Rohan Gupta,Sales,2025-05-28,Completed,2025-06-30,Renewal discussion initiated
+ACT0182,CUST0248,,Unresolved customer complaints,Conduct a customer satisfaction follow-up,Medium,Aarav Sharma,Technical Support,2026-09-16,Completed,2026-11-24,Customer concern addressed
+ACT0183,CUST0232,,Billing concerns,Provide product adoption guidance,Low,Rohan Gupta,Sales,2025-06-07,Planned,,
+ACT0184,CUST0106,SUB0306,Low feature adoption,Schedule a renewal discussion,High,Vikram Singh,Customer Success,2026-06-17,In Progress,,
+ACT0185,CUST0371,,Declining product usage,Arrange product training session,Low,Rohan Gupta,Customer Success,2025-10-08,Planned,,
+ACT0186,CUST0125,,Declining product usage,Schedule a customer success review,Critical,Aarav Sharma,Sales,2025-03-18,In Progress,,
+ACT0187,CUST0264,,Frequent technical support requests,Schedule a renewal discussion,High,Vikram Singh,Customer Success,2026-11-04,Planned,,
+ACT0188,CUST0005,,Low customer engagement,Arrange an account health assessment,High,Ananya Rao,Account Management,2026-11-26,In Progress,,
+ACT0189,CUST0075,,Upcoming subscription renewal,Arrange product training session,High,Rahul Mehta,Account Management,2026-03-18,Planned,,
+ACT0190,CUST0032,SUB0378,Low customer engagement,Conduct a technical issue review,Medium,Meera Joshi,Sales,2026-11-09,Planned,,
+ACT0191,CUST0056,,Upcoming subscription renewal,Schedule a renewal discussion,Critical,Rahul Mehta,Sales,2025-04-23,Planned,,
+ACT0192,CUST0385,SUB0412,Billing concerns,Arrange product training session,High,Rahul Mehta,Customer Success,2025-05-19,Cancelled,,Action cancelled
+ACT0193,CUST0199,SUB0209,Declining product usage,Schedule a customer success review,High,Priya Nair,Customer Success,2026-06-13,Planned,,
+ACT0194,CUST0085,,Billing concerns,Conduct a customer satisfaction follow-up,Medium,Meera Joshi,Account Management,2026-12-14,Planned,,
+ACT0195,CUST0173,,Unresolved customer complaints,Conduct a technical issue review,Critical,Ananya Rao,Technical Support,2026-10-29,In Progress,,
+ACT0196,CUST0199,SUB0099,Billing concerns,Conduct a technical issue review,High,Rahul Mehta,Customer Success,2025-09-04,In Progress,,
+ACT0197,CUST0384,,Declining product usage,Arrange an account health assessment,Low,Meera Joshi,Sales,2025-11-18,Cancelled,,Action cancelled
+ACT0198,CUST0004,SUB0453,Unresolved customer complaints,Escalate unresolved customer concerns,Medium,Rahul Mehta,Sales,2026-06-22,Completed,2026-10-11,Renewal discussion initiated
+ACT0199,CUST0488,,Negative customer feedback,Conduct a technical issue review,Medium,Kavya Menon,Sales,2025-03-29,Planned,,
+ACT0200,CUST0489,,Negative customer feedback,Arrange product training session,Low,Sneha Iyer,Sales,2026-01-17,Completed,2026-07-15,Additional monitoring required
+ACT0201,CUST0173,,Low customer engagement,Conduct a technical issue review,High,Meera Joshi,Account Management,2026-08-31,In Progress,,
+ACT0202,CUST0132,,Negative customer feedback,Schedule a renewal discussion,High,Rahul Mehta,Sales,2025-05-24,Planned,,
+ACT0203,CUST0073,SUB0236,Frequent technical support requests,Arrange product training session,Medium,Kavya Menon,Technical Support,2026-08-04,Completed,2026-09-14,Customer concern addressed
+ACT0204,CUST0197,,Frequent technical support requests,Schedule a customer success review,Low,Vikram Singh,Sales,2026-11-01,Completed,2026-12-17,Customer follow-up completed
+ACT0205,CUST0431,,Low customer engagement,Escalate unresolved customer concerns,Low,Rahul Mehta,Sales,2025-09-08,Planned,,
+ACT0206,CUST0117,SUB0155,Declining product usage,Arrange product training session,Medium,Priya Nair,Technical Support,2025-10-15,Completed,2026-02-04,Customer concern addressed
+ACT0207,CUST0034,SUB0435,Unresolved customer complaints,Conduct a customer satisfaction follow-up,High,Kavya Menon,Customer Success,2025-07-09,Planned,,
+ACT0208,CUST0494,SUB0189,Frequent technical support requests,Escalate unresolved customer concerns,Medium,Aarav Sharma,Sales,2025-05-17,Completed,2026-09-14,Customer concern addressed
+ACT0209,CUST0289,SUB0299,Billing concerns,Escalate unresolved customer concerns,Critical,Vikram Singh,Customer Success,2026-12-14,Planned,,
+ACT0210,CUST0033,SUB0371,Upcoming subscription renewal,Escalate unresolved customer concerns,Critical,Kavya Menon,Technical Support,2026-12-09,In Progress,,
+ACT0211,CUST0359,,Billing concerns,Schedule a customer success review,Critical,Aarav Sharma,Account Management,2025-07-14,Planned,,
+ACT0212,CUST0058,,Low customer engagement,Conduct a technical issue review,High,Rahul Mehta,Customer Success,2026-05-27,In Progress,,
+ACT0213,CUST0049,SUB0169,Low customer engagement,Schedule a renewal discussion,Low,Ananya Rao,Technical Support,2025-10-16,Planned,,
+ACT0214,CUST0108,SUB0086,Billing concerns,Arrange product training session,High,Arjun Patel,Account Management,2025-08-26,Planned,,
+ACT0215,CUST0379,,Negative customer feedback,Schedule a customer success review,Critical,Kavya Menon,Customer Success,2025-11-11,Completed,2026-06-10,Renewal discussion initiated
+ACT0216,CUST0058,SUB0585,Negative customer feedback,Conduct a customer satisfaction follow-up,Low,Rahul Mehta,Technical Support,2025-04-23,Planned,,
+ACT0217,CUST0299,,Low customer engagement,Escalate unresolved customer concerns,Medium,Aarav Sharma,Technical Support,2026-05-22,Planned,,
+ACT0218,CUST0206,SUB0171,Upcoming subscription renewal,Escalate unresolved customer concerns,Critical,Meera Joshi,Technical Support,2025-07-02,Completed,2026-05-07,Customer follow-up completed
+ACT0219,CUST0229,SUB0507,Declining product usage,Arrange an account health assessment,Critical,Kavya Menon,Customer Success,2026-10-25,Completed,2026-11-16,Customer concern addressed
+ACT0220,CUST0035,,Upcoming subscription renewal,Provide product adoption guidance,Critical,Aarav Sharma,Customer Success,2026-06-26,In Progress,,
+ACT0221,CUST0080,,Upcoming subscription renewal,Schedule a renewal discussion,High,Kavya Menon,Technical Support,2026-06-06,Completed,2026-07-19,Customer follow-up completed
+ACT0222,CUST0208,SUB0294,Negative customer feedback,Arrange product training session,High,Priya Nair,Customer Success,2025-11-13,Completed,2026-06-04,Additional monitoring required
+ACT0223,CUST0209,,Upcoming subscription renewal,Conduct a customer satisfaction follow-up,Medium,Kavya Menon,Sales,2026-05-17,Completed,2026-10-29,Product training completed
+ACT0224,CUST0302,SUB0110,Unresolved customer complaints,Schedule a renewal discussion,High,Priya Nair,Customer Success,2026-12-19,Planned,,
+ACT0225,CUST0163,SUB0329,Low customer engagement,Arrange an account health assessment,High,Kavya Menon,Account Management,2025-05-04,Completed,2026-04-12,Customer follow-up completed
+ACT0226,CUST0327,SUB0383,Negative customer feedback,Schedule a customer success review,Critical,Vikram Singh,Sales,2026-09-08,Completed,2026-09-15,Issue escalated for further review
+ACT0227,CUST0173,,Unresolved customer complaints,Arrange product training session,Low,Vikram Singh,Customer Success,2025-01-21,Planned,,
+ACT0228,CUST0078,SUB0101,Low customer engagement,Escalate unresolved customer concerns,Medium,Kavya Menon,Technical Support,2025-04-22,Completed,2026-12-01,Additional monitoring required
+ACT0229,CUST0133,SUB0268,Frequent technical support requests,Arrange an account health assessment,High,Priya Nair,Account Management,2026-10-24,Cancelled,,Action cancelled
+ACT0230,CUST0241,SUB0142,Billing concerns,Provide product adoption guidance,Critical,Rahul Mehta,Sales,2025-11-25,Planned,,
+ACT0231,CUST0111,SUB0269,Frequent technical support requests,Schedule a customer success review,Medium,Vikram Singh,Customer Success,2025-06-07,Planned,,
+ACT0232,CUST0002,SUB0165,Billing concerns,Arrange an account health assessment,Critical,Rahul Mehta,Customer Success,2025-02-12,In Progress,,
+ACT0233,CUST0489,SUB0038,Declining product usage,Escalate unresolved customer concerns,High,Kavya Menon,Technical Support,2026-06-10,In Progress,,
+ACT0234,CUST0225,SUB0170,Frequent technical support requests,Arrange product training session,Low,Meera Joshi,Sales,2026-08-11,Planned,,
+ACT0235,CUST0200,SUB0208,Declining product usage,Escalate unresolved customer concerns,Medium,Sneha Iyer,Customer Success,2025-03-02,In Progress,,
+ACT0236,CUST0204,,Low customer engagement,Provide product adoption guidance,Critical,Vikram Singh,Sales,2026-10-06,Planned,,
+ACT0237,CUST0065,,Low feature adoption,Arrange product training session,High,Aarav Sharma,Customer Success,2026-08-18,Cancelled,,Action cancelled
+ACT0238,CUST0407,,Billing concerns,Schedule a customer success review,Medium,Vikram Singh,Customer Success,2025-02-03,Completed,2026-02-22,Issue escalated for further review
+ACT0239,CUST0486,,Low feature adoption,Arrange an account health assessment,Medium,Priya Nair,Account Management,2025-09-08,Cancelled,,Action cancelled
+ACT0240,CUST0162,SUB0472,Billing concerns,Schedule a customer success review,Critical,Sneha Iyer,Account Management,2026-08-28,Completed,2026-12-19,Renewal discussion initiated
+ACT0241,CUST0182,,Frequent technical support requests,Schedule a customer success review,High,Kavya Menon,Customer Success,2026-11-27,Completed,2026-12-05,Product training completed
+ACT0242,CUST0462,,Negative customer feedback,Conduct a customer satisfaction follow-up,Low,Rahul Mehta,Technical Support,2026-12-03,Planned,,
+ACT0243,CUST0074,SUB0580,Negative customer feedback,Provide product adoption guidance,High,Rahul Mehta,Account Management,2026-06-03,Completed,2026-12-07,Issue escalated for further review
+ACT0244,CUST0017,SUB0352,Declining product usage,Arrange product training session,Critical,Priya Nair,Customer Success,2026-11-15,Completed,2026-12-13,Product training completed
+ACT0245,CUST0413,SUB0466,Frequent technical support requests,Schedule a renewal discussion,Medium,Rohan Gupta,Technical Support,2026-12-05,Cancelled,,Action cancelled
+ACT0246,CUST0187,,Negative customer feedback,Arrange an account health assessment,Medium,Aarav Sharma,Sales,2025-06-01,Planned,,
+ACT0247,CUST0147,,Upcoming subscription renewal,Escalate unresolved customer concerns,Low,Rohan Gupta,Sales,2026-02-12,Completed,2026-05-18,Customer follow-up completed
+ACT0248,CUST0210,SUB0042,Low customer engagement,Arrange an account health assessment,Medium,Vikram Singh,Technical Support,2026-03-05,Planned,,
+ACT0249,CUST0240,,Frequent technical support requests,Arrange product training session,Medium,Vikram Singh,Account Management,2026-11-06,Completed,2026-12-06,Customer concern addressed
+ACT0250,CUST0040,SUB0263,Frequent technical support requests,Escalate unresolved customer concerns,High,Sneha Iyer,Sales,2026-04-30,Completed,2026-05-18,Customer concern addressed
+ACT0251,CUST0151,SUB0219,Declining product usage,Conduct a technical issue review,High,Meera Joshi,Account Management,2025-07-23,In Progress,,
+ACT0252,CUST0235,,Low customer engagement,Escalate unresolved customer concerns,Low,Rahul Mehta,Technical Support,2025-12-05,Planned,,
+ACT0253,CUST0487,SUB0186,Declining product usage,Provide product adoption guidance,High,Rohan Gupta,Sales,2026-02-11,Completed,2026-07-27,Issue escalated for further review
+ACT0254,CUST0447,SUB0514,Frequent technical support requests,Conduct a technical issue review,Critical,Arjun Patel,Account Management,2025-11-24,Completed,2026-12-03,Product training completed
+ACT0255,CUST0310,SUB0461,Low customer engagement,Conduct a technical issue review,Low,Kavya Menon,Technical Support,2026-05-19,Completed,2026-06-17,Product training completed
+ACT0256,CUST0408,,Frequent technical support requests,Conduct a technical issue review,Low,Sneha Iyer,Technical Support,2026-02-20,Completed,2026-05-02,Product training completed
+ACT0257,CUST0280,,Low feature adoption,Conduct a customer satisfaction follow-up,Critical,Arjun Patel,Sales,2025-12-05,Completed,2026-08-06,Issue escalated for further review
+ACT0258,CUST0348,,Low customer engagement,Schedule a renewal discussion,Medium,Arjun Patel,Account Management,2026-11-17,In Progress,,
+ACT0259,CUST0008,SUB0359,Unresolved customer complaints,Schedule a renewal discussion,Medium,Kavya Menon,Technical Support,2026-11-10,In Progress,,
+ACT0260,CUST0201,,Billing concerns,Escalate unresolved customer concerns,Low,Rohan Gupta,Account Management,2025-12-27,Completed,2026-10-18,Product training completed
+ACT0261,CUST0196,SUB0066,Unresolved customer complaints,Schedule a customer success review,Low,Aarav Sharma,Customer Success,2026-05-08,Completed,2026-08-22,Customer follow-up completed
+ACT0262,CUST0096,SUB0314,Declining product usage,Provide product adoption guidance,High,Kavya Menon,Customer Success,2025-01-14,Completed,2026-03-08,Additional monitoring required
+ACT0263,CUST0317,,Upcoming subscription renewal,Conduct a technical issue review,Low,Priya Nair,Technical Support,2025-08-29,Completed,2026-04-17,Customer concern addressed
+ACT0264,CUST0412,,Unresolved customer complaints,Conduct a technical issue review,Critical,Rahul Mehta,Account Management,2025-06-30,In Progress,,
+ACT0265,CUST0371,,Frequent technical support requests,Conduct a customer satisfaction follow-up,High,Arjun Patel,Technical Support,2026-08-08,In Progress,,
+ACT0266,CUST0313,,Frequent technical support requests,Provide product adoption guidance,Medium,Aarav Sharma,Account Management,2026-02-09,Completed,2026-10-28,Product training completed
+ACT0267,CUST0090,SUB0477,Billing concerns,Arrange product training session,High,Rohan Gupta,Customer Success,2026-09-19,Completed,2026-12-08,Additional monitoring required
+ACT0268,CUST0302,SUB0110,Unresolved customer complaints,Schedule a renewal discussion,Low,Arjun Patel,Technical Support,2025-09-27,Planned,,
+ACT0269,CUST0225,SUB0170,Low customer engagement,Provide product adoption guidance,High,Rahul Mehta,Account Management,2025-12-04,Completed,2026-03-09,Issue escalated for further review
+ACT0270,CUST0251,,Frequent technical support requests,Conduct a technical issue review,Medium,Rahul Mehta,Customer Success,2026-12-08,Completed,2026-12-19,Issue escalated for further review
+ACT0271,CUST0410,SUB0172,Low feature adoption,Escalate unresolved customer concerns,Medium,Meera Joshi,Technical Support,2025-05-30,In Progress,,
+ACT0272,CUST0398,,Low feature adoption,Escalate unresolved customer concerns,Critical,Sneha Iyer,Customer Success,2025-09-17,In Progress,,
+ACT0273,CUST0217,SUB0406,Low feature adoption,Schedule a renewal discussion,Medium,Ananya Rao,Account Management,2025-10-31,Completed,2026-12-06,Customer follow-up completed
+ACT0274,CUST0219,SUB0062,Frequent technical support requests,Escalate unresolved customer concerns,High,Arjun Patel,Sales,2026-04-21,In Progress,,
+ACT0275,CUST0465,,Low feature adoption,Schedule a renewal discussion,Low,Rahul Mehta,Customer Success,2026-11-28,Planned,,
+ACT0276,CUST0233,,Billing concerns,Arrange an account health assessment,Low,Sneha Iyer,Customer Success,2026-08-20,Completed,2026-10-27,Customer follow-up completed
+ACT0277,CUST0397,SUB0225,Low customer engagement,Arrange product training session,Critical,Arjun Patel,Account Management,2026-08-18,Completed,2026-12-05,Renewal discussion initiated
+ACT0278,CUST0452,SUB0258,Billing concerns,Escalate unresolved customer concerns,High,Meera Joshi,Account Management,2025-12-30,Completed,2026-10-23,Customer concern addressed
+ACT0279,CUST0208,SUB0294,Upcoming subscription renewal,Arrange an account health assessment,Medium,Priya Nair,Sales,2025-07-22,In Progress,,
+ACT0280,CUST0121,SUB0242,Upcoming subscription renewal,Arrange product training session,High,Arjun Patel,Technical Support,2025-07-21,Completed,2026-04-04,Product training completed
+ACT0281,CUST0221,SUB0342,Frequent technical support requests,Conduct a technical issue review,Critical,Rahul Mehta,Customer Success,2026-04-26,Completed,2026-10-24,Customer follow-up completed
+ACT0282,CUST0440,SUB0003,Negative customer feedback,Schedule a renewal discussion,Medium,Rohan Gupta,Customer Success,2026-10-24,Planned,,
+ACT0283,CUST0343,SUB0257,Low feature adoption,Conduct a customer satisfaction follow-up,Medium,Sneha Iyer,Customer Success,2025-09-21,In Progress,,
+ACT0284,CUST0017,SUB0375,Low customer engagement,Schedule a customer success review,High,Rohan Gupta,Technical Support,2026-07-08,Planned,,
+ACT0285,CUST0121,SUB0242,Low customer engagement,Arrange product training session,Low,Ananya Rao,Sales,2025-11-02,In Progress,,
+ACT0286,CUST0333,SUB0325,Negative customer feedback,Arrange product training session,High,Meera Joshi,Customer Success,2025-08-19,Planned,,
+ACT0287,CUST0458,,Low feature adoption,Arrange an account health assessment,Medium,Vikram Singh,Technical Support,2025-07-20,Completed,2026-04-13,Issue escalated for further review
+ACT0288,CUST0125,,Negative customer feedback,Escalate unresolved customer concerns,Medium,Rohan Gupta,Technical Support,2025-11-28,In Progress,,
+ACT0289,CUST0353,SUB0004,Upcoming subscription renewal,Arrange an account health assessment,Critical,Rohan Gupta,Customer Success,2026-07-07,Planned,,
+ACT0290,CUST0089,,Billing concerns,Arrange product training session,High,Meera Joshi,Customer Success,2025-12-21,In Progress,,
+ACT0291,CUST0219,SUB0281,Low customer engagement,Schedule a renewal discussion,High,Arjun Patel,Sales,2026-09-04,Completed,2026-09-17,Customer follow-up completed
+ACT0292,CUST0052,SUB0286,Upcoming subscription renewal,Escalate unresolved customer concerns,Low,Priya Nair,Account Management,2025-08-17,In Progress,,
+ACT0293,CUST0052,SUB0014,Negative customer feedback,Schedule a customer success review,High,Kavya Menon,Technical Support,2025-10-07,Planned,,
+ACT0294,CUST0196,SUB0066,Declining product usage,Escalate unresolved customer concerns,Critical,Meera Joshi,Sales,2026-12-19,In Progress,,
+ACT0295,CUST0494,SUB0085,Upcoming subscription renewal,Schedule a customer success review,Medium,Arjun Patel,Account Management,2025-04-21,In Progress,,
+ACT0296,CUST0072,,Declining product usage,Provide product adoption guidance,Critical,Priya Nair,Account Management,2026-04-03,Cancelled,,Action cancelled
+ACT0297,CUST0087,SUB0156,Negative customer feedback,Conduct a customer satisfaction follow-up,Low,Sneha Iyer,Account Management,2026-10-23,In Progress,,
+ACT0298,CUST0354,SUB0521,Low customer engagement,Arrange an account health assessment,Low,Ananya Rao,Customer Success,2025-04-30,Completed,2025-09-24,Additional monitoring required
+ACT0299,CUST0232,,Low feature adoption,Escalate unresolved customer concerns,High,Priya Nair,Sales,2025-01-02,In Progress,,
+ACT0300,CUST0362,SUB0426,Billing concerns,Conduct a customer satisfaction follow-up,Low,Sneha Iyer,Sales,2025-08-21,Completed,2026-04-16,Product training completed
+ACT0301,CUST0177,,Upcoming subscription renewal,Conduct a technical issue review,Low,Sneha Iyer,Customer Success,2026-08-19,In Progress,,
+ACT0302,CUST0316,SUB0494,Low customer engagement,Arrange an account health assessment,Critical,Rahul Mehta,Technical Support,2026-11-25,Completed,2026-12-01,Renewal discussion initiated
+ACT0303,CUST0098,SUB0192,Unresolved customer complaints,Provide product adoption guidance,Medium,Ananya Rao,Sales,2026-09-25,Completed,2026-11-18,Issue escalated for further review
+ACT0304,CUST0275,SUB0363,Negative customer feedback,Escalate unresolved customer concerns,Low,Ananya Rao,Sales,2026-09-14,In Progress,,
+ACT0305,CUST0263,,Upcoming subscription renewal,Schedule a renewal discussion,Medium,Kavya Menon,Account Management,2025-05-26,In Progress,,
+ACT0306,CUST0101,SUB0191,Low feature adoption,Escalate unresolved customer concerns,Critical,Sneha Iyer,Technical Support,2025-04-10,Planned,,
+ACT0307,CUST0495,SUB0418,Billing concerns,Arrange an account health assessment,High,Rohan Gupta,Technical Support,2025-07-19,Completed,2026-08-01,Customer concern addressed
+ACT0308,CUST0311,SUB0161,Frequent technical support requests,Arrange an account health assessment,Medium,Sneha Iyer,Sales,2025-03-04,Completed,2026-06-19,Additional monitoring required
+ACT0309,CUST0063,SUB0324,Low feature adoption,Provide product adoption guidance,High,Rahul Mehta,Customer Success,2025-08-13,Planned,,
+ACT0310,CUST0183,SUB0336,Frequent technical support requests,Arrange an account health assessment,Critical,Kavya Menon,Sales,2026-04-19,Completed,2026-05-26,Customer follow-up completed
+ACT0311,CUST0017,SUB0352,Unresolved customer complaints,Arrange an account health assessment,Medium,Vikram Singh,Account Management,2026-11-17,Completed,2026-12-16,Customer concern addressed
+ACT0312,CUST0221,SUB0342,Negative customer feedback,Arrange an account health assessment,Low,Priya Nair,Customer Success,2026-04-09,Completed,2026-11-21,Renewal discussion initiated
+ACT0313,CUST0299,,Negative customer feedback,Conduct a technical issue review,High,Ananya Rao,Sales,2025-04-11,Completed,2026-01-25,Customer concern addressed
+ACT0314,CUST0487,SUB0186,Low feature adoption,Conduct a customer satisfaction follow-up,High,Aarav Sharma,Technical Support,2025-02-12,In Progress,,
+ACT0315,CUST0289,SUB0040,Unresolved customer complaints,Schedule a customer success review,Medium,Aarav Sharma,Technical Support,2025-11-22,Planned,,
+ACT0316,CUST0300,SUB0069,Upcoming subscription renewal,Conduct a customer satisfaction follow-up,Low,Rahul Mehta,Customer Success,2025-04-06,In Progress,,
+ACT0317,CUST0363,SUB0546,Unresolved customer complaints,Schedule a customer success review,High,Vikram Singh,Account Management,2025-05-10,Planned,,
+ACT0318,CUST0177,,Upcoming subscription renewal,Provide product adoption guidance,High,Rahul Mehta,Account Management,2025-11-17,In Progress,,
+ACT0319,CUST0119,SUB0431,Declining product usage,Schedule a renewal discussion,High,Vikram Singh,Technical Support,2026-03-01,In Progress,,
+ACT0320,CUST0406,SUB0119,Low feature adoption,Escalate unresolved customer concerns,High,Aarav Sharma,Account Management,2025-04-02,Planned,,
+ACT0321,CUST0339,SUB0505,Low customer engagement,Schedule a renewal discussion,High,Vikram Singh,Customer Success,2026-08-19,Planned,,
+ACT0322,CUST0495,SUB0418,Unresolved customer complaints,Schedule a customer success review,Medium,Kavya Menon,Customer Success,2025-07-28,In Progress,,
+ACT0323,CUST0281,SUB0001,Billing concerns,Schedule a customer success review,Low,Arjun Patel,Technical Support,2026-10-03,Completed,2026-10-23,Customer concern addressed
+ACT0324,CUST0292,,Low feature adoption,Arrange product training session,Medium,Aarav Sharma,Customer Success,2025-03-10,Completed,2026-03-30,Issue escalated for further review
+ACT0325,CUST0079,,Negative customer feedback,Schedule a customer success review,Medium,Rahul Mehta,Sales,2026-07-09,Completed,2026-10-19,Renewal discussion initiated
+ACT0326,CUST0231,SUB0443,Upcoming subscription renewal,Arrange product training session,Medium,Priya Nair,Technical Support,2026-01-02,In Progress,,
+ACT0327,CUST0179,,Billing concerns,Schedule a renewal discussion,Critical,Meera Joshi,Account Management,2026-12-12,Planned,,
+ACT0328,CUST0084,,Upcoming subscription renewal,Conduct a technical issue review,Low,Aarav Sharma,Technical Support,2026-11-11,Planned,,
+ACT0329,CUST0037,SUB0488,Declining product usage,Schedule a customer success review,Low,Ananya Rao,Sales,2025-09-25,In Progress,,
+ACT0330,CUST0393,SUB0483,Low customer engagement,Schedule a renewal discussion,Critical,Meera Joshi,Customer Success,2026-09-23,Planned,,
+ACT0331,CUST0013,SUB0478,Frequent technical support requests,Conduct a customer satisfaction follow-up,Medium,Arjun Patel,Sales,2025-08-14,Planned,,
+ACT0332,CUST0420,SUB0458,Frequent technical support requests,Schedule a renewal discussion,Low,Rohan Gupta,Sales,2025-07-02,Completed,2026-08-04,Issue escalated for further review
+ACT0333,CUST0281,SUB0001,Low feature adoption,Arrange an account health assessment,Medium,Vikram Singh,Sales,2025-01-28,Planned,,
+ACT0334,CUST0397,SUB0247,Negative customer feedback,Provide product adoption guidance,Critical,Aarav Sharma,Sales,2026-09-01,Planned,,
+ACT0335,CUST0054,,Frequent technical support requests,Conduct a technical issue review,Critical,Priya Nair,Account Management,2025-01-15,Cancelled,,Action cancelled
+ACT0336,CUST0234,SUB0438,Unresolved customer complaints,Arrange product training session,Medium,Aarav Sharma,Technical Support,2025-12-19,Completed,2026-11-05,Renewal discussion initiated
+ACT0337,CUST0091,,Negative customer feedback,Conduct a technical issue review,High,Rohan Gupta,Customer Success,2025-04-19,Completed,2025-12-10,Additional monitoring required
+ACT0338,CUST0029,,Low customer engagement,Arrange product training session,Critical,Rahul Mehta,Account Management,2025-06-26,Completed,2026-09-27,Customer follow-up completed
+ACT0339,CUST0110,,Unresolved customer complaints,Schedule a renewal discussion,Low,Aarav Sharma,Technical Support,2026-05-21,Completed,2026-09-07,Additional monitoring required
+ACT0340,CUST0082,,Frequent technical support requests,Arrange product training session,Critical,Rahul Mehta,Account Management,2026-02-01,In Progress,,
+ACT0341,CUST0147,,Low customer engagement,Arrange an account health assessment,Low,Rohan Gupta,Technical Support,2025-08-01,Planned,,
+ACT0342,CUST0328,SUB0484,Low feature adoption,Conduct a technical issue review,Critical,Meera Joshi,Sales,2025-12-25,In Progress,,
+ACT0343,CUST0433,SUB0071,Unresolved customer complaints,Conduct a customer satisfaction follow-up,High,Arjun Patel,Technical Support,2025-03-18,Completed,2026-08-10,Customer follow-up completed
+ACT0344,CUST0387,,Upcoming subscription renewal,Arrange an account health assessment,Medium,Rohan Gupta,Account Management,2025-12-24,Cancelled,,Action cancelled
+ACT0345,CUST0466,,Low customer engagement,Arrange an account health assessment,Critical,Kavya Menon,Account Management,2026-03-24,In Progress,,
+ACT0346,CUST0371,,Low customer engagement,Schedule a customer success review,Low,Arjun Patel,Account Management,2026-07-29,In Progress,,
+ACT0347,CUST0307,,Low customer engagement,Schedule a customer success review,Critical,Sneha Iyer,Technical Support,2025-10-14,Completed,2025-11-17,Customer concern addressed
+ACT0348,CUST0448,,Frequent technical support requests,Escalate unresolved customer concerns,High,Vikram Singh,Account Management,2026-02-27,Completed,2026-02-28,Customer follow-up completed
+ACT0349,CUST0491,,Upcoming subscription renewal,Escalate unresolved customer concerns,High,Arjun Patel,Customer Success,2025-02-17,Completed,2026-08-29,Customer concern addressed
+ACT0350,CUST0355,,Low customer engagement,Schedule a customer success review,Critical,Vikram Singh,Customer Success,2025-08-14,Completed,2026-09-18,Product training completed
+ACT0351,CUST0214,SUB0036,Frequent technical support requests,Schedule a customer success review,High,Meera Joshi,Technical Support,2025-01-01,Completed,2026-10-07,Additional monitoring required
+ACT0352,CUST0093,,Declining product usage,Conduct a technical issue review,Low,Meera Joshi,Sales,2025-07-08,Completed,2026-02-22,Renewal discussion initiated
+ACT0353,CUST0136,SUB0551,Low customer engagement,Arrange product training session,Medium,Vikram Singh,Account Management,2026-05-20,In Progress,,
+ACT0354,CUST0135,SUB0369,Low customer engagement,Provide product adoption guidance,Low,Sneha Iyer,Technical Support,2025-11-19,Completed,2026-01-25,Additional monitoring required
+ACT0355,CUST0374,,Low customer engagement,Provide product adoption guidance,High,Meera Joshi,Customer Success,2025-08-17,Completed,2026-11-03,Product training completed
+ACT0356,CUST0222,,Low customer engagement,Conduct a technical issue review,Medium,Rahul Mehta,Account Management,2025-12-23,Cancelled,,Action cancelled
+ACT0357,CUST0334,SUB0540,Low feature adoption,Conduct a customer satisfaction follow-up,Medium,Vikram Singh,Account Management,2025-01-08,Completed,2025-02-22,Customer concern addressed
+ACT0358,CUST0128,SUB0121,Unresolved customer complaints,Escalate unresolved customer concerns,Low,Aarav Sharma,Customer Success,2025-10-22,Completed,2026-05-26,Product training completed
+ACT0359,CUST0476,,Low customer engagement,Escalate unresolved customer concerns,High,Priya Nair,Account Management,2026-11-17,Planned,,
+ACT0360,CUST0461,SUB0547,Negative customer feedback,Arrange an account health assessment,Low,Rohan Gupta,Technical Support,2025-01-29,Completed,2026-02-03,Renewal discussion initiated
+ACT0361,CUST0135,,Low feature adoption,Schedule a customer success review,High,Vikram Singh,Technical Support,2026-01-02,Completed,2026-05-21,Product training completed
+ACT0362,CUST0009,,Billing concerns,Arrange an account health assessment,High,Vikram Singh,Customer Success,2025-04-02,Completed,2025-10-10,Renewal discussion initiated
+ACT0363,CUST0427,SUB0469,Low customer engagement,Provide product adoption guidance,Medium,Priya Nair,Sales,2025-11-29,In Progress,,
+ACT0364,CUST0455,SUB0141,Negative customer feedback,Conduct a customer satisfaction follow-up,Medium,Aarav Sharma,Account Management,2026-04-14,In Progress,,
+ACT0365,CUST0425,SUB0354,Billing concerns,Provide product adoption guidance,Low,Priya Nair,Technical Support,2026-11-30,In Progress,,
+ACT0366,CUST0390,SUB0256,Unresolved customer complaints,Escalate unresolved customer concerns,Medium,Meera Joshi,Sales,2026-07-09,In Progress,,
+ACT0367,CUST0398,SUB0405,Declining product usage,Escalate unresolved customer concerns,Medium,Meera Joshi,Technical Support,2026-05-12,In Progress,,
+ACT0368,CUST0454,SUB0199,Declining product usage,Escalate unresolved customer concerns,High,Aarav Sharma,Technical Support,2026-02-02,Completed,2026-06-10,Renewal discussion initiated
+ACT0369,CUST0255,SUB0463,Frequent technical support requests,Schedule a customer success review,Low,Meera Joshi,Sales,2025-06-23,Completed,2026-06-20,Customer concern addressed
+ACT0370,CUST0188,,Negative customer feedback,Schedule a renewal discussion,Critical,Vikram Singh,Sales,2026-08-21,Planned,,
+ACT0371,CUST0451,SUB0428,Low customer engagement,Provide product adoption guidance,Critical,Meera Joshi,Customer Success,2025-07-25,Planned,,
+ACT0372,CUST0125,,Declining product usage,Arrange product training session,Critical,Rohan Gupta,Customer Success,2026-06-26,In Progress,,
+ACT0373,CUST0323,SUB0160,Negative customer feedback,Arrange an account health assessment,Low,Rahul Mehta,Technical Support,2025-08-25,Planned,,
+ACT0374,CUST0104,SUB0210,Negative customer feedback,Schedule a customer success review,Medium,Kavya Menon,Customer Success,2025-10-10,Planned,,
+ACT0375,CUST0075,,Unresolved customer complaints,Conduct a customer satisfaction follow-up,Critical,Meera Joshi,Customer Success,2026-09-09,In Progress,,
+ACT0376,CUST0431,,Declining product usage,Conduct a technical issue review,Low,Rahul Mehta,Customer Success,2025-07-16,Completed,2026-01-08,Product training completed
+ACT0377,CUST0157,SUB0152,Negative customer feedback,Arrange product training session,Medium,Arjun Patel,Sales,2025-11-22,Planned,,
+ACT0378,CUST0301,SUB0109,Low customer engagement,Schedule a customer success review,Low,Aarav Sharma,Technical Support,2025-10-25,Cancelled,,Action cancelled
+ACT0379,CUST0262,SUB0446,Low feature adoption,Schedule a renewal discussion,High,Priya Nair,Technical Support,2025-04-10,In Progress,,
+ACT0380,CUST0254,,Unresolved customer complaints,Schedule a customer success review,High,Sneha Iyer,Account Management,2025-08-03,In Progress,,
+ACT0381,CUST0294,SUB0061,Low customer engagement,Arrange product training session,Critical,Ananya Rao,Account Management,2025-08-17,Planned,,
+ACT0382,CUST0257,SUB0143,Negative customer feedback,Escalate unresolved customer concerns,Low,Rohan Gupta,Sales,2025-03-25,Completed,2026-03-02,Product training completed
+ACT0383,CUST0148,,Negative customer feedback,Schedule a customer success review,Low,Aarav Sharma,Account Management,2025-04-05,In Progress,,
+ACT0384,CUST0085,,Negative customer feedback,Escalate unresolved customer concerns,Medium,Arjun Patel,Sales,2025-04-19,Completed,2026-01-18,Customer concern addressed
+ACT0385,CUST0369,SUB0265,Frequent technical support requests,Arrange product training session,Medium,Ananya Rao,Sales,2026-02-03,Planned,,
+ACT0386,CUST0023,SUB0045,Billing concerns,Arrange an account health assessment,Low,Aarav Sharma,Technical Support,2025-09-03,In Progress,,
+ACT0387,CUST0420,SUB0535,Upcoming subscription renewal,Arrange an account health assessment,High,Vikram Singh,Sales,2026-06-05,Cancelled,,Action cancelled
+ACT0388,CUST0377,,Frequent technical support requests,Schedule a customer success review,Medium,Vikram Singh,Account Management,2025-12-27,In Progress,,
+ACT0389,CUST0129,SUB0587,Low customer engagement,Escalate unresolved customer concerns,Medium,Ananya Rao,Sales,2026-11-27,Planned,,
+ACT0390,CUST0301,SUB0300,Upcoming subscription renewal,Provide product adoption guidance,Critical,Vikram Singh,Sales,2025-11-30,Planned,,
+ACT0391,CUST0216,,Low feature adoption,Provide product adoption guidance,High,Sneha Iyer,Technical Support,2026-05-12,In Progress,,
+ACT0392,CUST0163,SUB0329,Declining product usage,Schedule a renewal discussion,High,Aarav Sharma,Sales,2026-01-24,In Progress,,
+ACT0393,CUST0122,,Low feature adoption,Schedule a renewal discussion,Critical,Meera Joshi,Customer Success,2026-07-26,In Progress,,
+ACT0394,CUST0115,SUB0261,Negative customer feedback,Conduct a customer satisfaction follow-up,High,Kavya Menon,Technical Support,2025-09-24,Completed,2026-08-05,Product training completed
+ACT0395,CUST0384,,Upcoming subscription renewal,Conduct a technical issue review,Critical,Rahul Mehta,Sales,2025-05-05,Cancelled,,Action cancelled
+ACT0396,CUST0060,,Unresolved customer complaints,Provide product adoption guidance,High,Priya Nair,Technical Support,2025-01-02,Completed,2026-06-25,Additional monitoring required
+ACT0397,CUST0148,,Negative customer feedback,Conduct a technical issue review,Medium,Aarav Sharma,Account Management,2025-08-24,Cancelled,,Action cancelled
+ACT0398,CUST0153,,Negative customer feedback,Schedule a customer success review,Critical,Aarav Sharma,Account Management,2025-12-20,Planned,,
+ACT0399,CUST0121,SUB0583,Low customer engagement,Conduct a technical issue review,Critical,Priya Nair,Customer Success,2026-04-12,Planned,,
+ACT0400,CUST0272,SUB0150,Frequent technical support requests,Escalate unresolved customer concerns,Critical,Ananya Rao,Technical Support,2026-01-10,In Progress,,

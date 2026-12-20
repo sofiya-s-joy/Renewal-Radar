@@ -1,0 +1,1001 @@
+Support_Ticket_ID,Customer_ID,Subscription_ID,Ticket_Creation_Date,Ticket_Category,Ticket_Priority,Ticket_Status,Resolution_Date,Resolution_Time,Customer_Feedback
+TICK00001,CUST0304,SUB0575,2026-01-31,Product Functionality,Low,Open,,,
+TICK00002,CUST0220,,2026-06-27,Technical Issue,High,In Progress,,,
+TICK00003,CUST0499,,2026-08-13,Product Functionality,Critical,Resolved,2026-09-10,28.0,Resolution took longer than expected
+TICK00004,CUST0469,SUB0235,2025-05-02,Integration Issue,Critical,In Progress,,,
+TICK00005,CUST0198,,2024-06-12,Integration Issue,Medium,Open,,,
+TICK00006,CUST0092,SUB0552,2026-08-20,Performance Issue,Critical,In Progress,,,
+TICK00007,CUST0389,SUB0362,2026-08-02,Account Access,Medium,Resolved,2026-10-17,76.0,Support response was helpful
+TICK00008,CUST0326,,2025-12-02,Product Functionality,Critical,Closed,2026-02-24,84.0,Very satisfied with the support
+TICK00009,CUST0499,,2026-01-11,Account Access,Low,Resolved,2026-08-06,207.0,Resolution took longer than expected
+TICK00010,CUST0115,SUB0261,2024-11-16,Integration Issue,Low,In Progress,,,
+TICK00011,CUST0139,,2024-02-08,Performance Issue,High,In Progress,,,
+TICK00012,CUST0151,SUB0548,2024-04-13,Performance Issue,Low,Open,,,
+TICK00013,CUST0291,SUB0520,2026-05-08,Performance Issue,High,Closed,2026-07-05,58.0,Partially satisfied with the resolution
+TICK00014,CUST0213,,2024-12-09,Account Access,Critical,In Progress,,,
+TICK00015,CUST0065,,2024-11-10,Technical Issue,Medium,Closed,2026-07-16,613.0,Support response was helpful
+TICK00016,CUST0028,SUB0441,2025-07-03,Performance Issue,Low,Open,,,
+TICK00017,CUST0348,,2026-08-13,Billing Issue,Low,Open,,,
+TICK00018,CUST0386,SUB0316,2026-03-22,Product Functionality,Low,Resolved,2026-11-28,251.0,Resolution took longer than expected
+TICK00019,CUST0216,,2024-01-27,Technical Issue,Low,Resolved,2024-10-10,257.0,Very satisfied with the support
+TICK00020,CUST0409,SUB0538,2026-12-16,Performance Issue,High,Closed,2026-12-18,2.0,Support response was helpful
+TICK00021,CUST0081,SUB0385,2025-10-23,Integration Issue,Critical,Closed,2026-10-13,355.0,Partially satisfied with the resolution
+TICK00022,CUST0404,SUB0301,2025-12-23,Billing Issue,Low,In Progress,,,
+TICK00023,CUST0086,,2024-11-30,Performance Issue,High,Closed,2026-12-16,746.0,Support response was helpful
+TICK00024,CUST0207,SUB0182,2025-02-19,Billing Issue,Low,Open,,,
+TICK00025,CUST0361,,2024-04-23,Account Access,High,Closed,2025-06-13,416.0,Issue resolved satisfactorily
+TICK00026,CUST0443,SUB0475,2025-09-08,Billing Issue,Critical,Closed,2026-01-13,127.0,Resolution took longer than expected
+TICK00027,CUST0163,SUB0329,2025-08-04,Billing Issue,Medium,Open,,,
+TICK00028,CUST0206,SUB0171,2024-05-05,Performance Issue,Critical,Closed,2025-05-12,372.0,Resolution took longer than expected
+TICK00029,CUST0485,,2025-02-06,Product Functionality,Medium,Closed,2026-09-30,601.0,Issue resolved satisfactorily
+TICK00030,CUST0142,SUB0296,2025-01-10,Performance Issue,High,In Progress,,,
+TICK00031,CUST0263,,2025-03-31,Product Functionality,Critical,In Progress,,,
+TICK00032,CUST0128,SUB0121,2025-03-29,Billing Issue,Low,Closed,2025-11-22,238.0,Resolution took longer than expected
+TICK00033,CUST0175,SUB0298,2024-04-13,Billing Issue,Medium,Closed,2025-02-24,317.0,Issue resolved satisfactorily
+TICK00034,CUST0433,SUB0071,2026-09-01,Product Functionality,Low,Resolved,2026-09-25,24.0,Partially satisfied with the resolution
+TICK00035,CUST0081,,2025-04-16,Product Functionality,Low,Resolved,2025-06-29,74.0,Partially satisfied with the resolution
+TICK00036,CUST0025,,2024-09-27,Product Functionality,Low,Open,,,
+TICK00037,CUST0250,SUB0578,2025-12-31,Product Functionality,Critical,Open,,,
+TICK00038,CUST0412,,2025-06-30,Performance Issue,Low,Resolved,2025-12-02,155.0,Support response was helpful
+TICK00039,CUST0459,SUB0563,2025-11-29,Account Access,High,Open,,,
+TICK00040,CUST0041,SUB0024,2026-01-30,Product Functionality,Low,In Progress,,,
+TICK00041,CUST0165,SUB0117,2026-09-22,Integration Issue,Low,Open,,,
+TICK00042,CUST0433,SUB0071,2024-02-13,Product Functionality,Medium,Resolved,2025-07-17,520.0,Issue resolved satisfactorily
+TICK00043,CUST0316,SUB0494,2024-08-13,Product Functionality,Critical,Resolved,2025-08-14,366.0,Partially satisfied with the resolution
+TICK00044,CUST0487,,2026-03-14,Account Access,Medium,In Progress,,,
+TICK00045,CUST0491,,2024-09-26,Product Functionality,Critical,In Progress,,,
+TICK00046,CUST0009,,2026-05-31,Technical Issue,Critical,In Progress,,,
+TICK00047,CUST0433,SUB0071,2026-06-04,Billing Issue,High,In Progress,,,
+TICK00048,CUST0005,SUB0012,2026-07-27,Account Access,Low,Resolved,2026-08-06,10.0,Resolution took longer than expected
+TICK00049,CUST0079,,2026-02-28,Integration Issue,High,Closed,2026-10-14,228.0,Partially satisfied with the resolution
+TICK00050,CUST0450,,2025-01-23,Performance Issue,Medium,Closed,2025-02-16,24.0,Very satisfied with the support
+TICK00051,CUST0022,SUB0398,2024-08-11,Technical Issue,Low,Resolved,2026-10-03,783.0,Partially satisfied with the resolution
+TICK00052,CUST0376,,2024-04-12,Performance Issue,Medium,In Progress,,,
+TICK00053,CUST0249,SUB0592,2025-02-28,Technical Issue,High,Closed,2025-06-25,117.0,Partially satisfied with the resolution
+TICK00054,CUST0481,SUB0480,2026-04-14,Integration Issue,Critical,Resolved,2026-05-06,22.0,Very satisfied with the support
+TICK00055,CUST0419,SUB0559,2024-04-03,Product Functionality,Low,Closed,2025-03-11,342.0,Partially satisfied with the resolution
+TICK00056,CUST0389,SUB0362,2026-02-17,Account Access,Medium,Open,,,
+TICK00057,CUST0007,SUB0176,2026-09-26,Billing Issue,Low,Open,,,
+TICK00058,CUST0345,SUB0543,2026-07-05,Billing Issue,Medium,Closed,2026-08-27,53.0,Resolution took longer than expected
+TICK00059,CUST0216,,2026-08-12,Integration Issue,Medium,Open,,,
+TICK00060,CUST0492,SUB0450,2026-03-30,Integration Issue,Critical,Resolved,2026-05-21,52.0,Resolution took longer than expected
+TICK00061,CUST0178,SUB0220,2026-04-23,Account Access,Low,Resolved,2026-07-31,99.0,Partially satisfied with the resolution
+TICK00062,CUST0135,SUB0369,2026-02-15,Integration Issue,Critical,Closed,2026-08-24,190.0,Issue resolved satisfactorily
+TICK00063,CUST0445,,2026-10-03,Technical Issue,Low,Closed,2026-11-10,38.0,Resolution took longer than expected
+TICK00064,CUST0221,,2026-01-18,Account Access,Medium,Resolved,2026-05-25,127.0,Issue resolved satisfactorily
+TICK00065,CUST0258,,2026-06-17,Billing Issue,Medium,Open,,,
+TICK00066,CUST0369,,2025-12-16,Integration Issue,High,Closed,2026-06-03,169.0,Support response was helpful
+TICK00067,CUST0123,SUB0499,2026-09-14,Billing Issue,Low,In Progress,,,
+TICK00068,CUST0051,,2026-09-12,Technical Issue,Medium,Closed,2026-09-25,13.0,Resolution took longer than expected
+TICK00069,CUST0145,,2024-11-10,Technical Issue,Low,In Progress,,,
+TICK00070,CUST0135,SUB0100,2026-02-06,Product Functionality,High,Resolved,2026-02-18,12.0,Issue resolved satisfactorily
+TICK00071,CUST0176,SUB0154,2026-11-04,Performance Issue,Low,In Progress,,,
+TICK00072,CUST0291,SUB0520,2026-07-27,Billing Issue,Critical,In Progress,,,
+TICK00073,CUST0159,,2026-03-13,Billing Issue,Low,In Progress,,,
+TICK00074,CUST0409,SUB0538,2025-05-24,Integration Issue,Medium,Open,,,
+TICK00075,CUST0015,,2024-06-11,Product Functionality,Medium,Resolved,2024-11-19,161.0,Very satisfied with the support
+TICK00076,CUST0158,SUB0052,2024-02-06,Account Access,High,Open,,,
+TICK00077,CUST0225,SUB0170,2025-10-05,Product Functionality,Critical,Closed,2025-12-22,78.0,Very satisfied with the support
+TICK00078,CUST0318,,2025-02-02,Product Functionality,Low,Closed,2025-07-12,160.0,Support response was helpful
+TICK00079,CUST0173,,2025-11-01,Performance Issue,Critical,Open,,,
+TICK00080,CUST0003,SUB0214,2024-03-17,Billing Issue,Medium,Resolved,2024-04-25,39.0,Resolution took longer than expected
+TICK00081,CUST0196,SUB0066,2024-07-28,Billing Issue,High,Open,,,
+TICK00082,CUST0338,SUB0452,2025-06-21,Technical Issue,Medium,Open,,,
+TICK00083,CUST0173,,2026-04-04,Account Access,Low,Open,,,
+TICK00084,CUST0436,SUB0238,2026-09-26,Integration Issue,High,Resolved,2026-11-27,62.0,Very satisfied with the support
+TICK00085,CUST0018,SUB0554,2025-01-31,Account Access,Low,Resolved,2025-06-23,143.0,Partially satisfied with the resolution
+TICK00086,CUST0201,SUB0490,2025-09-12,Product Functionality,Medium,Open,,,
+TICK00087,CUST0075,,2025-06-15,Performance Issue,Medium,Resolved,2026-12-16,549.0,Very satisfied with the support
+TICK00088,CUST0429,SUB0073,2025-05-15,Account Access,Medium,Closed,2025-08-01,78.0,Resolution took longer than expected
+TICK00089,CUST0188,,2024-05-30,Technical Issue,Low,In Progress,,,
+TICK00090,CUST0195,SUB0174,2025-06-23,Technical Issue,Medium,Closed,2025-06-29,6.0,Partially satisfied with the resolution
+TICK00091,CUST0044,,2026-07-19,Technical Issue,Low,Open,,,
+TICK00092,CUST0418,SUB0070,2025-10-07,Account Access,Medium,Resolved,2026-10-13,371.0,Partially satisfied with the resolution
+TICK00093,CUST0210,SUB0042,2025-08-15,Technical Issue,Low,In Progress,,,
+TICK00094,CUST0135,,2024-07-09,Billing Issue,Low,Open,,,
+TICK00095,CUST0057,SUB0347,2025-10-01,Technical Issue,High,Open,,,
+TICK00096,CUST0358,SUB0292,2025-10-06,Performance Issue,Low,Closed,2026-08-02,300.0,Issue resolved satisfactorily
+TICK00097,CUST0159,,2024-03-19,Integration Issue,High,Closed,2024-03-20,1.0,Very satisfied with the support
+TICK00098,CUST0382,SUB0084,2026-03-02,Account Access,Low,Resolved,2026-11-14,257.0,Partially satisfied with the resolution
+TICK00099,CUST0270,,2024-02-14,Billing Issue,Low,Resolved,2026-02-07,724.0,Partially satisfied with the resolution
+TICK00100,CUST0140,SUB0031,2024-11-08,Account Access,High,Closed,2026-07-15,614.0,Resolution took longer than expected
+TICK00101,CUST0405,,2025-07-02,Technical Issue,Medium,In Progress,,,
+TICK00102,CUST0440,SUB0003,2025-06-27,Product Functionality,Critical,Open,,,
+TICK00103,CUST0310,SUB0461,2024-08-06,Performance Issue,Medium,Closed,2026-09-10,765.0,Very satisfied with the support
+TICK00104,CUST0148,,2026-04-08,Product Functionality,Low,Open,,,
+TICK00105,CUST0427,SUB0469,2024-12-09,Account Access,Critical,Resolved,2025-08-05,239.0,Issue resolved satisfactorily
+TICK00106,CUST0360,SUB0226,2025-12-13,Account Access,Critical,In Progress,,,
+TICK00107,CUST0045,,2024-03-15,Technical Issue,Low,Closed,2026-01-03,659.0,Resolution took longer than expected
+TICK00108,CUST0152,SUB0167,2024-12-05,Product Functionality,Medium,Closed,2025-01-12,38.0,Partially satisfied with the resolution
+TICK00109,CUST0477,,2024-05-05,Product Functionality,Critical,Resolved,2025-10-20,533.0,Partially satisfied with the resolution
+TICK00110,CUST0238,,2026-02-14,Performance Issue,High,Resolved,2026-11-05,264.0,Issue resolved satisfactorily
+TICK00111,CUST0240,,2025-05-19,Account Access,Low,Open,,,
+TICK00112,CUST0028,SUB0441,2026-08-17,Technical Issue,Low,Closed,2026-10-18,62.0,Support response was helpful
+TICK00113,CUST0335,SUB0568,2025-09-26,Integration Issue,Medium,In Progress,,,
+TICK00114,CUST0418,SUB0070,2026-06-28,Integration Issue,Low,Open,,,
+TICK00115,CUST0477,,2026-06-24,Technical Issue,Critical,Open,,,
+TICK00116,CUST0019,SUB0136,2024-12-14,Technical Issue,High,Resolved,2025-10-10,300.0,Issue resolved satisfactorily
+TICK00117,CUST0484,SUB0415,2025-11-15,Integration Issue,Critical,Closed,2026-04-07,143.0,Support response was helpful
+TICK00118,CUST0119,SUB0431,2026-04-13,Performance Issue,High,Resolved,2026-12-09,240.0,Support response was helpful
+TICK00119,CUST0118,,2024-08-11,Account Access,Low,In Progress,,,
+TICK00120,CUST0373,SUB0350,2024-01-03,Technical Issue,High,In Progress,,,
+TICK00121,CUST0197,,2025-12-13,Billing Issue,Critical,Open,,,
+TICK00122,CUST0491,,2026-09-05,Performance Issue,Critical,In Progress,,,
+TICK00123,CUST0054,,2025-03-19,Integration Issue,High,Closed,2025-08-24,158.0,Resolution took longer than expected
+TICK00124,CUST0260,,2024-11-07,Billing Issue,High,Closed,2025-10-10,337.0,Support response was helpful
+TICK00125,CUST0428,,2026-09-08,Performance Issue,Critical,Closed,2026-12-01,84.0,Issue resolved satisfactorily
+TICK00126,CUST0134,SUB0297,2025-07-14,Integration Issue,Medium,Open,,,
+TICK00127,CUST0459,SUB0563,2026-06-20,Technical Issue,Critical,Open,,,
+TICK00128,CUST0188,SUB0260,2026-09-05,Billing Issue,High,Closed,2026-11-21,77.0,Support response was helpful
+TICK00129,CUST0061,SUB0162,2026-03-06,Billing Issue,High,Open,,,
+TICK00130,CUST0202,SUB0437,2026-01-29,Product Functionality,Critical,Resolved,2026-08-22,205.0,Support response was helpful
+TICK00131,CUST0420,SUB0535,2026-07-06,Technical Issue,Low,Resolved,2026-12-13,160.0,Resolution took longer than expected
+TICK00132,CUST0185,SUB0005,2025-05-01,Product Functionality,Medium,Closed,2025-08-10,101.0,Very satisfied with the support
+TICK00133,CUST0203,SUB0104,2026-01-11,Product Functionality,Medium,Open,,,
+TICK00134,CUST0169,,2024-12-21,Account Access,Low,Open,,,
+TICK00135,CUST0025,,2024-08-15,Performance Issue,Low,Open,,,
+TICK00136,CUST0419,SUB0491,2026-04-30,Technical Issue,Critical,In Progress,,,
+TICK00137,CUST0288,SUB0404,2026-11-19,Technical Issue,Medium,Open,,,
+TICK00138,CUST0438,SUB0144,2026-11-14,Billing Issue,Medium,Resolved,2026-12-08,24.0,Very satisfied with the support
+TICK00139,CUST0320,,2026-04-09,Account Access,Medium,In Progress,,,
+TICK00140,CUST0346,,2024-05-30,Technical Issue,High,Resolved,2025-11-22,541.0,Issue resolved satisfactorily
+TICK00141,CUST0253,,2026-08-12,Performance Issue,Medium,Closed,2026-11-12,92.0,Resolution took longer than expected
+TICK00142,CUST0372,SUB0241,2024-09-15,Technical Issue,Medium,In Progress,,,
+TICK00143,CUST0011,SUB0115,2026-12-13,Performance Issue,Critical,Resolved,2026-12-14,1.0,Partially satisfied with the resolution
+TICK00144,CUST0197,,2025-04-02,Technical Issue,Medium,In Progress,,,
+TICK00145,CUST0212,SUB0533,2026-06-12,Integration Issue,Medium,Closed,2026-10-19,129.0,Support response was helpful
+TICK00146,CUST0163,SUB0329,2026-04-27,Account Access,Critical,Resolved,2026-04-30,3.0,Support response was helpful
+TICK00147,CUST0076,SUB0401,2025-04-12,Performance Issue,Medium,Resolved,2025-09-02,143.0,Very satisfied with the support
+TICK00148,CUST0077,,2026-04-03,Account Access,Low,In Progress,,,
+TICK00149,CUST0195,SUB0174,2026-08-02,Integration Issue,High,Resolved,2026-09-13,42.0,Support response was helpful
+TICK00150,CUST0161,SUB0051,2025-06-10,Product Functionality,High,Resolved,2026-02-19,254.0,Partially satisfied with the resolution
+TICK00151,CUST0393,SUB0483,2026-06-09,Integration Issue,Low,Open,,,
+TICK00152,CUST0039,SUB0047,2025-03-28,Technical Issue,Critical,Resolved,2025-04-21,24.0,Very satisfied with the support
+TICK00153,CUST0363,SUB0546,2026-10-20,Account Access,Low,Resolved,2026-11-09,20.0,Resolution took longer than expected
+TICK00154,CUST0305,,2024-04-24,Performance Issue,Critical,In Progress,,,
+TICK00155,CUST0400,SUB0330,2024-04-16,Billing Issue,High,Open,,,
+TICK00156,CUST0353,SUB0004,2026-03-10,Billing Issue,Critical,In Progress,,,
+TICK00157,CUST0060,,2026-03-23,Account Access,Low,In Progress,,,
+TICK00158,CUST0075,,2026-11-07,Product Functionality,Low,Open,,,
+TICK00159,CUST0090,SUB0581,2026-09-29,Account Access,Medium,Closed,2026-12-11,73.0,Support response was helpful
+TICK00160,CUST0309,,2026-09-28,Integration Issue,High,Resolved,2026-10-06,8.0,Very satisfied with the support
+TICK00161,CUST0493,SUB0356,2025-06-05,Performance Issue,Critical,Resolved,2025-08-31,87.0,Issue resolved satisfactorily
+TICK00162,CUST0033,SUB0371,2026-03-12,Account Access,Low,In Progress,,,
+TICK00163,CUST0364,SUB0279,2025-12-28,Account Access,Critical,Closed,2026-02-19,53.0,Issue resolved satisfactorily
+TICK00164,CUST0083,SUB0266,2024-11-24,Billing Issue,Medium,Open,,,
+TICK00165,CUST0408,,2024-03-28,Product Functionality,Critical,In Progress,,,
+TICK00166,CUST0017,SUB0375,2024-10-26,Integration Issue,Medium,Resolved,2026-08-09,652.0,Very satisfied with the support
+TICK00167,CUST0072,SUB0513,2024-12-16,Technical Issue,Low,Closed,2026-11-15,699.0,Very satisfied with the support
+TICK00168,CUST0269,SUB0120,2026-06-22,Billing Issue,Critical,Resolved,2026-09-04,74.0,Very satisfied with the support
+TICK00169,CUST0179,,2024-01-06,Account Access,Medium,Open,,,
+TICK00170,CUST0033,SUB0371,2025-08-27,Billing Issue,Critical,Resolved,2026-10-25,424.0,Issue resolved satisfactorily
+TICK00171,CUST0224,,2024-11-24,Account Access,Critical,In Progress,,,
+TICK00172,CUST0323,SUB0160,2024-11-17,Integration Issue,High,Resolved,2025-10-22,339.0,Issue resolved satisfactorily
+TICK00173,CUST0351,SUB0116,2026-01-14,Technical Issue,Low,Open,,,
+TICK00174,CUST0317,,2025-06-08,Performance Issue,Medium,In Progress,,,
+TICK00175,CUST0220,,2025-03-01,Performance Issue,Low,Open,,,
+TICK00176,CUST0108,SUB0534,2024-10-02,Billing Issue,Medium,Resolved,2024-11-10,39.0,Support response was helpful
+TICK00177,CUST0382,SUB0084,2024-01-06,Performance Issue,Medium,Resolved,2024-10-23,291.0,Resolution took longer than expected
+TICK00178,CUST0102,,2025-11-08,Billing Issue,Low,Closed,2026-12-05,392.0,Very satisfied with the support
+TICK00179,CUST0073,SUB0077,2024-08-17,Account Access,Critical,In Progress,,,
+TICK00180,CUST0064,SUB0159,2026-02-28,Integration Issue,Critical,Resolved,2026-03-04,4.0,Support response was helpful
+TICK00181,CUST0106,SUB0097,2026-02-04,Product Functionality,High,Open,,,
+TICK00182,CUST0483,,2024-07-22,Account Access,Critical,Resolved,2026-03-08,594.0,Partially satisfied with the resolution
+TICK00183,CUST0003,,2025-08-11,Product Functionality,High,Open,,,
+TICK00184,CUST0052,SUB0014,2026-09-30,Account Access,High,In Progress,,,
+TICK00185,CUST0298,SUB0577,2026-11-22,Technical Issue,Medium,Resolved,2026-11-25,3.0,Issue resolved satisfactorily
+TICK00186,CUST0184,,2024-02-07,Performance Issue,Critical,Closed,2024-08-27,202.0,Support response was helpful
+TICK00187,CUST0063,SUB0324,2025-11-09,Product Functionality,Medium,In Progress,,,
+TICK00188,CUST0357,,2024-04-08,Product Functionality,Medium,Closed,2026-01-31,663.0,Partially satisfied with the resolution
+TICK00189,CUST0326,,2025-12-17,Product Functionality,Low,Resolved,2026-08-28,254.0,Partially satisfied with the resolution
+TICK00190,CUST0090,SUB0477,2026-01-15,Technical Issue,Low,Open,,,
+TICK00191,CUST0060,,2024-11-21,Product Functionality,High,Closed,2025-05-25,185.0,Partially satisfied with the resolution
+TICK00192,CUST0229,SUB0507,2026-04-03,Technical Issue,Medium,Open,,,
+TICK00193,CUST0228,,2024-02-08,Billing Issue,Low,Resolved,2026-02-11,734.0,Very satisfied with the support
+TICK00194,CUST0457,SUB0252,2026-08-22,Technical Issue,Critical,Open,,,
+TICK00195,CUST0410,SUB0172,2024-09-25,Billing Issue,Medium,Resolved,2026-09-14,719.0,Resolution took longer than expected
+TICK00196,CUST0492,SUB0523,2026-01-16,Integration Issue,Medium,Open,,,
+TICK00197,CUST0167,SUB0386,2026-04-13,Account Access,High,Closed,2026-08-17,126.0,Very satisfied with the support
+TICK00198,CUST0311,SUB0161,2024-08-07,Performance Issue,Medium,Closed,2026-04-05,606.0,Very satisfied with the support
+TICK00199,CUST0115,,2025-09-17,Product Functionality,Critical,Closed,2025-11-29,73.0,Partially satisfied with the resolution
+TICK00200,CUST0448,SUB0030,2024-06-28,Account Access,Low,Resolved,2025-12-23,543.0,Very satisfied with the support
+TICK00201,CUST0238,,2024-03-20,Technical Issue,High,In Progress,,,
+TICK00202,CUST0093,,2025-02-24,Billing Issue,Critical,Closed,2025-04-27,62.0,Issue resolved satisfactorily
+TICK00203,CUST0469,SUB0235,2026-07-28,Account Access,Low,In Progress,,,
+TICK00204,CUST0344,,2026-11-23,Integration Issue,Medium,Open,,,
+TICK00205,CUST0352,SUB0482,2025-07-29,Account Access,Low,Open,,,
+TICK00206,CUST0383,,2026-09-08,Integration Issue,Medium,Closed,2026-09-21,13.0,Resolution took longer than expected
+TICK00207,CUST0357,,2024-04-09,Billing Issue,Medium,Closed,2026-05-15,766.0,Very satisfied with the support
+TICK00208,CUST0452,SUB0258,2024-10-25,Integration Issue,High,Closed,2026-04-02,524.0,Issue resolved satisfactorily
+TICK00209,CUST0280,,2025-06-12,Billing Issue,Critical,Closed,2026-02-15,248.0,Issue resolved satisfactorily
+TICK00210,CUST0365,SUB0133,2024-01-09,Account Access,Medium,Closed,2025-08-13,582.0,Very satisfied with the support
+TICK00211,CUST0299,,2025-08-31,Product Functionality,High,Closed,2026-08-16,350.0,Resolution took longer than expected
+TICK00212,CUST0446,,2025-07-21,Technical Issue,Low,Closed,2026-09-06,412.0,Very satisfied with the support
+TICK00213,CUST0464,,2026-05-22,Billing Issue,Critical,Resolved,2026-08-02,72.0,Support response was helpful
+TICK00214,CUST0153,,2025-12-27,Integration Issue,Low,Closed,2026-01-11,15.0,Resolution took longer than expected
+TICK00215,CUST0128,SUB0121,2026-11-22,Product Functionality,Low,Closed,2026-12-17,25.0,Very satisfied with the support
+TICK00216,CUST0361,,2026-05-28,Product Functionality,High,Closed,2026-10-04,129.0,Support response was helpful
+TICK00217,CUST0473,SUB0586,2026-05-03,Performance Issue,Low,Closed,2026-09-02,122.0,Very satisfied with the support
+TICK00218,CUST0159,,2025-03-22,Product Functionality,Low,Closed,2025-10-23,215.0,Issue resolved satisfactorily
+TICK00219,CUST0227,SUB0335,2026-08-12,Account Access,Critical,Open,,,
+TICK00220,CUST0451,SUB0111,2025-10-09,Performance Issue,Low,Open,,,
+TICK00221,CUST0252,SUB0348,2026-03-05,Integration Issue,Medium,In Progress,,,
+TICK00222,CUST0098,SUB0192,2025-08-01,Technical Issue,Medium,In Progress,,,
+TICK00223,CUST0210,SUB0042,2024-09-23,Integration Issue,High,Open,,,
+TICK00224,CUST0373,SUB0350,2024-10-10,Performance Issue,Critical,Resolved,2025-04-28,200.0,Support response was helpful
+TICK00225,CUST0235,,2025-11-08,Technical Issue,High,Closed,2026-01-26,79.0,Resolution took longer than expected
+TICK00226,CUST0305,,2025-01-20,Billing Issue,Medium,In Progress,,,
+TICK00227,CUST0138,SUB0126,2025-08-21,Account Access,High,Open,,,
+TICK00228,CUST0300,SUB0069,2025-10-04,Product Functionality,High,Closed,2025-10-25,21.0,Support response was helpful
+TICK00229,CUST0019,,2024-08-20,Account Access,High,Open,,,
+TICK00230,CUST0100,SUB0464,2025-06-27,Product Functionality,High,Closed,2026-08-02,401.0,Issue resolved satisfactorily
+TICK00231,CUST0393,SUB0483,2025-05-25,Performance Issue,Low,In Progress,,,
+TICK00232,CUST0245,SUB0278,2026-05-07,Product Functionality,Low,Closed,2026-11-11,188.0,Partially satisfied with the resolution
+TICK00233,CUST0053,SUB0184,2024-11-02,Integration Issue,Medium,Open,,,
+TICK00234,CUST0187,,2025-08-03,Account Access,High,In Progress,,,
+TICK00235,CUST0344,,2025-06-09,Product Functionality,High,Resolved,2026-05-23,348.0,Very satisfied with the support
+TICK00236,CUST0171,,2026-04-15,Billing Issue,High,Closed,2026-04-16,1.0,Partially satisfied with the resolution
+TICK00237,CUST0256,SUB0183,2025-03-19,Billing Issue,Medium,Closed,2026-05-12,419.0,Support response was helpful
+TICK00238,CUST0296,,2024-05-06,Product Functionality,Critical,Open,,,
+TICK00239,CUST0015,SUB0072,2026-03-30,Integration Issue,Critical,In Progress,,,
+TICK00240,CUST0486,,2024-02-05,Billing Issue,Medium,In Progress,,,
+TICK00241,CUST0032,SUB0421,2025-11-21,Performance Issue,Low,Closed,2026-01-13,53.0,Partially satisfied with the resolution
+TICK00242,CUST0396,SUB0033,2026-08-04,Technical Issue,Low,Resolved,2026-08-31,27.0,Support response was helpful
+TICK00243,CUST0020,,2025-03-03,Product Functionality,High,Open,,,
+TICK00244,CUST0235,,2026-09-01,Billing Issue,Low,Closed,2026-09-24,23.0,Issue resolved satisfactorily
+TICK00245,CUST0283,SUB0283,2025-04-18,Integration Issue,Low,In Progress,,,
+TICK00246,CUST0296,,2024-10-27,Technical Issue,Low,Resolved,2025-06-13,229.0,Issue resolved satisfactorily
+TICK00247,CUST0246,,2024-12-20,Account Access,Low,Open,,,
+TICK00248,CUST0460,SUB0190,2026-11-12,Billing Issue,Critical,Closed,2026-11-29,17.0,Support response was helpful
+TICK00249,CUST0233,,2025-10-08,Product Functionality,High,Closed,2026-10-19,376.0,Very satisfied with the support
+TICK00250,CUST0275,SUB0363,2024-10-24,Technical Issue,Critical,In Progress,,,
+TICK00251,CUST0078,SUB0101,2024-06-11,Billing Issue,Critical,Open,,,
+TICK00252,CUST0462,,2026-05-01,Performance Issue,Critical,Resolved,2026-09-06,128.0,Very satisfied with the support
+TICK00253,CUST0166,,2025-07-08,Account Access,Critical,Open,,,
+TICK00254,CUST0433,SUB0071,2026-05-23,Product Functionality,Critical,In Progress,,,
+TICK00255,CUST0356,,2025-12-02,Billing Issue,High,Closed,2026-03-23,111.0,Partially satisfied with the resolution
+TICK00256,CUST0282,SUB0487,2026-08-19,Account Access,High,Open,,,
+TICK00257,CUST0227,,2025-07-12,Account Access,High,Closed,2026-11-03,479.0,Partially satisfied with the resolution
+TICK00258,CUST0398,SUB0405,2024-06-25,Billing Issue,Critical,In Progress,,,
+TICK00259,CUST0280,,2026-03-27,Integration Issue,Low,In Progress,,,
+TICK00260,CUST0263,,2024-10-27,Account Access,Low,Closed,2025-07-17,263.0,Issue resolved satisfactorily
+TICK00261,CUST0225,,2025-11-30,Billing Issue,Critical,Open,,,
+TICK00262,CUST0331,SUB0344,2024-03-09,Product Functionality,Critical,Closed,2025-09-15,555.0,Very satisfied with the support
+TICK00263,CUST0006,,2024-06-01,Performance Issue,Critical,Closed,2025-04-09,312.0,Partially satisfied with the resolution
+TICK00264,CUST0497,SUB0198,2024-05-11,Billing Issue,Critical,In Progress,,,
+TICK00265,CUST0460,,2024-12-22,Product Functionality,Medium,Resolved,2025-08-22,243.0,Resolution took longer than expected
+TICK00266,CUST0345,SUB0543,2026-03-27,Technical Issue,Low,Open,,,
+TICK00267,CUST0316,SUB0494,2024-02-10,Integration Issue,Critical,Open,,,
+TICK00268,CUST0477,,2026-08-23,Technical Issue,Critical,Closed,2026-12-12,111.0,Issue resolved satisfactorily
+TICK00269,CUST0188,SUB0282,2026-08-15,Performance Issue,Low,Open,,,
+TICK00270,CUST0242,SUB0489,2025-08-06,Billing Issue,Medium,Closed,2026-12-18,499.0,Very satisfied with the support
+TICK00271,CUST0297,SUB0527,2026-02-15,Account Access,Medium,Resolved,2026-09-14,211.0,Issue resolved satisfactorily
+TICK00272,CUST0343,,2024-05-17,Technical Issue,Low,Open,,,
+TICK00273,CUST0027,SUB0358,2024-08-05,Account Access,High,Open,,,
+TICK00274,CUST0372,SUB0241,2024-04-08,Billing Issue,High,Resolved,2025-11-07,578.0,Partially satisfied with the resolution
+TICK00275,CUST0084,,2025-04-15,Performance Issue,Medium,Open,,,
+TICK00276,CUST0042,,2024-12-18,Integration Issue,Critical,Resolved,2026-09-18,639.0,Very satisfied with the support
+TICK00277,CUST0243,SUB0537,2025-11-14,Performance Issue,Medium,Closed,2026-04-27,164.0,Very satisfied with the support
+TICK00278,CUST0444,SUB0511,2025-09-25,Product Functionality,Medium,Resolved,2025-12-11,77.0,Partially satisfied with the resolution
+TICK00279,CUST0340,SUB0131,2024-12-05,Technical Issue,High,Open,,,
+TICK00280,CUST0208,SUB0512,2025-03-08,Account Access,High,Open,,,
+TICK00281,CUST0482,SUB0557,2024-07-09,Billing Issue,Medium,Closed,2026-09-16,799.0,Very satisfied with the support
+TICK00282,CUST0393,SUB0372,2026-05-17,Account Access,Critical,Closed,2026-09-30,136.0,Issue resolved satisfactorily
+TICK00283,CUST0381,,2026-02-10,Technical Issue,High,Resolved,2026-10-22,254.0,Issue resolved satisfactorily
+TICK00284,CUST0414,,2025-09-08,Integration Issue,Low,Resolved,2026-06-01,266.0,Resolution took longer than expected
+TICK00285,CUST0316,SUB0494,2025-07-17,Product Functionality,Low,Open,,,
+TICK00286,CUST0109,,2025-11-22,Integration Issue,Critical,In Progress,,,
+TICK00287,CUST0146,SUB0414,2026-06-28,Product Functionality,High,Resolved,2026-07-04,6.0,Very satisfied with the support
+TICK00288,CUST0317,,2026-06-13,Billing Issue,Medium,Resolved,2026-09-16,95.0,Support response was helpful
+TICK00289,CUST0163,,2026-06-22,Performance Issue,Low,Open,,,
+TICK00290,CUST0462,,2024-04-26,Performance Issue,High,Open,,,
+TICK00291,CUST0493,SUB0449,2026-05-18,Integration Issue,High,In Progress,,,
+TICK00292,CUST0420,SUB0410,2026-01-01,Integration Issue,Critical,Open,,,
+TICK00293,CUST0257,SUB0143,2026-07-18,Performance Issue,Medium,Resolved,2026-12-01,136.0,Issue resolved satisfactorily
+TICK00294,CUST0450,SUB0151,2024-10-29,Performance Issue,Critical,Resolved,2025-04-05,158.0,Resolution took longer than expected
+TICK00295,CUST0316,SUB0494,2024-10-01,Technical Issue,High,Resolved,2025-07-31,303.0,Very satisfied with the support
+TICK00296,CUST0424,,2026-11-24,Account Access,Low,In Progress,,,
+TICK00297,CUST0496,,2025-07-31,Account Access,High,Resolved,2026-03-16,228.0,Resolution took longer than expected
+TICK00298,CUST0198,,2024-12-23,Integration Issue,Medium,Closed,2025-04-08,106.0,Partially satisfied with the resolution
+TICK00299,CUST0370,SUB0442,2026-08-29,Billing Issue,Low,Resolved,2026-10-23,55.0,Issue resolved satisfactorily
+TICK00300,CUST0235,,2025-11-19,Integration Issue,Low,Resolved,2026-05-14,176.0,Support response was helpful
+TICK00301,CUST0319,,2025-01-05,Account Access,Critical,Closed,2026-10-01,634.0,Very satisfied with the support
+TICK00302,CUST0266,SUB0177,2026-12-10,Account Access,Critical,Resolved,2026-12-14,4.0,Resolution took longer than expected
+TICK00303,CUST0169,,2026-07-14,Product Functionality,Low,In Progress,,,
+TICK00304,CUST0143,,2024-10-05,Performance Issue,Medium,Closed,2024-10-08,3.0,Resolution took longer than expected
+TICK00305,CUST0493,SUB0356,2026-07-18,Product Functionality,Low,In Progress,,,
+TICK00306,CUST0129,SUB0587,2026-11-22,Integration Issue,Low,Open,,,
+TICK00307,CUST0079,SUB0424,2025-08-26,Account Access,Medium,Closed,2026-08-29,368.0,Resolution took longer than expected
+TICK00308,CUST0209,,2024-05-23,Product Functionality,Critical,Closed,2024-10-09,139.0,Support response was helpful
+TICK00309,CUST0360,SUB0226,2026-08-11,Technical Issue,Critical,Resolved,2026-10-14,64.0,Very satisfied with the support
+TICK00310,CUST0016,,2025-04-20,Technical Issue,Critical,Open,,,
+TICK00311,CUST0068,SUB0317,2025-09-05,Billing Issue,Medium,Open,,,
+TICK00312,CUST0110,,2024-12-26,Performance Issue,Critical,Open,,,
+TICK00313,CUST0275,SUB0363,2025-08-05,Product Functionality,Critical,Resolved,2026-03-07,214.0,Support response was helpful
+TICK00314,CUST0442,,2024-08-03,Billing Issue,Low,In Progress,,,
+TICK00315,CUST0279,SUB0367,2025-01-15,Integration Issue,Critical,Open,,,
+TICK00316,CUST0464,,2024-06-07,Product Functionality,High,Resolved,2026-03-06,637.0,Very satisfied with the support
+TICK00317,CUST0170,SUB0114,2025-04-19,Product Functionality,Critical,Resolved,2026-02-16,303.0,Issue resolved satisfactorily
+TICK00318,CUST0268,SUB0204,2026-12-05,Billing Issue,High,In Progress,,,
+TICK00319,CUST0039,SUB0047,2026-06-05,Integration Issue,Low,Resolved,2026-11-09,157.0,Resolution took longer than expected
+TICK00320,CUST0200,SUB0208,2024-12-25,Integration Issue,Medium,Resolved,2026-03-29,459.0,Issue resolved satisfactorily
+TICK00321,CUST0169,,2025-05-11,Technical Issue,Medium,In Progress,,,
+TICK00322,CUST0418,SUB0081,2024-07-05,Performance Issue,Medium,In Progress,,,
+TICK00323,CUST0382,SUB0084,2025-03-01,Account Access,Critical,Closed,2025-12-26,300.0,Support response was helpful
+TICK00324,CUST0404,SUB0364,2026-03-08,Billing Issue,Critical,Resolved,2026-06-11,95.0,Partially satisfied with the resolution
+TICK00325,CUST0074,SUB0580,2024-02-29,Performance Issue,Medium,In Progress,,,
+TICK00326,CUST0004,SUB0453,2026-07-08,Integration Issue,Medium,Resolved,2026-10-28,112.0,Issue resolved satisfactorily
+TICK00327,CUST0490,SUB0224,2025-01-07,Performance Issue,Medium,In Progress,,,
+TICK00328,CUST0137,SUB0556,2026-01-24,Account Access,Medium,Resolved,2026-08-29,217.0,Support response was helpful
+TICK00329,CUST0099,,2024-09-21,Account Access,Critical,Open,,,
+TICK00330,CUST0029,SUB0074,2025-11-26,Integration Issue,High,Closed,2026-03-17,111.0,Issue resolved satisfactorily
+TICK00331,CUST0483,,2026-08-04,Billing Issue,Medium,In Progress,,,
+TICK00332,CUST0282,SUB0510,2024-02-16,Product Functionality,Medium,Resolved,2024-05-11,85.0,Support response was helpful
+TICK00333,CUST0170,SUB0114,2026-04-20,Integration Issue,Medium,Closed,2026-12-04,228.0,Partially satisfied with the resolution
+TICK00334,CUST0333,,2024-08-01,Technical Issue,Critical,Closed,2026-02-23,571.0,Very satisfied with the support
+TICK00335,CUST0438,SUB0451,2026-05-12,Performance Issue,High,Closed,2026-12-20,222.0,Partially satisfied with the resolution
+TICK00336,CUST0120,,2025-12-04,Account Access,Low,Resolved,2026-04-25,142.0,Very satisfied with the support
+TICK00337,CUST0344,,2025-06-25,Performance Issue,Critical,Closed,2026-02-13,233.0,Support response was helpful
+TICK00338,CUST0096,SUB0314,2024-11-29,Product Functionality,High,Resolved,2026-05-30,547.0,Partially satisfied with the resolution
+TICK00339,CUST0471,SUB0295,2024-01-22,Performance Issue,Critical,In Progress,,,
+TICK00340,CUST0123,SUB0499,2025-10-02,Integration Issue,High,In Progress,,,
+TICK00341,CUST0216,,2026-09-26,Account Access,Low,Resolved,2026-10-22,26.0,Issue resolved satisfactorily
+TICK00342,CUST0044,,2024-04-06,Billing Issue,Medium,Open,,,
+TICK00343,CUST0356,,2026-10-30,Account Access,Low,Closed,2026-11-08,9.0,Very satisfied with the support
+TICK00344,CUST0115,SUB0261,2024-04-19,Product Functionality,Low,Open,,,
+TICK00345,CUST0277,SUB0584,2026-01-19,Billing Issue,Medium,Closed,2026-06-11,143.0,Support response was helpful
+TICK00346,CUST0167,SUB0108,2024-09-21,Performance Issue,Critical,Closed,2025-03-09,169.0,Very satisfied with the support
+TICK00347,CUST0393,SUB0372,2026-02-19,Product Functionality,Critical,Resolved,2026-10-13,236.0,Very satisfied with the support
+TICK00348,CUST0342,,2025-12-24,Account Access,High,Resolved,2026-11-02,313.0,Very satisfied with the support
+TICK00349,CUST0190,,2024-02-22,Product Functionality,High,In Progress,,,
+TICK00350,CUST0353,SUB0004,2024-06-18,Account Access,Low,Resolved,2025-11-26,526.0,Resolution took longer than expected
+TICK00351,CUST0449,,2025-08-09,Technical Issue,Medium,Resolved,2026-12-04,482.0,Support response was helpful
+TICK00352,CUST0354,SUB0521,2024-10-20,Technical Issue,Critical,In Progress,,,
+TICK00353,CUST0397,SUB0247,2025-10-03,Technical Issue,Low,In Progress,,,
+TICK00354,CUST0048,SUB0492,2026-10-03,Product Functionality,High,Resolved,2026-10-22,19.0,Issue resolved satisfactorily
+TICK00355,CUST0412,,2024-10-04,Account Access,Critical,Resolved,2026-01-21,474.0,Support response was helpful
+TICK00356,CUST0014,,2024-10-16,Product Functionality,Low,In Progress,,,
+TICK00357,CUST0422,SUB0379,2025-05-10,Billing Issue,Low,In Progress,,,
+TICK00358,CUST0378,SUB0591,2024-01-20,Performance Issue,Medium,In Progress,,,
+TICK00359,CUST0396,SUB0033,2024-02-15,Integration Issue,High,Open,,,
+TICK00360,CUST0091,,2024-06-30,Integration Issue,Low,Resolved,2026-07-05,735.0,Support response was helpful
+TICK00361,CUST0182,,2025-10-11,Integration Issue,Low,Open,,,
+TICK00362,CUST0145,,2026-09-06,Integration Issue,High,Open,,,
+TICK00363,CUST0070,SUB0050,2024-11-11,Product Functionality,High,Closed,2024-11-19,8.0,Issue resolved satisfactorily
+TICK00364,CUST0284,SUB0195,2024-08-21,Billing Issue,High,In Progress,,,
+TICK00365,CUST0135,SUB0402,2026-01-21,Account Access,Low,In Progress,,,
+TICK00366,CUST0110,,2026-06-04,Performance Issue,Medium,Closed,2026-09-21,109.0,Very satisfied with the support
+TICK00367,CUST0213,,2026-10-07,Billing Issue,High,In Progress,,,
+TICK00368,CUST0060,,2024-11-04,Technical Issue,Medium,Open,,,
+TICK00369,CUST0453,SUB0063,2026-10-26,Technical Issue,Medium,Open,,,
+TICK00370,CUST0048,SUB0492,2024-03-11,Billing Issue,Low,Open,,,
+TICK00371,CUST0297,SUB0527,2025-09-10,Product Functionality,Medium,In Progress,,,
+TICK00372,CUST0060,,2024-08-08,Performance Issue,Low,In Progress,,,
+TICK00373,CUST0036,SUB0272,2025-10-19,Account Access,Medium,Open,,,
+TICK00374,CUST0227,SUB0335,2026-06-01,Performance Issue,Critical,Closed,2026-06-14,13.0,Resolution took longer than expected
+TICK00375,CUST0499,,2024-05-21,Account Access,Low,Open,,,
+TICK00376,CUST0440,SUB0003,2024-08-23,Integration Issue,Critical,Resolved,2024-09-28,36.0,Resolution took longer than expected
+TICK00377,CUST0417,SUB0250,2025-05-04,Performance Issue,Medium,In Progress,,,
+TICK00378,CUST0012,SUB0349,2025-07-11,Product Functionality,High,Closed,2025-08-08,28.0,Partially satisfied with the resolution
+TICK00379,CUST0040,SUB0263,2026-03-11,Product Functionality,Low,Closed,2026-10-29,232.0,Resolution took longer than expected
+TICK00380,CUST0385,SUB0412,2026-07-29,Billing Issue,Medium,Open,,,
+TICK00381,CUST0423,,2025-03-03,Technical Issue,Critical,Open,,,
+TICK00382,CUST0428,,2026-10-15,Performance Issue,Low,Open,,,
+TICK00383,CUST0334,SUB0540,2025-10-08,Performance Issue,Critical,Open,,,
+TICK00384,CUST0489,SUB0038,2025-02-25,Technical Issue,Critical,Closed,2026-06-12,472.0,Issue resolved satisfactorily
+TICK00385,CUST0007,SUB0377,2026-04-04,Integration Issue,Critical,Closed,2026-08-07,125.0,Support response was helpful
+TICK00386,CUST0393,SUB0483,2026-08-02,Technical Issue,Low,Closed,2026-08-29,27.0,Resolution took longer than expected
+TICK00387,CUST0268,SUB0204,2026-10-11,Technical Issue,High,Open,,,
+TICK00388,CUST0287,SUB0366,2025-01-08,Billing Issue,High,In Progress,,,
+TICK00389,CUST0433,,2026-04-11,Product Functionality,Critical,Resolved,2026-06-23,73.0,Very satisfied with the support
+TICK00390,CUST0356,,2025-01-29,Integration Issue,Medium,In Progress,,,
+TICK00391,CUST0240,,2024-01-11,Integration Issue,Critical,In Progress,,,
+TICK00392,CUST0073,SUB0236,2024-10-16,Performance Issue,High,Resolved,2026-11-15,760.0,Resolution took longer than expected
+TICK00393,CUST0183,SUB0336,2025-03-09,Integration Issue,Low,Closed,2025-04-02,24.0,Support response was helpful
+TICK00394,CUST0471,SUB0295,2025-04-26,Account Access,Critical,In Progress,,,
+TICK00395,CUST0281,SUB0001,2026-03-22,Integration Issue,Medium,In Progress,,,
+TICK00396,CUST0488,,2024-02-04,Technical Issue,High,In Progress,,,
+TICK00397,CUST0211,SUB0343,2026-11-28,Product Functionality,Critical,Closed,2026-12-06,8.0,Very satisfied with the support
+TICK00398,CUST0221,SUB0342,2024-07-20,Account Access,Medium,Closed,2026-09-13,785.0,Issue resolved satisfactorily
+TICK00399,CUST0067,,2025-04-11,Technical Issue,Critical,Resolved,2026-03-30,353.0,Support response was helpful
+TICK00400,CUST0295,SUB0497,2024-03-17,Technical Issue,High,Resolved,2025-08-24,525.0,Resolution took longer than expected
+TICK00401,CUST0003,SUB0214,2025-07-05,Product Functionality,Low,Resolved,2026-09-27,449.0,Support response was helpful
+TICK00402,CUST0279,,2025-09-30,Performance Issue,Medium,Closed,2025-11-04,35.0,Issue resolved satisfactorily
+TICK00403,CUST0213,SUB0576,2024-07-27,Product Functionality,Critical,Open,,,
+TICK00404,CUST0441,,2026-02-07,Technical Issue,Low,In Progress,,,
+TICK00405,CUST0205,SUB0303,2025-11-12,Product Functionality,High,Resolved,2026-05-25,194.0,Resolution took longer than expected
+TICK00406,CUST0466,,2026-03-26,Integration Issue,Medium,Closed,2026-12-10,259.0,Resolution took longer than expected
+TICK00407,CUST0474,SUB0569,2026-10-20,Account Access,Low,Resolved,2026-12-10,51.0,Issue resolved satisfactorily
+TICK00408,CUST0102,,2025-07-12,Performance Issue,High,Resolved,2026-06-23,346.0,Very satisfied with the support
+TICK00409,CUST0182,,2026-05-18,Technical Issue,Low,In Progress,,,
+TICK00410,CUST0004,SUB0453,2026-04-27,Performance Issue,Medium,In Progress,,,
+TICK00411,CUST0255,SUB0463,2026-12-06,Account Access,Critical,Resolved,2026-12-16,10.0,Support response was helpful
+TICK00412,CUST0354,,2026-06-30,Performance Issue,Medium,Closed,2026-11-12,135.0,Support response was helpful
+TICK00413,CUST0274,SUB0341,2025-10-27,Performance Issue,Critical,Open,,,
+TICK00414,CUST0405,SUB0467,2024-03-01,Performance Issue,Low,Closed,2026-03-09,738.0,Issue resolved satisfactorily
+TICK00415,CUST0279,,2025-01-22,Account Access,High,Open,,,
+TICK00416,CUST0124,SUB0387,2025-07-11,Billing Issue,Critical,Closed,2025-08-14,34.0,Issue resolved satisfactorily
+TICK00417,CUST0354,SUB0521,2025-11-08,Performance Issue,High,Open,,,
+TICK00418,CUST0157,SUB0419,2025-12-28,Product Functionality,High,Closed,2026-08-04,219.0,Very satisfied with the support
+TICK00419,CUST0169,,2024-06-22,Performance Issue,Critical,Resolved,2026-11-04,865.0,Partially satisfied with the resolution
+TICK00420,CUST0067,SUB0275,2026-10-22,Technical Issue,Low,Open,,,
+TICK00421,CUST0213,SUB0576,2026-07-04,Billing Issue,High,Resolved,2026-10-30,118.0,Very satisfied with the support
+TICK00422,CUST0340,SUB0131,2025-01-12,Billing Issue,High,Open,,,
+TICK00423,CUST0418,SUB0070,2025-04-11,Billing Issue,Critical,Resolved,2026-09-19,526.0,Very satisfied with the support
+TICK00424,CUST0250,SUB0326,2024-04-18,Technical Issue,Critical,Open,,,
+TICK00425,CUST0239,,2024-07-30,Billing Issue,High,Resolved,2025-11-01,459.0,Partially satisfied with the resolution
+TICK00426,CUST0488,,2025-05-05,Technical Issue,High,Resolved,2026-11-28,572.0,Resolution took longer than expected
+TICK00427,CUST0047,SUB0253,2024-12-21,Performance Issue,Medium,Resolved,2025-12-15,359.0,Support response was helpful
+TICK00428,CUST0404,SUB0301,2025-03-12,Account Access,Medium,Closed,2026-03-14,367.0,Partially satisfied with the resolution
+TICK00429,CUST0338,SUB0452,2025-03-02,Technical Issue,Medium,Closed,2026-01-29,333.0,Partially satisfied with the resolution
+TICK00430,CUST0141,,2026-08-25,Technical Issue,Low,Resolved,2026-10-30,66.0,Very satisfied with the support
+TICK00431,CUST0067,SUB0275,2026-12-10,Account Access,Low,Resolved,2026-12-11,1.0,Issue resolved satisfactorily
+TICK00432,CUST0250,SUB0326,2024-08-25,Account Access,Low,Open,,,
+TICK00433,CUST0154,SUB0393,2025-06-05,Account Access,Low,Open,,,
+TICK00434,CUST0299,,2025-05-08,Technical Issue,Critical,Resolved,2026-03-14,310.0,Support response was helpful
+TICK00435,CUST0375,SUB0196,2025-03-11,Performance Issue,High,In Progress,,,
+TICK00436,CUST0124,SUB0387,2025-08-21,Integration Issue,Critical,Closed,2025-08-23,2.0,Issue resolved satisfactorily
+TICK00437,CUST0241,SUB0142,2024-10-28,Product Functionality,Medium,In Progress,,,
+TICK00438,CUST0172,SUB0396,2024-06-26,Performance Issue,Low,In Progress,,,
+TICK00439,CUST0387,,2026-09-16,Integration Issue,Low,Closed,2026-12-10,85.0,Partially satisfied with the resolution
+TICK00440,CUST0211,SUB0270,2026-05-31,Product Functionality,Medium,In Progress,,,
+TICK00441,CUST0425,SUB0354,2026-07-29,Technical Issue,Critical,Resolved,2026-11-09,103.0,Very satisfied with the support
+TICK00442,CUST0069,SUB0246,2024-01-29,Billing Issue,Critical,Open,,,
+TICK00443,CUST0426,,2024-02-13,Account Access,Low,In Progress,,,
+TICK00444,CUST0250,SUB0326,2026-12-16,Performance Issue,Critical,Closed,2026-12-20,4.0,Support response was helpful
+TICK00445,CUST0085,,2024-03-12,Integration Issue,Medium,Resolved,2025-08-10,516.0,Resolution took longer than expected
+TICK00446,CUST0305,,2026-06-10,Account Access,High,Closed,2026-09-22,104.0,Support response was helpful
+TICK00447,CUST0316,SUB0494,2026-08-30,Product Functionality,High,Resolved,2026-10-19,50.0,Resolution took longer than expected
+TICK00448,CUST0227,,2026-08-22,Account Access,High,Resolved,2026-09-02,11.0,Very satisfied with the support
+TICK00449,CUST0262,SUB0446,2026-07-03,Integration Issue,High,Closed,2026-11-02,122.0,Very satisfied with the support
+TICK00450,CUST0180,,2024-03-23,Billing Issue,High,Resolved,2026-05-15,783.0,Support response was helpful
+TICK00451,CUST0387,,2025-01-15,Account Access,Medium,Closed,2026-10-03,626.0,Support response was helpful
+TICK00452,CUST0030,SUB0290,2025-06-07,Product Functionality,Medium,Resolved,2026-09-03,453.0,Support response was helpful
+TICK00453,CUST0124,,2024-03-08,Account Access,High,Open,,,
+TICK00454,CUST0376,SUB0479,2024-06-26,Account Access,High,In Progress,,,
+TICK00455,CUST0332,,2026-08-10,Account Access,Critical,Resolved,2026-09-10,31.0,Support response was helpful
+TICK00456,CUST0176,SUB0315,2026-09-14,Performance Issue,Low,Open,,,
+TICK00457,CUST0369,SUB0087,2026-03-29,Performance Issue,Critical,In Progress,,,
+TICK00458,CUST0100,,2026-06-08,Billing Issue,Medium,Resolved,2026-07-11,33.0,Support response was helpful
+TICK00459,CUST0273,SUB0381,2024-11-22,Integration Issue,Medium,Closed,2025-04-14,143.0,Support response was helpful
+TICK00460,CUST0255,SUB0463,2025-11-21,Integration Issue,Medium,Open,,,
+TICK00461,CUST0019,SUB0136,2026-08-23,Performance Issue,Low,Open,,,
+TICK00462,CUST0279,SUB0367,2024-10-18,Performance Issue,Medium,Resolved,2024-11-21,34.0,Support response was helpful
+TICK00463,CUST0381,,2025-07-01,Billing Issue,Medium,In Progress,,,
+TICK00464,CUST0455,SUB0436,2024-09-10,Performance Issue,Medium,Resolved,2025-09-20,375.0,Partially satisfied with the resolution
+TICK00465,CUST0325,,2024-06-17,Billing Issue,High,Closed,2026-12-16,912.0,Very satisfied with the support
+TICK00466,CUST0321,SUB0249,2026-08-09,Billing Issue,Critical,Open,,,
+TICK00467,CUST0304,SUB0579,2026-01-31,Performance Issue,Low,Closed,2026-09-03,215.0,Very satisfied with the support
+TICK00468,CUST0338,SUB0452,2026-03-01,Product Functionality,High,Resolved,2026-08-05,157.0,Resolution took longer than expected
+TICK00469,CUST0373,SUB0350,2024-07-15,Product Functionality,Critical,In Progress,,,
+TICK00470,CUST0238,,2024-11-18,Account Access,High,Open,,,
+TICK00471,CUST0166,SUB0444,2026-07-11,Billing Issue,Critical,Resolved,2026-12-15,157.0,Support response was helpful
+TICK00472,CUST0135,SUB0100,2026-12-13,Integration Issue,Medium,Open,,,
+TICK00473,CUST0114,SUB0399,2026-11-26,Billing Issue,Medium,Open,,,
+TICK00474,CUST0356,,2025-05-02,Billing Issue,Low,Resolved,2026-12-18,595.0,Partially satisfied with the resolution
+TICK00475,CUST0494,SUB0189,2024-06-14,Performance Issue,Low,In Progress,,,
+TICK00476,CUST0170,,2026-06-11,Account Access,Critical,Open,,,
+TICK00477,CUST0207,SUB0182,2025-09-01,Account Access,Critical,Closed,2025-10-18,47.0,Resolution took longer than expected
+TICK00478,CUST0425,SUB0354,2025-05-20,Billing Issue,High,Open,,,
+TICK00479,CUST0456,,2025-04-18,Integration Issue,High,In Progress,,,
+TICK00480,CUST0159,,2026-08-19,Account Access,Medium,In Progress,,,
+TICK00481,CUST0053,SUB0207,2025-05-10,Performance Issue,Critical,Resolved,2025-12-06,210.0,Very satisfied with the support
+TICK00482,CUST0347,SUB0055,2025-06-10,Integration Issue,High,Resolved,2025-06-17,7.0,Support response was helpful
+TICK00483,CUST0285,SUB0056,2025-08-08,Account Access,High,Closed,2026-09-10,398.0,Resolution took longer than expected
+TICK00484,CUST0102,,2024-04-29,Integration Issue,Critical,In Progress,,,
+TICK00485,CUST0017,,2024-07-05,Technical Issue,Medium,Closed,2025-01-29,208.0,Partially satisfied with the resolution
+TICK00486,CUST0344,,2024-12-09,Product Functionality,Critical,Closed,2025-07-06,209.0,Support response was helpful
+TICK00487,CUST0088,,2025-02-22,Product Functionality,Critical,Resolved,2026-09-22,577.0,Support response was helpful
+TICK00488,CUST0307,,2026-05-22,Performance Issue,Critical,Open,,,
+TICK00489,CUST0409,,2024-09-10,Technical Issue,Low,Resolved,2026-03-25,561.0,Very satisfied with the support
+TICK00490,CUST0221,SUB0342,2026-06-24,Billing Issue,Medium,Closed,2026-09-11,79.0,Resolution took longer than expected
+TICK00491,CUST0474,SUB0569,2026-08-18,Integration Issue,High,Resolved,2026-11-06,80.0,Resolution took longer than expected
+TICK00492,CUST0047,SUB0253,2024-04-29,Integration Issue,Low,In Progress,,,
+TICK00493,CUST0254,,2026-04-29,Product Functionality,High,Open,,,
+TICK00494,CUST0008,SUB0359,2025-05-20,Performance Issue,High,Closed,2026-08-08,445.0,Very satisfied with the support
+TICK00495,CUST0428,,2026-10-08,Billing Issue,Medium,Closed,2026-12-17,70.0,Issue resolved satisfactorily
+TICK00496,CUST0382,SUB0084,2024-09-24,Integration Issue,Low,Resolved,2025-10-27,398.0,Partially satisfied with the resolution
+TICK00497,CUST0177,,2024-06-28,Integration Issue,Medium,Closed,2026-01-04,555.0,Resolution took longer than expected
+TICK00498,CUST0379,SUB0211,2026-12-18,Integration Issue,Medium,Closed,2026-12-19,1.0,Support response was helpful
+TICK00499,CUST0418,SUB0070,2026-04-05,Integration Issue,High,In Progress,,,
+TICK00500,CUST0258,,2024-11-19,Performance Issue,High,Open,,,
+TICK00501,CUST0077,,2026-11-13,Integration Issue,Critical,Resolved,2026-12-08,25.0,Very satisfied with the support
+TICK00502,CUST0488,,2025-06-27,Billing Issue,High,In Progress,,,
+TICK00503,CUST0184,SUB0365,2025-11-06,Billing Issue,Low,In Progress,,,
+TICK00504,CUST0420,,2025-12-29,Account Access,Low,In Progress,,,
+TICK00505,CUST0259,,2024-01-11,Integration Issue,Low,In Progress,,,
+TICK00506,CUST0170,SUB0114,2025-08-18,Account Access,Critical,Open,,,
+TICK00507,CUST0464,,2024-04-30,Billing Issue,Critical,Closed,2025-01-20,265.0,Partially satisfied with the resolution
+TICK00508,CUST0142,SUB0296,2024-06-16,Account Access,Low,In Progress,,,
+TICK00509,CUST0091,,2025-11-23,Technical Issue,Medium,Closed,2026-11-15,357.0,Resolution took longer than expected
+TICK00510,CUST0180,SUB0496,2026-10-26,Performance Issue,Low,Open,,,
+TICK00511,CUST0022,SUB0539,2024-09-08,Product Functionality,Medium,In Progress,,,
+TICK00512,CUST0111,SUB0322,2026-04-01,Technical Issue,Low,In Progress,,,
+TICK00513,CUST0264,,2024-01-01,Technical Issue,Medium,Resolved,2026-09-13,986.0,Support response was helpful
+TICK00514,CUST0405,SUB0467,2024-03-04,Technical Issue,Medium,Resolved,2026-06-12,830.0,Resolution took longer than expected
+TICK00515,CUST0439,,2024-07-08,Product Functionality,Low,Closed,2026-08-12,765.0,Issue resolved satisfactorily
+TICK00516,CUST0307,,2024-08-25,Billing Issue,Critical,Resolved,2024-10-01,37.0,Resolution took longer than expected
+TICK00517,CUST0173,,2024-07-13,Performance Issue,Medium,Closed,2026-01-09,545.0,Partially satisfied with the resolution
+TICK00518,CUST0042,SUB0248,2024-06-06,Account Access,Low,Open,,,
+TICK00519,CUST0329,SUB0516,2025-02-21,Performance Issue,Medium,Resolved,2025-03-10,17.0,Partially satisfied with the resolution
+TICK00520,CUST0471,SUB0295,2026-05-15,Technical Issue,Medium,In Progress,,,
+TICK00521,CUST0107,SUB0465,2025-02-02,Product Functionality,High,In Progress,,,
+TICK00522,CUST0493,,2025-06-27,Technical Issue,Low,In Progress,,,
+TICK00523,CUST0245,SUB0278,2026-08-22,Account Access,High,Resolved,2026-10-10,49.0,Support response was helpful
+TICK00524,CUST0367,,2024-01-15,Account Access,Critical,Open,,,
+TICK00525,CUST0035,,2025-01-06,Account Access,Medium,Open,,,
+TICK00526,CUST0333,SUB0325,2026-03-06,Integration Issue,High,Open,,,
+TICK00527,CUST0220,,2024-07-10,Billing Issue,Low,Open,,,
+TICK00528,CUST0284,SUB0195,2024-06-16,Technical Issue,Medium,In Progress,,,
+TICK00529,CUST0448,SUB0030,2025-02-04,Technical Issue,Medium,Resolved,2026-02-04,365.0,Very satisfied with the support
+TICK00530,CUST0448,SUB0276,2024-10-04,Technical Issue,Critical,In Progress,,,
+TICK00531,CUST0114,,2025-08-05,Performance Issue,High,Closed,2026-05-16,284.0,Very satisfied with the support
+TICK00532,CUST0359,,2024-08-03,Technical Issue,Critical,Open,,,
+TICK00533,CUST0293,SUB0203,2025-08-13,Product Functionality,Low,Resolved,2025-11-04,83.0,Issue resolved satisfactorily
+TICK00534,CUST0034,,2024-04-10,Billing Issue,Critical,Open,,,
+TICK00535,CUST0266,,2025-07-15,Technical Issue,Low,Resolved,2026-04-02,261.0,Partially satisfied with the resolution
+TICK00536,CUST0430,,2024-06-03,Performance Issue,Critical,Open,,,
+TICK00537,CUST0132,,2025-04-28,Product Functionality,Critical,Resolved,2026-01-22,269.0,Resolution took longer than expected
+TICK00538,CUST0290,SUB0244,2026-04-07,Technical Issue,High,Open,,,
+TICK00539,CUST0212,SUB0533,2025-06-21,Product Functionality,Critical,Closed,2026-02-01,225.0,Very satisfied with the support
+TICK00540,CUST0327,SUB0202,2024-03-24,Account Access,High,In Progress,,,
+TICK00541,CUST0312,SUB0112,2025-09-16,Billing Issue,Low,Resolved,2026-07-30,317.0,Resolution took longer than expected
+TICK00542,CUST0233,,2026-06-26,Account Access,Medium,Resolved,2026-08-13,48.0,Very satisfied with the support
+TICK00543,CUST0148,,2026-03-10,Integration Issue,Low,Resolved,2026-06-17,99.0,Issue resolved satisfactorily
+TICK00544,CUST0050,SUB0188,2026-10-11,Billing Issue,Critical,Open,,,
+TICK00545,CUST0241,SUB0142,2026-11-28,Product Functionality,Low,In Progress,,,
+TICK00546,CUST0495,SUB0418,2024-09-22,Integration Issue,Critical,Closed,2024-12-17,86.0,Issue resolved satisfactorily
+TICK00547,CUST0389,SUB0362,2026-03-28,Account Access,Low,In Progress,,,
+TICK00548,CUST0158,SUB0052,2025-07-07,Account Access,Critical,Closed,2025-08-23,47.0,Issue resolved satisfactorily
+TICK00549,CUST0203,SUB0104,2026-10-16,Performance Issue,Critical,Resolved,2026-10-21,5.0,Support response was helpful
+TICK00550,CUST0033,SUB0371,2024-09-27,Billing Issue,Low,In Progress,,,
+TICK00551,CUST0166,,2025-01-02,Billing Issue,High,In Progress,,,
+TICK00552,CUST0175,SUB0500,2024-03-10,Technical Issue,High,Resolved,2025-11-14,614.0,Partially satisfied with the resolution
+TICK00553,CUST0450,,2025-01-03,Technical Issue,High,Open,,,
+TICK00554,CUST0174,,2024-01-17,Performance Issue,High,In Progress,,,
+TICK00555,CUST0170,SUB0075,2025-01-20,Performance Issue,Low,Resolved,2026-02-04,380.0,Partially satisfied with the resolution
+TICK00556,CUST0009,,2025-04-15,Product Functionality,Medium,In Progress,,,
+TICK00557,CUST0077,,2024-09-10,Technical Issue,Low,In Progress,,,
+TICK00558,CUST0472,SUB0083,2025-06-12,Performance Issue,Medium,Open,,,
+TICK00559,CUST0406,SUB0119,2025-07-29,Technical Issue,Critical,In Progress,,,
+TICK00560,CUST0136,SUB0271,2026-08-11,Account Access,Medium,Resolved,2026-08-22,11.0,Support response was helpful
+TICK00561,CUST0050,SUB0188,2024-10-28,Billing Issue,Low,In Progress,,,
+TICK00562,CUST0252,SUB0348,2026-10-25,Technical Issue,Low,Open,,,
+TICK00563,CUST0412,,2026-02-23,Billing Issue,High,In Progress,,,
+TICK00564,CUST0499,,2026-08-06,Integration Issue,Critical,In Progress,,,
+TICK00565,CUST0348,,2026-10-29,Account Access,Critical,Resolved,2026-12-17,49.0,Resolution took longer than expected
+TICK00566,CUST0444,,2025-03-12,Performance Issue,High,In Progress,,,
+TICK00567,CUST0101,SUB0191,2024-11-01,Product Functionality,High,Resolved,2026-12-06,765.0,Support response was helpful
+TICK00568,CUST0066,SUB0139,2025-10-31,Technical Issue,Low,Closed,2026-07-27,269.0,Very satisfied with the support
+TICK00569,CUST0388,,2024-02-21,Product Functionality,Low,In Progress,,,
+TICK00570,CUST0129,SUB0587,2026-12-15,Billing Issue,Critical,In Progress,,,
+TICK00571,CUST0004,SUB0453,2026-03-23,Account Access,Critical,Closed,2026-10-02,193.0,Issue resolved satisfactorily
+TICK00572,CUST0273,,2026-10-11,Product Functionality,High,Closed,2026-10-21,10.0,Support response was helpful
+TICK00573,CUST0029,SUB0454,2025-03-01,Technical Issue,Medium,Closed,2026-09-20,568.0,Resolution took longer than expected
+TICK00574,CUST0310,SUB0461,2024-10-06,Account Access,Medium,Open,,,
+TICK00575,CUST0337,SUB0291,2025-08-28,Performance Issue,Low,Resolved,2026-10-06,404.0,Resolution took longer than expected
+TICK00576,CUST0113,,2024-09-06,Technical Issue,Critical,Open,,,
+TICK00577,CUST0143,SUB0213,2024-10-18,Integration Issue,Critical,Resolved,2025-10-13,360.0,Partially satisfied with the resolution
+TICK00578,CUST0160,,2025-02-23,Billing Issue,Low,Closed,2025-06-02,99.0,Issue resolved satisfactorily
+TICK00579,CUST0350,SUB0212,2025-04-10,Billing Issue,High,Closed,2025-09-25,168.0,Very satisfied with the support
+TICK00580,CUST0222,,2026-08-15,Technical Issue,Low,Open,,,
+TICK00581,CUST0385,,2025-02-25,Performance Issue,High,In Progress,,,
+TICK00582,CUST0151,SUB0548,2026-01-16,Performance Issue,High,Closed,2026-12-02,320.0,Issue resolved satisfactorily
+TICK00583,CUST0376,SUB0370,2026-09-02,Integration Issue,Critical,Open,,,
+TICK00584,CUST0486,,2024-09-24,Technical Issue,High,In Progress,,,
+TICK00585,CUST0256,SUB0183,2026-07-23,Account Access,Medium,In Progress,,,
+TICK00586,CUST0252,SUB0348,2025-03-07,Billing Issue,Low,In Progress,,,
+TICK00587,CUST0086,,2025-10-20,Product Functionality,Low,Closed,2025-10-27,7.0,Resolution took longer than expected
+TICK00588,CUST0231,SUB0229,2025-10-01,Performance Issue,Medium,Closed,2026-07-12,284.0,Partially satisfied with the resolution
+TICK00589,CUST0159,,2026-10-13,Product Functionality,Low,Closed,2026-10-15,2.0,Support response was helpful
+TICK00590,CUST0207,SUB0218,2026-04-03,Technical Issue,Low,Closed,2026-10-13,193.0,Support response was helpful
+TICK00591,CUST0083,SUB0164,2024-09-03,Billing Issue,Medium,Open,,,
+TICK00592,CUST0298,SUB0577,2026-10-28,Account Access,Medium,Closed,2026-12-02,35.0,Resolution took longer than expected
+TICK00593,CUST0391,SUB0021,2025-06-19,Performance Issue,Medium,In Progress,,,
+TICK00594,CUST0102,,2025-09-05,Performance Issue,High,Closed,2026-06-23,291.0,Support response was helpful
+TICK00595,CUST0340,SUB0131,2026-04-01,Performance Issue,Critical,Open,,,
+TICK00596,CUST0455,SUB0262,2025-04-19,Technical Issue,Medium,In Progress,,,
+TICK00597,CUST0130,SUB0284,2025-02-25,Product Functionality,High,Open,,,
+TICK00598,CUST0058,SUB0585,2026-06-05,Product Functionality,Low,In Progress,,,
+TICK00599,CUST0496,SUB0080,2024-02-29,Account Access,Medium,Closed,2024-08-27,180.0,Partially satisfied with the resolution
+TICK00600,CUST0388,,2025-09-20,Integration Issue,Medium,Closed,2026-01-27,129.0,Very satisfied with the support
+TICK00601,CUST0049,,2026-04-21,Performance Issue,High,Resolved,2026-12-13,236.0,Resolution took longer than expected
+TICK00602,CUST0378,SUB0591,2025-06-12,Billing Issue,Low,In Progress,,,
+TICK00603,CUST0256,SUB0183,2024-08-01,Billing Issue,Critical,In Progress,,,
+TICK00604,CUST0466,,2025-11-20,Integration Issue,Critical,In Progress,,,
+TICK00605,CUST0251,,2026-05-25,Integration Issue,Critical,Closed,2026-09-26,124.0,Resolution took longer than expected
+TICK00606,CUST0291,SUB0520,2024-05-27,Billing Issue,High,Open,,,
+TICK00607,CUST0249,SUB0592,2025-12-09,Billing Issue,Low,Resolved,2026-03-10,91.0,Partially satisfied with the resolution
+TICK00608,CUST0403,SUB0558,2025-01-28,Billing Issue,Low,Closed,2026-03-19,415.0,Issue resolved satisfactorily
+TICK00609,CUST0187,,2024-03-08,Technical Issue,Low,Open,,,
+TICK00610,CUST0115,SUB0261,2025-09-22,Integration Issue,Low,Resolved,2026-02-13,144.0,Support response was helpful
+TICK00611,CUST0384,,2025-05-29,Account Access,Medium,Open,,,
+TICK00612,CUST0134,SUB0531,2024-01-27,Technical Issue,Low,Closed,2024-08-13,199.0,Partially satisfied with the resolution
+TICK00613,CUST0398,SUB0405,2026-07-31,Performance Issue,Low,Resolved,2026-08-22,22.0,Resolution took longer than expected
+TICK00614,CUST0464,,2024-02-24,Account Access,Critical,Closed,2026-09-26,945.0,Support response was helpful
+TICK00615,CUST0199,SUB0099,2026-03-18,Technical Issue,Low,In Progress,,,
+TICK00616,CUST0390,SUB0256,2026-06-04,Product Functionality,Medium,In Progress,,,
+TICK00617,CUST0030,SUB0290,2026-06-17,Billing Issue,High,Resolved,2026-11-22,158.0,Partially satisfied with the resolution
+TICK00618,CUST0054,,2026-01-15,Product Functionality,Critical,In Progress,,,
+TICK00619,CUST0081,SUB0385,2026-08-14,Technical Issue,Low,Open,,,
+TICK00620,CUST0349,,2024-07-15,Account Access,Critical,In Progress,,,
+TICK00621,CUST0321,SUB0249,2024-01-10,Integration Issue,Critical,Resolved,2026-04-21,832.0,Very satisfied with the support
+TICK00622,CUST0283,SUB0283,2024-05-08,Technical Issue,High,Closed,2024-11-29,205.0,Resolution took longer than expected
+TICK00623,CUST0257,SUB0519,2025-08-23,Billing Issue,Medium,Closed,2026-01-10,140.0,Resolution took longer than expected
+TICK00624,CUST0453,SUB0063,2026-02-22,Billing Issue,Medium,Closed,2026-09-12,202.0,Partially satisfied with the resolution
+TICK00625,CUST0337,SUB0291,2026-03-17,Product Functionality,High,Closed,2026-10-01,198.0,Partially satisfied with the resolution
+TICK00626,CUST0317,,2025-06-26,Account Access,Low,Resolved,2026-06-23,362.0,Support response was helpful
+TICK00627,CUST0141,,2025-06-01,Product Functionality,Low,In Progress,,,
+TICK00628,CUST0130,,2026-01-16,Billing Issue,Critical,Closed,2026-04-12,86.0,Very satisfied with the support
+TICK00629,CUST0332,,2025-07-12,Performance Issue,Critical,Resolved,2026-03-01,232.0,Very satisfied with the support
+TICK00630,CUST0133,SUB0268,2025-04-30,Account Access,High,Resolved,2026-11-18,567.0,Issue resolved satisfactorily
+TICK00631,CUST0396,SUB0033,2026-02-06,Billing Issue,Medium,In Progress,,,
+TICK00632,CUST0374,SUB0026,2025-01-21,Billing Issue,Low,In Progress,,,
+TICK00633,CUST0209,,2025-09-12,Performance Issue,Low,Resolved,2026-11-01,415.0,Issue resolved satisfactorily
+TICK00634,CUST0244,SUB0274,2024-04-23,Product Functionality,Low,Resolved,2024-04-24,1.0,Partially satisfied with the resolution
+TICK00635,CUST0112,SUB0553,2024-03-01,Product Functionality,Low,Open,,,
+TICK00636,CUST0411,SUB0076,2026-04-14,Product Functionality,Medium,Closed,2026-09-22,161.0,Very satisfied with the support
+TICK00637,CUST0222,,2025-08-19,Account Access,Critical,Resolved,2026-07-16,331.0,Partially satisfied with the resolution
+TICK00638,CUST0137,SUB0556,2026-06-03,Performance Issue,Low,In Progress,,,
+TICK00639,CUST0112,SUB0553,2026-09-21,Billing Issue,Critical,Resolved,2026-10-05,14.0,Resolution took longer than expected
+TICK00640,CUST0305,,2024-04-19,Performance Issue,High,Open,,,
+TICK00641,CUST0028,SUB0441,2025-01-01,Performance Issue,Critical,Closed,2025-02-15,45.0,Partially satisfied with the resolution
+TICK00642,CUST0412,,2025-11-02,Technical Issue,Critical,Resolved,2026-07-25,265.0,Resolution took longer than expected
+TICK00643,CUST0304,SUB0575,2026-08-19,Billing Issue,Medium,In Progress,,,
+TICK00644,CUST0442,,2026-05-24,Technical Issue,High,Resolved,2026-07-18,55.0,Resolution took longer than expected
+TICK00645,CUST0229,SUB0507,2025-07-06,Performance Issue,Critical,In Progress,,,
+TICK00646,CUST0438,SUB0451,2025-01-10,Account Access,Low,In Progress,,,
+TICK00647,CUST0390,SUB0256,2026-12-17,Account Access,High,Closed,2026-12-20,3.0,Issue resolved satisfactorily
+TICK00648,CUST0247,,2024-09-02,Billing Issue,Medium,In Progress,,,
+TICK00649,CUST0453,SUB0063,2025-03-23,Integration Issue,Low,In Progress,,,
+TICK00650,CUST0097,,2025-06-03,Product Functionality,High,Open,,,
+TICK00651,CUST0359,,2025-02-28,Billing Issue,Critical,Closed,2026-07-25,512.0,Partially satisfied with the resolution
+TICK00652,CUST0005,SUB0012,2026-09-29,Integration Issue,Low,Open,,,
+TICK00653,CUST0322,SUB0013,2026-01-14,Technical Issue,Low,Closed,2026-05-30,136.0,Issue resolved satisfactorily
+TICK00654,CUST0254,,2026-07-20,Integration Issue,Medium,Resolved,2026-11-09,112.0,Very satisfied with the support
+TICK00655,CUST0375,SUB0196,2024-01-22,Billing Issue,High,Resolved,2026-08-26,947.0,Support response was helpful
+TICK00656,CUST0222,,2025-11-03,Performance Issue,High,Open,,,
+TICK00657,CUST0445,,2025-06-21,Integration Issue,Medium,Closed,2025-12-27,189.0,Very satisfied with the support
+TICK00658,CUST0030,SUB0290,2024-08-29,Account Access,Medium,Closed,2026-11-29,822.0,Resolution took longer than expected
+TICK00659,CUST0126,,2024-06-18,Account Access,Critical,Resolved,2026-07-22,764.0,Very satisfied with the support
+TICK00660,CUST0258,SUB0067,2025-07-01,Technical Issue,High,In Progress,,,
+TICK00661,CUST0013,SUB0227,2024-03-09,Account Access,High,Closed,2024-03-14,5.0,Resolution took longer than expected
+TICK00662,CUST0080,,2024-04-20,Technical Issue,High,In Progress,,,
+TICK00663,CUST0106,SUB0017,2024-09-23,Integration Issue,Critical,Closed,2025-04-11,200.0,Support response was helpful
+TICK00664,CUST0011,SUB0115,2025-05-18,Product Functionality,Critical,Resolved,2026-02-13,271.0,Issue resolved satisfactorily
+TICK00665,CUST0126,,2024-08-28,Product Functionality,High,Open,,,
+TICK00666,CUST0412,,2026-08-06,Billing Issue,Medium,Open,,,
+TICK00667,CUST0061,,2026-01-01,Billing Issue,Low,Resolved,2026-01-03,2.0,Issue resolved satisfactorily
+TICK00668,CUST0150,,2024-06-09,Performance Issue,Medium,Open,,,
+TICK00669,CUST0389,SUB0362,2026-11-25,Billing Issue,Low,Resolved,2026-12-11,16.0,Issue resolved satisfactorily
+TICK00670,CUST0401,SUB0029,2024-04-24,Product Functionality,High,Resolved,2026-04-19,725.0,Partially satisfied with the resolution
+TICK00671,CUST0112,SUB0553,2026-06-27,Account Access,Critical,In Progress,,,
+TICK00672,CUST0301,SUB0109,2025-07-08,Performance Issue,High,Resolved,2026-03-07,242.0,Very satisfied with the support
+TICK00673,CUST0425,,2024-06-22,Integration Issue,Medium,Closed,2024-11-17,148.0,Support response was helpful
+TICK00674,CUST0392,SUB0434,2026-06-13,Product Functionality,Medium,Resolved,2026-07-08,25.0,Very satisfied with the support
+TICK00675,CUST0176,SUB0351,2026-01-17,Performance Issue,Critical,Closed,2026-10-14,270.0,Very satisfied with the support
+TICK00676,CUST0339,SUB0505,2025-11-24,Integration Issue,Low,In Progress,,,
+TICK00677,CUST0028,SUB0441,2026-05-16,Performance Issue,High,Resolved,2026-07-22,67.0,Very satisfied with the support
+TICK00678,CUST0233,,2025-11-24,Technical Issue,High,Resolved,2026-09-19,299.0,Issue resolved satisfactorily
+TICK00679,CUST0454,SUB0596,2024-03-03,Integration Issue,Medium,Resolved,2024-12-23,295.0,Partially satisfied with the resolution
+TICK00680,CUST0365,SUB0133,2025-11-11,Technical Issue,Critical,Closed,2026-09-11,304.0,Resolution took longer than expected
+TICK00681,CUST0178,SUB0220,2026-01-24,Product Functionality,Low,Open,,,
+TICK00682,CUST0260,,2024-10-01,Performance Issue,Medium,Closed,2025-12-24,449.0,Resolution took longer than expected
+TICK00683,CUST0154,SUB0393,2026-10-14,Account Access,High,Resolved,2026-11-06,23.0,Resolution took longer than expected
+TICK00684,CUST0146,SUB0389,2024-09-15,Billing Issue,Critical,In Progress,,,
+TICK00685,CUST0436,SUB0238,2026-09-15,Integration Issue,Critical,Open,,,
+TICK00686,CUST0009,,2025-08-06,Product Functionality,High,Resolved,2026-05-13,280.0,Resolution took longer than expected
+TICK00687,CUST0292,,2026-05-02,Account Access,High,Open,,,
+TICK00688,CUST0224,,2025-02-08,Performance Issue,High,Closed,2026-12-14,674.0,Partially satisfied with the resolution
+TICK00689,CUST0061,SUB0230,2025-03-28,Product Functionality,Low,In Progress,,,
+TICK00690,CUST0398,SUB0405,2025-06-23,Integration Issue,Low,Closed,2026-04-27,308.0,Issue resolved satisfactorily
+TICK00691,CUST0401,SUB0029,2026-10-02,Billing Issue,Critical,Closed,2026-11-17,46.0,Support response was helpful
+TICK00692,CUST0413,,2025-08-02,Product Functionality,Low,In Progress,,,
+TICK00693,CUST0142,,2024-04-11,Technical Issue,High,Resolved,2026-12-20,983.0,Resolution took longer than expected
+TICK00694,CUST0173,,2025-08-16,Product Functionality,High,Resolved,2026-11-13,454.0,Resolution took longer than expected
+TICK00695,CUST0473,SUB0586,2024-09-08,Account Access,Medium,In Progress,,,
+TICK00696,CUST0191,SUB0123,2026-04-29,Account Access,Low,Resolved,2026-11-09,194.0,Issue resolved satisfactorily
+TICK00697,CUST0155,SUB0232,2024-03-02,Integration Issue,Critical,Open,,,
+TICK00698,CUST0151,SUB0548,2024-06-30,Product Functionality,High,Closed,2026-01-23,572.0,Resolution took longer than expected
+TICK00699,CUST0393,SUB0483,2026-07-24,Integration Issue,Medium,In Progress,,,
+TICK00700,CUST0201,SUB0490,2025-05-11,Technical Issue,Critical,Open,,,
+TICK00701,CUST0269,SUB0120,2024-02-20,Technical Issue,Low,Resolved,2026-03-22,761.0,Very satisfied with the support
+TICK00702,CUST0101,SUB0191,2024-08-09,Product Functionality,Medium,In Progress,,,
+TICK00703,CUST0023,SUB0408,2024-04-09,Technical Issue,Medium,In Progress,,,
+TICK00704,CUST0363,SUB0546,2025-05-12,Account Access,Low,In Progress,,,
+TICK00705,CUST0466,,2025-04-28,Integration Issue,Critical,In Progress,,,
+TICK00706,CUST0484,SUB0415,2025-03-08,Integration Issue,High,Resolved,2026-06-11,460.0,Very satisfied with the support
+TICK00707,CUST0051,,2026-04-24,Account Access,Critical,Closed,2026-06-26,63.0,Resolution took longer than expected
+TICK00708,CUST0451,SUB0111,2024-01-17,Integration Issue,Medium,Resolved,2026-12-01,1049.0,Issue resolved satisfactorily
+TICK00709,CUST0096,SUB0314,2026-06-09,Product Functionality,Critical,Resolved,2026-07-17,38.0,Partially satisfied with the resolution
+TICK00710,CUST0158,SUB0052,2025-06-11,Account Access,Medium,In Progress,,,
+TICK00711,CUST0390,SUB0256,2026-04-12,Billing Issue,Critical,Resolved,2026-08-22,132.0,Issue resolved satisfactorily
+TICK00712,CUST0350,SUB0305,2026-06-27,Product Functionality,High,In Progress,,,
+TICK00713,CUST0160,,2026-07-02,Performance Issue,Low,Resolved,2026-09-05,65.0,Partially satisfied with the resolution
+TICK00714,CUST0418,SUB0081,2025-05-25,Technical Issue,High,Resolved,2026-08-15,447.0,Partially satisfied with the resolution
+TICK00715,CUST0160,,2025-02-05,Integration Issue,High,Open,,,
+TICK00716,CUST0483,SUB0092,2024-01-23,Integration Issue,Critical,Resolved,2026-03-28,795.0,Partially satisfied with the resolution
+TICK00717,CUST0215,SUB0197,2024-05-10,Technical Issue,Medium,In Progress,,,
+TICK00718,CUST0296,,2024-10-25,Billing Issue,Medium,Resolved,2025-11-21,392.0,Very satisfied with the support
+TICK00719,CUST0252,,2024-04-17,Billing Issue,Critical,In Progress,,,
+TICK00720,CUST0118,,2025-07-06,Technical Issue,Critical,Open,,,
+TICK00721,CUST0105,,2026-10-04,Product Functionality,High,Closed,2026-12-07,64.0,Support response was helpful
+TICK00722,CUST0027,SUB0358,2025-11-02,Integration Issue,Critical,Resolved,2026-10-13,345.0,Partially satisfied with the resolution
+TICK00723,CUST0340,SUB0131,2026-07-31,Integration Issue,Critical,Open,,,
+TICK00724,CUST0028,SUB0441,2024-05-17,Performance Issue,Medium,Closed,2026-02-28,652.0,Partially satisfied with the resolution
+TICK00725,CUST0334,SUB0540,2025-06-24,Billing Issue,Critical,In Progress,,,
+TICK00726,CUST0085,,2026-01-22,Account Access,Low,Resolved,2026-09-01,222.0,Resolution took longer than expected
+TICK00727,CUST0099,,2025-06-02,Billing Issue,Low,Open,,,
+TICK00728,CUST0150,,2026-11-10,Account Access,Critical,Resolved,2026-12-09,29.0,Issue resolved satisfactorily
+TICK00729,CUST0444,SUB0511,2025-05-26,Product Functionality,Low,Open,,,
+TICK00730,CUST0293,SUB0328,2024-02-14,Product Functionality,Critical,Resolved,2024-09-08,207.0,Support response was helpful
+TICK00731,CUST0115,SUB0261,2024-04-11,Integration Issue,Low,Resolved,2024-10-20,192.0,Support response was helpful
+TICK00732,CUST0427,SUB0469,2026-05-16,Account Access,Medium,In Progress,,,
+TICK00733,CUST0438,SUB0144,2025-07-25,Billing Issue,Medium,In Progress,,,
+TICK00734,CUST0281,,2026-04-03,Technical Issue,Low,Closed,2026-04-25,22.0,Issue resolved satisfactorily
+TICK00735,CUST0187,,2024-06-15,Integration Issue,High,Resolved,2025-09-28,470.0,Resolution took longer than expected
+TICK00736,CUST0298,SUB0577,2026-01-11,Integration Issue,Low,Resolved,2026-03-19,67.0,Partially satisfied with the resolution
+TICK00737,CUST0010,SUB0416,2026-05-29,Technical Issue,Low,Resolved,2026-07-23,55.0,Resolution took longer than expected
+TICK00738,CUST0463,,2025-01-31,Technical Issue,High,Open,,,
+TICK00739,CUST0322,SUB0013,2024-09-09,Billing Issue,Low,Closed,2024-11-26,78.0,Issue resolved satisfactorily
+TICK00740,CUST0305,,2024-10-13,Technical Issue,Critical,Closed,2025-08-03,294.0,Resolution took longer than expected
+TICK00741,CUST0412,,2026-07-30,Technical Issue,High,Closed,2026-09-29,61.0,Support response was helpful
+TICK00742,CUST0023,SUB0045,2024-09-15,Account Access,High,In Progress,,,
+TICK00743,CUST0410,,2026-04-27,Account Access,Critical,Resolved,2026-08-06,101.0,Issue resolved satisfactorily
+TICK00744,CUST0090,SUB0581,2024-06-26,Account Access,High,Resolved,2025-11-30,522.0,Issue resolved satisfactorily
+TICK00745,CUST0215,SUB0103,2026-07-18,Product Functionality,High,Resolved,2026-08-25,38.0,Partially satisfied with the resolution
+TICK00746,CUST0234,SUB0438,2025-05-10,Account Access,Critical,Open,,,
+TICK00747,CUST0074,SUB0580,2024-08-18,Technical Issue,Low,Resolved,2026-09-23,766.0,Partially satisfied with the resolution
+TICK00748,CUST0282,SUB0510,2024-01-06,Product Functionality,Critical,Open,,,
+TICK00749,CUST0396,,2024-12-30,Technical Issue,Low,Closed,2026-04-08,464.0,Very satisfied with the support
+TICK00750,CUST0104,SUB0210,2026-01-17,Billing Issue,Medium,In Progress,,,
+TICK00751,CUST0009,,2026-01-28,Product Functionality,High,Resolved,2026-03-10,41.0,Partially satisfied with the resolution
+TICK00752,CUST0170,SUB0075,2026-06-24,Integration Issue,High,In Progress,,,
+TICK00753,CUST0075,,2026-12-17,Billing Issue,Low,In Progress,,,
+TICK00754,CUST0139,,2025-06-26,Account Access,High,Resolved,2025-10-17,113.0,Very satisfied with the support
+TICK00755,CUST0013,,2024-03-11,Product Functionality,Low,Open,,,
+TICK00756,CUST0166,SUB0444,2025-10-09,Technical Issue,Low,In Progress,,,
+TICK00757,CUST0098,SUB0192,2025-05-22,Billing Issue,Critical,In Progress,,,
+TICK00758,CUST0392,SUB0434,2026-09-14,Performance Issue,High,Resolved,2026-10-08,24.0,Partially satisfied with the resolution
+TICK00759,CUST0359,,2024-01-06,Integration Issue,High,Open,,,
+TICK00760,CUST0208,SUB0512,2025-04-22,Account Access,Critical,Open,,,
+TICK00761,CUST0328,SUB0484,2026-08-05,Technical Issue,High,Closed,2026-08-20,15.0,Issue resolved satisfactorily
+TICK00762,CUST0420,SUB0535,2024-12-13,Integration Issue,Medium,In Progress,,,
+TICK00763,CUST0472,SUB0083,2024-07-08,Account Access,High,Closed,2025-12-31,541.0,Issue resolved satisfactorily
+TICK00764,CUST0233,,2026-06-29,Product Functionality,Low,Resolved,2026-11-30,154.0,Issue resolved satisfactorily
+TICK00765,CUST0253,,2025-04-29,Performance Issue,Medium,Open,,,
+TICK00766,CUST0391,SUB0002,2025-12-11,Performance Issue,High,Open,,,
+TICK00767,CUST0397,SUB0225,2025-05-21,Performance Issue,Low,Closed,2025-12-23,216.0,Partially satisfied with the resolution
+TICK00768,CUST0148,,2024-02-27,Integration Issue,High,Resolved,2024-05-25,88.0,Partially satisfied with the resolution
+TICK00769,CUST0180,SUB0496,2025-12-27,Billing Issue,High,In Progress,,,
+TICK00770,CUST0477,,2026-08-14,Technical Issue,Critical,Closed,2026-11-16,94.0,Issue resolved satisfactorily
+TICK00771,CUST0296,,2025-01-03,Technical Issue,Critical,Resolved,2026-03-14,435.0,Support response was helpful
+TICK00772,CUST0335,SUB0093,2026-07-10,Technical Issue,Medium,Closed,2026-07-16,6.0,Support response was helpful
+TICK00773,CUST0478,,2026-02-23,Performance Issue,Low,Open,,,
+TICK00774,CUST0288,SUB0321,2024-08-28,Technical Issue,Medium,Closed,2024-08-31,3.0,Very satisfied with the support
+TICK00775,CUST0333,,2025-07-24,Integration Issue,Low,Open,,,
+TICK00776,CUST0335,SUB0093,2025-02-06,Billing Issue,Critical,Closed,2026-12-20,682.0,Support response was helpful
+TICK00777,CUST0271,,2026-12-08,Account Access,Critical,Closed,2026-12-15,7.0,Issue resolved satisfactorily
+TICK00778,CUST0044,SUB0334,2026-08-08,Billing Issue,Critical,In Progress,,,
+TICK00779,CUST0452,SUB0064,2025-11-18,Account Access,Critical,Resolved,2026-06-28,222.0,Issue resolved satisfactorily
+TICK00780,CUST0494,SUB0185,2025-10-13,Integration Issue,High,Closed,2026-10-04,356.0,Very satisfied with the support
+TICK00781,CUST0352,,2024-12-08,Billing Issue,Low,Resolved,2025-04-10,123.0,Support response was helpful
+TICK00782,CUST0189,,2026-07-30,Product Functionality,Medium,Resolved,2026-08-10,11.0,Issue resolved satisfactorily
+TICK00783,CUST0254,,2026-05-19,Account Access,High,Closed,2026-10-29,163.0,Partially satisfied with the resolution
+TICK00784,CUST0097,,2024-09-04,Integration Issue,Medium,Open,,,
+TICK00785,CUST0251,,2025-06-20,Integration Issue,Critical,Resolved,2026-11-13,511.0,Partially satisfied with the resolution
+TICK00786,CUST0311,SUB0161,2025-09-20,Billing Issue,Medium,Resolved,2026-04-05,197.0,Very satisfied with the support
+TICK00787,CUST0297,SUB0527,2024-12-29,Product Functionality,Medium,Open,,,
+TICK00788,CUST0432,,2025-02-13,Technical Issue,Critical,Resolved,2026-04-25,436.0,Very satisfied with the support
+TICK00789,CUST0064,,2026-10-02,Technical Issue,Low,Closed,2026-12-15,74.0,Very satisfied with the support
+TICK00790,CUST0097,,2025-05-04,Performance Issue,Low,In Progress,,,
+TICK00791,CUST0322,,2026-09-06,Integration Issue,Medium,Open,,,
+TICK00792,CUST0165,SUB0373,2024-09-28,Integration Issue,Critical,Resolved,2025-05-23,237.0,Support response was helpful
+TICK00793,CUST0169,,2024-12-30,Account Access,Medium,Open,,,
+TICK00794,CUST0070,SUB0470,2026-10-02,Product Functionality,Critical,Open,,,
+TICK00795,CUST0059,SUB0486,2026-04-05,Integration Issue,Medium,Resolved,2026-10-10,188.0,Issue resolved satisfactorily
+TICK00796,CUST0232,,2024-12-04,Billing Issue,Medium,In Progress,,,
+TICK00797,CUST0043,SUB0528,2026-11-11,Account Access,High,Open,,,
+TICK00798,CUST0407,SUB0057,2026-06-18,Product Functionality,Low,Resolved,2026-09-09,83.0,Partially satisfied with the resolution
+TICK00799,CUST0355,SUB0549,2024-06-10,Account Access,High,In Progress,,,
+TICK00800,CUST0038,SUB0091,2025-03-09,Product Functionality,High,In Progress,,,
+TICK00801,CUST0180,SUB0124,2024-05-20,Performance Issue,High,Closed,2025-05-15,360.0,Issue resolved satisfactorily
+TICK00802,CUST0439,,2026-07-29,Billing Issue,Low,Resolved,2026-12-07,131.0,Issue resolved satisfactorily
+TICK00803,CUST0376,SUB0479,2026-02-03,Account Access,High,Closed,2026-05-09,95.0,Very satisfied with the support
+TICK00804,CUST0132,,2024-07-24,Account Access,Critical,Closed,2024-07-28,4.0,Very satisfied with the support
+TICK00805,CUST0275,SUB0363,2026-03-29,Integration Issue,High,In Progress,,,
+TICK00806,CUST0397,SUB0247,2025-06-28,Technical Issue,Low,Open,,,
+TICK00807,CUST0009,,2026-09-23,Performance Issue,Critical,Resolved,2026-12-11,79.0,Support response was helpful
+TICK00808,CUST0179,,2024-11-03,Technical Issue,Low,Open,,,
+TICK00809,CUST0436,SUB0238,2026-10-31,Integration Issue,Critical,Open,,,
+TICK00810,CUST0110,,2025-05-17,Product Functionality,Critical,Resolved,2025-12-18,215.0,Very satisfied with the support
+TICK00811,CUST0158,SUB0052,2024-07-25,Technical Issue,High,Closed,2024-09-01,38.0,Support response was helpful
+TICK00812,CUST0154,SUB0393,2024-04-18,Performance Issue,Low,Closed,2025-02-05,293.0,Support response was helpful
+TICK00813,CUST0197,,2025-11-15,Product Functionality,High,Closed,2026-02-06,83.0,Issue resolved satisfactorily
+TICK00814,CUST0467,SUB0107,2025-04-17,Product Functionality,High,Closed,2025-10-07,173.0,Support response was helpful
+TICK00815,CUST0340,SUB0131,2024-01-09,Account Access,Low,Closed,2025-05-27,504.0,Resolution took longer than expected
+TICK00816,CUST0118,,2026-02-23,Technical Issue,High,Resolved,2026-10-22,241.0,Issue resolved satisfactorily
+TICK00817,CUST0370,SUB0442,2024-04-13,Billing Issue,Low,Open,,,
+TICK00818,CUST0227,SUB0335,2024-08-09,Account Access,Medium,Resolved,2024-12-23,136.0,Issue resolved satisfactorily
+TICK00819,CUST0133,SUB0268,2024-12-29,Technical Issue,Medium,In Progress,,,
+TICK00820,CUST0150,,2026-09-25,Product Functionality,Critical,Open,,,
+TICK00821,CUST0197,,2025-11-22,Account Access,High,Open,,,
+TICK00822,CUST0271,,2025-11-18,Product Functionality,Low,In Progress,,,
+TICK00823,CUST0112,SUB0553,2026-03-13,Product Functionality,Low,In Progress,,,
+TICK00824,CUST0266,SUB0008,2025-11-04,Account Access,High,Open,,,
+TICK00825,CUST0225,SUB0170,2026-02-03,Performance Issue,Critical,In Progress,,,
+TICK00826,CUST0290,,2025-11-05,Billing Issue,High,In Progress,,,
+TICK00827,CUST0088,,2024-08-25,Performance Issue,Low,Resolved,2025-02-04,163.0,Very satisfied with the support
+TICK00828,CUST0299,,2025-07-07,Integration Issue,Low,Resolved,2025-10-27,112.0,Resolution took longer than expected
+TICK00829,CUST0004,SUB0453,2026-11-17,Product Functionality,Critical,In Progress,,,
+TICK00830,CUST0298,,2024-12-10,Account Access,High,In Progress,,,
+TICK00831,CUST0003,SUB0214,2024-03-03,Technical Issue,Critical,Resolved,2026-08-31,911.0,Issue resolved satisfactorily
+TICK00832,CUST0078,,2026-11-02,Performance Issue,High,Resolved,2026-11-29,27.0,Very satisfied with the support
+TICK00833,CUST0258,SUB0067,2026-04-05,Product Functionality,High,Open,,,
+TICK00834,CUST0354,SUB0521,2025-01-17,Integration Issue,Low,In Progress,,,
+TICK00835,CUST0339,SUB0506,2025-10-31,Integration Issue,Low,Closed,2026-04-08,159.0,Resolution took longer than expected
+TICK00836,CUST0356,,2024-09-10,Product Functionality,Medium,In Progress,,,
+TICK00837,CUST0369,,2024-02-22,Technical Issue,Low,In Progress,,,
+TICK00838,CUST0032,SUB0378,2025-03-21,Technical Issue,High,Closed,2026-09-18,546.0,Support response was helpful
+TICK00839,CUST0455,SUB0262,2025-01-09,Integration Issue,High,Open,,,
+TICK00840,CUST0373,,2025-05-30,Account Access,Medium,Closed,2026-09-30,488.0,Issue resolved satisfactorily
+TICK00841,CUST0323,SUB0160,2024-01-21,Billing Issue,High,In Progress,,,
+TICK00842,CUST0480,,2025-06-02,Billing Issue,Medium,Closed,2026-08-27,451.0,Issue resolved satisfactorily
+TICK00843,CUST0417,SUB0250,2024-03-01,Product Functionality,Medium,In Progress,,,
+TICK00844,CUST0334,SUB0540,2026-05-23,Performance Issue,Critical,Closed,2026-08-08,77.0,Issue resolved satisfactorily
+TICK00845,CUST0498,SUB0041,2026-09-23,Billing Issue,Low,Open,,,
+TICK00846,CUST0230,SUB0105,2025-08-21,Performance Issue,Low,Open,,,
+TICK00847,CUST0124,SUB0387,2026-01-28,Technical Issue,Low,Closed,2026-04-12,74.0,Resolution took longer than expected
+TICK00848,CUST0409,SUB0538,2025-12-06,Product Functionality,Medium,Closed,2026-06-01,177.0,Resolution took longer than expected
+TICK00849,CUST0454,,2025-02-28,Integration Issue,Medium,Closed,2026-05-18,444.0,Support response was helpful
+TICK00850,CUST0298,SUB0577,2025-03-25,Integration Issue,Low,In Progress,,,
+TICK00851,CUST0408,SUB0234,2026-02-19,Performance Issue,Medium,In Progress,,,
+TICK00852,CUST0398,SUB0405,2026-11-22,Technical Issue,Critical,Open,,,
+TICK00853,CUST0141,,2025-04-20,Product Functionality,Critical,In Progress,,,
+TICK00854,CUST0041,SUB0106,2025-04-26,Technical Issue,Low,Closed,2026-12-09,592.0,Very satisfied with the support
+TICK00855,CUST0096,SUB0314,2025-10-14,Billing Issue,High,Closed,2026-10-17,368.0,Issue resolved satisfactorily
+TICK00856,CUST0178,,2026-08-19,Performance Issue,Low,Closed,2026-10-19,61.0,Resolution took longer than expected
+TICK00857,CUST0004,SUB0453,2025-08-01,Performance Issue,Critical,In Progress,,,
+TICK00858,CUST0401,SUB0029,2026-10-30,Account Access,Critical,In Progress,,,
+TICK00859,CUST0394,,2024-01-24,Product Functionality,High,Open,,,
+TICK00860,CUST0313,,2025-06-10,Integration Issue,High,Resolved,2026-03-21,284.0,Support response was helpful
+TICK00861,CUST0084,,2025-11-12,Product Functionality,Low,In Progress,,,
+TICK00862,CUST0419,SUB0491,2024-03-11,Performance Issue,High,Open,,,
+TICK00863,CUST0180,SUB0496,2025-03-02,Performance Issue,High,Open,,,
+TICK00864,CUST0472,SUB0035,2024-02-23,Integration Issue,Critical,Closed,2025-11-16,632.0,Resolution took longer than expected
+TICK00865,CUST0055,SUB0430,2025-04-14,Account Access,High,Open,,,
+TICK00866,CUST0483,SUB0092,2025-05-30,Technical Issue,Critical,In Progress,,,
+TICK00867,CUST0255,SUB0463,2024-10-15,Billing Issue,High,In Progress,,,
+TICK00868,CUST0215,SUB0103,2026-10-25,Account Access,Low,In Progress,,,
+TICK00869,CUST0453,SUB0384,2024-12-19,Billing Issue,Low,In Progress,,,
+TICK00870,CUST0265,,2024-05-09,Integration Issue,Medium,Resolved,2026-10-07,881.0,Resolution took longer than expected
+TICK00871,CUST0346,,2025-10-17,Billing Issue,Low,Open,,,
+TICK00872,CUST0463,,2025-10-11,Integration Issue,Critical,In Progress,,,
+TICK00873,CUST0388,,2025-03-21,Technical Issue,Low,Resolved,2026-12-01,620.0,Support response was helpful
+TICK00874,CUST0123,SUB0345,2024-02-03,Integration Issue,Critical,In Progress,,,
+TICK00875,CUST0499,,2026-06-03,Performance Issue,High,Resolved,2026-11-22,172.0,Issue resolved satisfactorily
+TICK00876,CUST0014,,2024-07-14,Integration Issue,Low,In Progress,,,
+TICK00877,CUST0361,,2026-02-01,Performance Issue,Low,Open,,,
+TICK00878,CUST0470,,2024-05-18,Integration Issue,Medium,Resolved,2024-08-03,77.0,Resolution took longer than expected
+TICK00879,CUST0013,SUB0478,2024-04-03,Billing Issue,High,Closed,2024-06-06,64.0,Partially satisfied with the resolution
+TICK00880,CUST0325,,2026-07-01,Performance Issue,Medium,In Progress,,,
+TICK00881,CUST0389,,2026-09-06,Technical Issue,Medium,In Progress,,,
+TICK00882,CUST0493,,2025-01-19,Performance Issue,High,Closed,2025-10-07,261.0,Support response was helpful
+TICK00883,CUST0371,,2025-09-17,Billing Issue,Low,Open,,,
+TICK00884,CUST0211,SUB0270,2024-02-12,Product Functionality,Critical,Open,,,
+TICK00885,CUST0034,,2025-08-21,Technical Issue,Medium,Open,,,
+TICK00886,CUST0121,SUB0318,2026-07-21,Integration Issue,High,In Progress,,,
+TICK00887,CUST0025,,2024-10-27,Performance Issue,Medium,In Progress,,,
+TICK00888,CUST0306,SUB0215,2026-08-08,Billing Issue,Low,Closed,2026-11-12,96.0,Issue resolved satisfactorily
+TICK00889,CUST0364,SUB0493,2026-10-14,Performance Issue,Critical,Closed,2026-12-07,54.0,Partially satisfied with the resolution
+TICK00890,CUST0377,,2026-01-29,Technical Issue,Medium,Closed,2026-09-23,237.0,Issue resolved satisfactorily
+TICK00891,CUST0066,SUB0139,2025-04-02,Integration Issue,Critical,In Progress,,,
+TICK00892,CUST0022,SUB0539,2025-04-05,Technical Issue,High,Resolved,2025-08-02,119.0,Very satisfied with the support
+TICK00893,CUST0130,SUB0284,2026-11-10,Technical Issue,Critical,In Progress,,,
+TICK00894,CUST0144,,2024-03-03,Account Access,Critical,Resolved,2026-03-18,745.0,Issue resolved satisfactorily
+TICK00895,CUST0127,SUB0245,2025-12-13,Account Access,High,Resolved,2026-10-26,317.0,Support response was helpful
+TICK00896,CUST0465,,2025-10-28,Billing Issue,Critical,In Progress,,,
+TICK00897,CUST0017,SUB0352,2025-09-18,Integration Issue,Medium,In Progress,,,
+TICK00898,CUST0299,,2024-06-15,Performance Issue,High,Resolved,2024-07-16,31.0,Partially satisfied with the resolution
+TICK00899,CUST0117,SUB0339,2026-07-23,Technical Issue,Medium,Open,,,
+TICK00900,CUST0379,SUB0502,2024-06-01,Product Functionality,Medium,Closed,2025-12-25,572.0,Resolution took longer than expected
+TICK00901,CUST0096,,2025-12-10,Product Functionality,High,Resolved,2026-04-01,112.0,Resolution took longer than expected
+TICK00902,CUST0137,SUB0556,2026-07-10,Integration Issue,Critical,Closed,2026-11-06,119.0,Very satisfied with the support
+TICK00903,CUST0448,SUB0030,2024-10-04,Technical Issue,Low,Open,,,
+TICK00904,CUST0234,SUB0438,2025-07-21,Technical Issue,High,Closed,2025-09-28,69.0,Issue resolved satisfactorily
+TICK00905,CUST0401,SUB0029,2024-08-04,Performance Issue,Critical,Resolved,2026-06-19,684.0,Partially satisfied with the resolution
+TICK00906,CUST0276,,2025-07-26,Technical Issue,Low,Resolved,2026-10-06,437.0,Partially satisfied with the resolution
+TICK00907,CUST0248,,2026-05-06,Product Functionality,High,In Progress,,,
+TICK00908,CUST0492,SUB0523,2025-09-07,Account Access,Low,Resolved,2026-06-22,288.0,Very satisfied with the support
+TICK00909,CUST0213,SUB0576,2024-02-02,Technical Issue,Critical,Closed,2024-03-01,28.0,Support response was helpful
+TICK00910,CUST0125,,2026-08-06,Technical Issue,High,Resolved,2026-10-02,57.0,Issue resolved satisfactorily
+TICK00911,CUST0238,,2025-09-22,Account Access,Critical,Closed,2026-08-24,336.0,Resolution took longer than expected
+TICK00912,CUST0308,SUB0016,2025-03-13,Performance Issue,Low,Resolved,2025-11-01,233.0,Very satisfied with the support
+TICK00913,CUST0052,SUB0286,2026-10-21,Integration Issue,Medium,Resolved,2026-11-15,25.0,Very satisfied with the support
+TICK00914,CUST0083,SUB0164,2025-08-01,Integration Issue,Low,Open,,,
+TICK00915,CUST0476,,2025-01-27,Technical Issue,Low,Closed,2025-11-18,295.0,Support response was helpful
+TICK00916,CUST0070,SUB0470,2026-01-01,Performance Issue,Critical,Resolved,2026-02-19,49.0,Very satisfied with the support
+TICK00917,CUST0404,,2026-08-07,Product Functionality,Low,Closed,2026-08-21,14.0,Issue resolved satisfactorily
+TICK00918,CUST0126,,2026-07-31,Product Functionality,Medium,In Progress,,,
+TICK00919,CUST0182,,2026-08-18,Product Functionality,Low,Resolved,2026-09-13,26.0,Partially satisfied with the resolution
+TICK00920,CUST0071,SUB0392,2024-11-13,Billing Issue,Low,Open,,,
+TICK00921,CUST0421,,2024-08-11,Performance Issue,Low,Open,,,
+TICK00922,CUST0304,SUB0267,2024-10-08,Technical Issue,Critical,Open,,,
+TICK00923,CUST0251,,2026-04-03,Performance Issue,Medium,Open,,,
+TICK00924,CUST0402,,2024-09-20,Billing Issue,Low,Resolved,2025-06-18,271.0,Support response was helpful
+TICK00925,CUST0332,,2026-06-15,Performance Issue,Medium,Resolved,2026-08-05,51.0,Very satisfied with the support
+TICK00926,CUST0136,SUB0551,2026-05-19,Technical Issue,Low,Closed,2026-06-15,27.0,Resolution took longer than expected
+TICK00927,CUST0343,SUB0257,2025-07-07,Performance Issue,Medium,Closed,2025-10-02,87.0,Very satisfied with the support
+TICK00928,CUST0141,,2025-11-05,Product Functionality,Medium,Closed,2026-11-30,390.0,Resolution took longer than expected
+TICK00929,CUST0275,SUB0363,2024-09-17,Performance Issue,High,Open,,,
+TICK00930,CUST0274,,2025-09-28,Technical Issue,Medium,In Progress,,,
+TICK00931,CUST0069,SUB0432,2025-04-16,Product Functionality,Low,In Progress,,,
+TICK00932,CUST0486,,2025-11-13,Performance Issue,Medium,Open,,,
+TICK00933,CUST0173,,2026-10-12,Product Functionality,Low,Closed,2026-12-16,65.0,Issue resolved satisfactorily
+TICK00934,CUST0300,SUB0069,2025-03-09,Product Functionality,High,Resolved,2025-07-21,134.0,Resolution took longer than expected
+TICK00935,CUST0093,,2026-08-27,Account Access,Critical,Closed,2026-09-28,32.0,Resolution took longer than expected
+TICK00936,CUST0399,SUB0163,2025-06-25,Integration Issue,Medium,Open,,,
+TICK00937,CUST0157,SUB0006,2024-04-09,Account Access,Low,Closed,2025-11-11,581.0,Very satisfied with the support
+TICK00938,CUST0448,SUB0030,2026-03-10,Product Functionality,Critical,In Progress,,,
+TICK00939,CUST0492,SUB0523,2026-01-15,Product Functionality,Medium,Closed,2026-09-08,236.0,Very satisfied with the support
+TICK00940,CUST0117,SUB0339,2025-08-17,Performance Issue,Critical,Open,,,
+TICK00941,CUST0299,,2024-09-05,Technical Issue,High,Open,,,
+TICK00942,CUST0240,,2026-01-08,Product Functionality,High,In Progress,,,
+TICK00943,CUST0309,,2024-07-08,Account Access,Low,In Progress,,,
+TICK00944,CUST0073,SUB0236,2026-08-17,Technical Issue,Critical,In Progress,,,
+TICK00945,CUST0204,SUB0332,2024-08-01,Performance Issue,Critical,Resolved,2025-02-23,206.0,Issue resolved satisfactorily
+TICK00946,CUST0352,SUB0201,2025-03-21,Billing Issue,High,Open,,,
+TICK00947,CUST0333,SUB0498,2025-05-19,Performance Issue,High,Resolved,2025-10-24,158.0,Partially satisfied with the resolution
+TICK00948,CUST0286,SUB0179,2025-05-12,Account Access,Low,Closed,2026-02-06,270.0,Very satisfied with the support
+TICK00949,CUST0213,SUB0576,2025-09-19,Integration Issue,High,Resolved,2026-11-24,431.0,Partially satisfied with the resolution
+TICK00950,CUST0376,SUB0370,2024-12-20,Account Access,Medium,Open,,,
+TICK00951,CUST0253,,2025-08-12,Performance Issue,Medium,Closed,2026-08-20,373.0,Issue resolved satisfactorily
+TICK00952,CUST0271,,2024-10-24,Performance Issue,High,Open,,,
+TICK00953,CUST0083,SUB0164,2026-03-18,Performance Issue,Medium,Closed,2026-10-02,198.0,Issue resolved satisfactorily
+TICK00954,CUST0237,SUB0471,2024-03-03,Performance Issue,High,Open,,,
+TICK00955,CUST0143,SUB0213,2025-11-19,Performance Issue,High,Open,,,
+TICK00956,CUST0042,SUB0248,2025-04-18,Integration Issue,Low,Open,,,
+TICK00957,CUST0494,,2024-01-14,Billing Issue,Medium,In Progress,,,
+TICK00958,CUST0020,SUB0395,2025-08-20,Performance Issue,High,Resolved,2025-11-14,86.0,Very satisfied with the support
+TICK00959,CUST0368,,2026-06-24,Account Access,Critical,Closed,2026-09-01,69.0,Support response was helpful
+TICK00960,CUST0106,SUB0097,2025-06-26,Billing Issue,Medium,Closed,2026-01-10,198.0,Support response was helpful
+TICK00961,CUST0367,,2025-03-18,Integration Issue,Critical,In Progress,,,
+TICK00962,CUST0041,SUB0106,2024-09-02,Technical Issue,Low,In Progress,,,
+TICK00963,CUST0195,,2026-06-22,Billing Issue,Low,Resolved,2026-08-10,49.0,Resolution took longer than expected
+TICK00964,CUST0489,SUB0038,2026-02-22,Product Functionality,Medium,Closed,2026-03-28,34.0,Resolution took longer than expected
+TICK00965,CUST0463,,2025-05-24,Technical Issue,Low,Resolved,2025-11-25,185.0,Issue resolved satisfactorily
+TICK00966,CUST0287,SUB0366,2024-05-14,Integration Issue,Critical,In Progress,,,
+TICK00967,CUST0016,,2026-01-10,Technical Issue,Critical,In Progress,,,
+TICK00968,CUST0431,,2026-07-09,Billing Issue,Low,In Progress,,,
+TICK00969,CUST0314,SUB0027,2025-07-17,Technical Issue,High,Resolved,2025-09-07,52.0,Support response was helpful
+TICK00970,CUST0351,SUB0574,2026-02-03,Integration Issue,Low,In Progress,,,
+TICK00971,CUST0211,SUB0270,2024-01-01,Integration Issue,Low,Closed,2024-11-04,308.0,Support response was helpful
+TICK00972,CUST0015,SUB0072,2024-06-23,Billing Issue,Low,Resolved,2025-06-13,355.0,Support response was helpful
+TICK00973,CUST0126,,2025-10-24,Integration Issue,Critical,Open,,,
+TICK00974,CUST0068,SUB0020,2025-11-02,Integration Issue,Critical,Resolved,2025-12-30,58.0,Partially satisfied with the resolution
+TICK00975,CUST0185,SUB0457,2024-03-01,Billing Issue,Medium,In Progress,,,
+TICK00976,CUST0008,SUB0359,2026-06-07,Technical Issue,High,Open,,,
+TICK00977,CUST0239,,2024-12-12,Performance Issue,High,Open,,,
+TICK00978,CUST0485,,2024-02-19,Technical Issue,Critical,Closed,2026-11-25,1010.0,Resolution took longer than expected
+TICK00979,CUST0265,SUB0439,2025-10-26,Product Functionality,High,Open,,,
+TICK00980,CUST0301,SUB0109,2025-09-13,Product Functionality,Low,Resolved,2026-07-26,316.0,Partially satisfied with the resolution
+TICK00981,CUST0091,,2026-03-11,Account Access,High,Closed,2026-05-15,65.0,Partially satisfied with the resolution
+TICK00982,CUST0092,SUB0448,2024-08-01,Integration Issue,Low,Resolved,2026-09-25,785.0,Support response was helpful
+TICK00983,CUST0021,SUB0022,2025-07-07,Performance Issue,High,Open,,,
+TICK00984,CUST0350,SUB0305,2026-04-01,Billing Issue,Low,Closed,2026-10-15,197.0,Resolution took longer than expected
+TICK00985,CUST0340,SUB0131,2025-02-16,Integration Issue,High,Open,,,
+TICK00986,CUST0218,SUB0518,2026-07-08,Product Functionality,Low,Closed,2026-11-27,142.0,Very satisfied with the support
+TICK00987,CUST0345,SUB0543,2026-11-12,Performance Issue,High,Resolved,2026-12-10,28.0,Resolution took longer than expected
+TICK00988,CUST0318,,2024-06-25,Technical Issue,Critical,Closed,2025-10-06,468.0,Support response was helpful
+TICK00989,CUST0220,,2024-07-06,Integration Issue,Critical,In Progress,,,
+TICK00990,CUST0335,SUB0568,2025-10-11,Billing Issue,Critical,Closed,2025-11-06,26.0,Issue resolved satisfactorily
+TICK00991,CUST0496,SUB0080,2024-08-12,Account Access,High,Resolved,2026-07-05,692.0,Very satisfied with the support
+TICK00992,CUST0268,SUB0273,2025-05-20,Account Access,Low,Resolved,2026-08-13,450.0,Issue resolved satisfactorily
+TICK00993,CUST0150,,2025-02-15,Account Access,High,Open,,,
+TICK00994,CUST0411,SUB0076,2026-02-03,Account Access,Medium,Closed,2026-12-01,301.0,Support response was helpful
+TICK00995,CUST0388,,2025-03-27,Performance Issue,Medium,Closed,2025-10-26,213.0,Resolution took longer than expected
+TICK00996,CUST0398,SUB0405,2026-01-15,Account Access,Critical,In Progress,,,
+TICK00997,CUST0038,SUB0091,2024-01-10,Technical Issue,High,Closed,2026-11-11,1036.0,Very satisfied with the support
+TICK00998,CUST0179,,2024-08-23,Product Functionality,Medium,In Progress,,,
+TICK00999,CUST0362,SUB0426,2026-03-06,Account Access,Low,Open,,,
+TICK01000,CUST0298,SUB0577,2025-11-14,Account Access,Medium,Closed,2026-10-14,334.0,Very satisfied with the support
