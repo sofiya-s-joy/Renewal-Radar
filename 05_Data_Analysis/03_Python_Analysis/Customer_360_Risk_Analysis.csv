@@ -1,0 +1,501 @@
+Customer_ID,Customer_Name,Industry,Business_Size,Region,Customer_Type,Customer_Status,Customer_Creation_Date,Subscription_Count,Active_Subscriptions,Total_ARR,Usage_Records,Average_Logins,Zero_Usage_Records,Total_Tickets,Open_Tickets,Critical_High_Tickets,Total_Interactions,Positive_Interactions,Negative_Interactions,Follow_Up_Required,Total_Renewals,Renewed_Count,Pending_Renewals,Not_Renewed_Count,Total_Renewal_ARR,Total_Actions,Completed_Actions,Pending_Actions,High_Critical_Actions,Zero_Usage_Flag,Open_Ticket_Flag,Negative_Interaction_Flag,Pending_Renewal_Flag,Not_Renewed_Flag,Incomplete_Action_Flag,Risk_Signal_Count,Risk_Level
+CUST0001,Customer 0001,Healthcare,Small,International,Prospect,Active,2023-04-03,3.0,1.0,325092.0,36.0,13.28,21.0,,,,3.0,0.0,0.0,2.0,2.0,2.0,0.0,0.0,301521.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0002,Customer 0002,Finance,Small,International,Customer,Inactive,2022-03-07,3.0,1.0,104733.0,36.0,10.75,24.0,,,,3.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,27458.0,2.0,1.0,1.0,2.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0003,Customer 0003,Information Technology,Small,South India,Customer,Active,2025-02-23,1.0,0.0,46073.0,12.0,0.0,12.0,4.0,1.0,2.0,3.0,2.0,1.0,0.0,,,,,,1.0,1.0,0.0,1.0,Yes,Yes,Yes,No,No,No,3,Medium Risk
+CUST0004,Customer 0004,Manufacturing,Enterprise,South India,Prospect,Inactive,2026-07-16,1.0,0.0,13602.0,12.0,0.0,12.0,5.0,0.0,3.0,3.0,0.0,0.0,3.0,1.0,0.0,0.0,1.0,13602.0,2.0,1.0,0.0,1.0,Yes,No,No,No,Yes,No,2,Medium Risk
+CUST0005,Customer 0005,Information Technology,Medium,International,Prospect,Inactive,2023-07-24,2.0,1.0,209139.0,24.0,10.88,11.0,2.0,1.0,0.0,5.0,0.0,1.0,3.0,1.0,1.0,0.0,0.0,192061.0,1.0,0.0,1.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0006,Customer 0006,Finance,Medium,East India,Customer,Active,2024-02-18,,,,,,,1.0,0.0,1.0,4.0,2.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0007,Customer 0007,Healthcare,Large,East India,Prospect,Active,2026-02-03,2.0,0.0,302932.0,24.0,28.79,2.0,2.0,1.0,1.0,6.0,2.0,1.0,3.0,1.0,1.0,0.0,0.0,275595.0,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0008,Customer 0008,Logistics,Small,West India,Customer,Inactive,2026-08-26,1.0,1.0,24969.0,12.0,16.92,4.0,2.0,1.0,2.0,3.0,1.0,0.0,1.0,,,,,,2.0,1.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0009,Customer 0009,Real Estate,Large,Central India,Customer,Active,2022-04-04,,,,,,,5.0,0.0,4.0,1.0,1.0,0.0,0.0,,,,,,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0010,Customer 0010,Manufacturing,Large,North India,Customer,Active,2024-02-18,2.0,1.0,113690.0,24.0,9.54,18.0,1.0,0.0,0.0,4.0,0.0,2.0,2.0,1.0,0.0,1.0,0.0,52741.0,1.0,0.0,1.0,0.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0011,Customer 0011,Retail,Enterprise,International,Prospect,Active,2024-01-29,1.0,0.0,68218.0,12.0,41.42,3.0,2.0,0.0,2.0,4.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,68218.0,,,,,No,No,Yes,No,Yes,No,2,Medium Risk
+CUST0012,Customer 0012,Education,Medium,International,Prospect,Active,2025-06-01,2.0,1.0,65453.0,24.0,23.92,6.0,1.0,0.0,1.0,2.0,0.0,2.0,0.0,1.0,1.0,0.0,0.0,16097.0,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0013,Customer 0013,Finance,Medium,South India,Prospect,Inactive,2023-07-07,5.0,1.0,661601.0,60.0,17.77,36.0,3.0,1.0,2.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,58289.0,1.0,0.0,1.0,0.0,No,Yes,No,No,Yes,Yes,3,Medium Risk
+CUST0014,Customer 0014,Professional Services,Medium,International,Prospect,Active,2023-04-15,,,,,,,2.0,0.0,0.0,3.0,0.0,1.0,1.0,,,,,,1.0,1.0,0.0,0.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0015,Customer 0015,Information Technology,Large,West India,Prospect,Active,2023-03-09,1.0,0.0,247615.0,12.0,0.0,12.0,3.0,0.0,1.0,4.0,1.0,0.0,1.0,,,,,,,,,,Yes,No,No,No,No,No,1,Low Risk
+CUST0016,Customer 0016,Real Estate,Large,South India,Prospect,Inactive,2026-12-17,,,,,,,2.0,1.0,2.0,4.0,1.0,1.0,1.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0017,Customer 0017,Logistics,Medium,East India,Customer,Active,2026-03-06,3.0,1.0,511156.0,36.0,8.61,21.0,3.0,0.0,0.0,5.0,1.0,0.0,3.0,2.0,1.0,1.0,0.0,457691.0,3.0,2.0,1.0,2.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0018,Customer 0018,Professional Services,Large,International,Prospect,Inactive,2024-01-12,2.0,0.0,54103.0,24.0,8.54,15.0,1.0,0.0,0.0,3.0,2.0,0.0,0.0,1.0,1.0,0.0,0.0,27493.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0019,Customer 0019,Manufacturing,Medium,Central India,Prospect,Active,2026-03-28,2.0,1.0,306059.0,24.0,30.38,6.0,3.0,2.0,2.0,4.0,1.0,0.0,3.0,2.0,1.0,1.0,0.0,306059.0,2.0,1.0,1.0,2.0,No,Yes,No,Yes,No,Yes,3,Medium Risk
+CUST0020,Customer 0020,Information Technology,Small,South India,Customer,Inactive,2025-05-06,3.0,1.0,585668.0,36.0,9.69,20.0,2.0,1.0,2.0,3.0,1.0,2.0,0.0,2.0,1.0,0.0,1.0,299125.0,,,,,No,Yes,Yes,No,Yes,No,3,Medium Risk
+CUST0021,Customer 0021,Healthcare,Enterprise,West India,Prospect,Inactive,2025-02-07,2.0,2.0,92336.0,24.0,25.58,10.0,1.0,1.0,1.0,2.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,63918.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0022,Customer 0022,Information Technology,Small,International,Prospect,Inactive,2022-08-17,2.0,2.0,83567.0,24.0,17.96,10.0,3.0,0.0,1.0,5.0,2.0,0.0,0.0,1.0,0.0,1.0,0.0,26148.0,1.0,1.0,0.0,0.0,No,No,No,Yes,No,No,1,Low Risk
+CUST0023,Customer 0023,Retail,Enterprise,South India,Prospect,Active,2026-01-18,2.0,2.0,44133.0,24.0,24.54,11.0,2.0,0.0,1.0,,,,,1.0,0.0,1.0,0.0,17111.0,3.0,1.0,2.0,1.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0024,Customer 0024,Retail,Medium,Central India,Customer,Inactive,2026-09-20,1.0,0.0,175978.0,12.0,3.08,11.0,,,,3.0,0.0,1.0,2.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0025,Customer 0025,Professional Services,Medium,South India,Prospect,Active,2025-01-09,,,,,,,3.0,2.0,0.0,4.0,1.0,2.0,1.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0026,Customer 0026,Professional Services,Small,Central India,Prospect,Inactive,2022-02-09,2.0,0.0,94110.0,24.0,13.33,17.0,,,,5.0,3.0,1.0,0.0,2.0,1.0,0.0,1.0,94110.0,,,,,No,No,Yes,No,Yes,No,2,Medium Risk
+CUST0027,Customer 0027,Healthcare,Large,East India,Customer,Active,2023-05-09,1.0,0.0,265913.0,12.0,0.0,12.0,2.0,1.0,2.0,3.0,0.0,1.0,2.0,1.0,1.0,0.0,0.0,265913.0,1.0,0.0,1.0,0.0,Yes,Yes,Yes,No,No,Yes,4,High Risk
+CUST0028,Customer 0028,Real Estate,Small,North India,Prospect,Active,2026-04-07,1.0,0.0,269371.0,12.0,28.0,2.0,5.0,1.0,2.0,2.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,269371.0,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0029,Customer 0029,Professional Services,Medium,South India,Prospect,Active,2023-06-27,3.0,0.0,181496.0,36.0,3.97,33.0,2.0,0.0,1.0,7.0,1.0,2.0,1.0,3.0,3.0,0.0,0.0,181496.0,1.0,1.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0030,Customer 0030,Professional Services,Enterprise,South India,Customer,Inactive,2024-03-28,1.0,1.0,12350.0,12.0,30.75,0.0,3.0,0.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,12350.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0031,Customer 0031,Education,Enterprise,Central India,Prospect,Active,2023-05-23,1.0,1.0,26357.0,12.0,17.5,0.0,,,,2.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,26357.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0032,Customer 0032,Manufacturing,Small,East India,Customer,Active,2025-04-20,3.0,1.0,386448.0,36.0,8.0,21.0,2.0,0.0,1.0,5.0,0.0,2.0,1.0,2.0,1.0,1.0,0.0,333525.0,2.0,0.0,2.0,0.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0033,Customer 0033,Manufacturing,Small,North India,Customer,Active,2022-05-19,1.0,0.0,237381.0,12.0,11.92,9.0,3.0,0.0,1.0,4.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,237381.0,2.0,0.0,2.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0034,Customer 0034,Information Technology,Large,North India,Customer,Inactive,2025-10-02,1.0,1.0,22646.0,12.0,11.75,6.0,2.0,2.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,22646.0,1.0,0.0,1.0,1.0,No,Yes,No,Yes,No,Yes,3,Medium Risk
+CUST0035,Customer 0035,Logistics,Medium,Central India,Customer,Inactive,2023-05-13,,,,,,,1.0,1.0,0.0,2.0,0.0,0.0,2.0,,,,,,1.0,0.0,1.0,1.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0036,Customer 0036,Logistics,Enterprise,South India,Customer,Active,2025-09-11,2.0,1.0,201385.0,24.0,5.88,21.0,1.0,1.0,0.0,2.0,0.0,1.0,1.0,2.0,0.0,1.0,1.0,201385.0,,,,,No,Yes,Yes,Yes,Yes,No,4,High Risk
+CUST0037,Customer 0037,Telecommunications,Large,West India,Prospect,Inactive,2026-11-05,3.0,2.0,230611.0,36.0,13.44,12.0,,,,1.0,0.0,0.0,1.0,3.0,0.0,2.0,1.0,230611.0,2.0,0.0,2.0,1.0,No,No,No,Yes,Yes,Yes,3,Medium Risk
+CUST0038,Customer 0038,Information Technology,Small,North India,Prospect,Inactive,2026-06-28,1.0,0.0,83971.0,12.0,2.75,10.0,2.0,0.0,2.0,3.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,83971.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0039,Customer 0039,Healthcare,Medium,South India,Customer,Inactive,2022-10-15,1.0,0.0,273655.0,12.0,7.5,7.0,2.0,0.0,1.0,3.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,273655.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0040,Customer 0040,Telecommunications,Medium,East India,Prospect,Active,2026-11-26,1.0,0.0,139384.0,12.0,0.0,12.0,1.0,0.0,0.0,2.0,0.0,2.0,0.0,1.0,1.0,0.0,0.0,139384.0,1.0,1.0,0.0,1.0,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0041,Customer 0041,Healthcare,Enterprise,Central India,Customer,Active,2025-08-28,2.0,0.0,458415.0,24.0,0.0,24.0,3.0,0.0,0.0,4.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,202427.0,1.0,0.0,1.0,0.0,Yes,No,Yes,No,No,Yes,3,Medium Risk
+CUST0042,Customer 0042,Professional Services,Small,North India,Customer,Active,2024-04-12,1.0,1.0,53251.0,12.0,5.83,1.0,3.0,2.0,1.0,3.0,0.0,2.0,0.0,1.0,0.0,1.0,0.0,53251.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0043,Customer 0043,Logistics,Enterprise,South India,Prospect,Active,2022-12-04,1.0,0.0,20259.0,12.0,0.0,12.0,1.0,1.0,1.0,3.0,1.0,2.0,0.0,1.0,0.0,0.0,1.0,20259.0,1.0,0.0,1.0,0.0,Yes,Yes,Yes,No,Yes,Yes,5,High Risk
+CUST0044,Customer 0044,Telecommunications,Small,West India,Prospect,Inactive,2023-08-08,3.0,0.0,494938.0,36.0,10.94,25.0,3.0,2.0,1.0,6.0,2.0,2.0,1.0,2.0,2.0,0.0,0.0,431895.0,1.0,1.0,0.0,1.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0045,Customer 0045,Telecommunications,Enterprise,South India,Customer,Inactive,2023-03-22,,,,,,,1.0,0.0,0.0,2.0,0.0,1.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0046,Customer 0046,Information Technology,Small,International,Prospect,Active,2022-04-13,2.0,0.0,219443.0,24.0,11.71,14.0,,,,3.0,1.0,0.0,1.0,2.0,0.0,0.0,2.0,219443.0,,,,,No,No,No,No,Yes,No,1,Low Risk
+CUST0047,Customer 0047,Real Estate,Enterprise,Central India,Customer,Active,2024-11-06,2.0,0.0,348338.0,24.0,10.75,14.0,2.0,0.0,0.0,6.0,3.0,2.0,1.0,1.0,0.0,0.0,1.0,268909.0,,,,,No,No,Yes,No,Yes,No,2,Medium Risk
+CUST0048,Customer 0048,Healthcare,Medium,North India,Customer,Active,2024-04-06,2.0,0.0,220685.0,24.0,11.08,14.0,2.0,1.0,1.0,5.0,1.0,4.0,0.0,1.0,1.0,0.0,0.0,39318.0,1.0,1.0,0.0,1.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0049,Customer 0049,Healthcare,Medium,Central India,Customer,Active,2024-05-08,2.0,0.0,39117.0,24.0,4.92,15.0,1.0,0.0,1.0,4.0,2.0,0.0,2.0,2.0,2.0,0.0,0.0,39117.0,3.0,1.0,2.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0050,Customer 0050,Real Estate,Large,East India,Customer,Inactive,2023-05-04,2.0,0.0,210129.0,24.0,4.71,15.0,2.0,1.0,1.0,4.0,2.0,0.0,2.0,1.0,0.0,1.0,0.0,17032.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0051,Customer 0051,Retail,Enterprise,South India,Prospect,Inactive,2023-10-10,,,,,,,2.0,0.0,1.0,1.0,0.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0052,Customer 0052,Healthcare,Small,West India,Customer,Active,2025-01-06,2.0,2.0,37224.0,24.0,45.96,4.0,2.0,0.0,1.0,3.0,1.0,1.0,0.0,,,,,,2.0,0.0,2.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0053,Customer 0053,Manufacturing,Large,South India,Prospect,Active,2026-12-06,2.0,1.0,336575.0,24.0,3.25,14.0,2.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,41956.0,1.0,0.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0054,Customer 0054,Manufacturing,Large,East India,Customer,Inactive,2026-09-04,,,,,,,2.0,0.0,2.0,2.0,0.0,0.0,2.0,,,,,,2.0,1.0,0.0,2.0,No,No,No,No,No,No,0,Low Risk
+CUST0055,Customer 0055,Professional Services,Large,Central India,Customer,Inactive,2025-09-20,1.0,0.0,19566.0,12.0,0.0,12.0,1.0,1.0,1.0,4.0,3.0,0.0,1.0,1.0,0.0,0.0,1.0,19566.0,,,,,Yes,Yes,No,No,Yes,No,3,Medium Risk
+CUST0056,Customer 0056,Healthcare,Medium,East India,Customer,Active,2026-03-01,,,,,,,,,,1.0,0.0,1.0,0.0,,,,,,2.0,0.0,2.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0057,Customer 0057,Professional Services,Medium,East India,Prospect,Active,2026-01-09,1.0,1.0,171338.0,12.0,18.42,6.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,171338.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0058,Customer 0058,Education,Medium,International,Prospect,Inactive,2023-05-30,2.0,1.0,70922.0,24.0,3.29,12.0,1.0,0.0,0.0,3.0,1.0,0.0,2.0,2.0,1.0,1.0,0.0,70922.0,2.0,0.0,2.0,1.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0059,Customer 0059,Information Technology,Small,International,Prospect,Inactive,2022-04-01,1.0,1.0,18769.0,12.0,13.25,2.0,1.0,0.0,0.0,4.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,18769.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0060,Customer 0060,Information Technology,Large,South India,Prospect,Active,2026-02-27,,,,,,,4.0,1.0,1.0,2.0,1.0,1.0,0.0,,,,,,1.0,1.0,0.0,1.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0061,Customer 0061,Logistics,Enterprise,Central India,Customer,Active,2022-06-04,2.0,1.0,347188.0,24.0,10.54,12.0,3.0,1.0,1.0,2.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,298170.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0062,Customer 0062,Finance,Small,East India,Customer,Inactive,2022-09-19,2.0,1.0,52858.0,24.0,11.33,12.0,,,,3.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,40641.0,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0063,Customer 0063,Information Technology,Large,East India,Customer,Inactive,2023-03-07,2.0,2.0,311336.0,24.0,16.5,5.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,73804.0,1.0,0.0,1.0,1.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0064,Customer 0064,Manufacturing,Small,East India,Prospect,Active,2023-04-30,1.0,0.0,153869.0,12.0,5.67,4.0,2.0,0.0,1.0,3.0,2.0,0.0,0.0,1.0,0.0,0.0,1.0,153869.0,,,,,No,No,No,No,Yes,No,1,Low Risk
+CUST0065,Customer 0065,Finance,Medium,West India,Customer,Active,2026-02-17,,,,,,,1.0,0.0,0.0,2.0,0.0,1.0,1.0,,,,,,2.0,0.0,0.0,2.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0066,Customer 0066,Education,Enterprise,International,Customer,Inactive,2022-11-23,2.0,2.0,299376.0,24.0,10.54,5.0,2.0,0.0,1.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,21194.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0067,Customer 0067,Healthcare,Enterprise,North India,Prospect,Active,2023-02-13,2.0,0.0,264754.0,24.0,0.83,23.0,3.0,1.0,1.0,4.0,2.0,1.0,1.0,1.0,0.0,0.0,1.0,236850.0,,,,,No,Yes,Yes,No,Yes,No,3,Medium Risk
+CUST0068,Customer 0068,Logistics,Large,East India,Customer,Active,2022-02-18,2.0,1.0,360763.0,24.0,6.92,12.0,2.0,1.0,1.0,2.0,2.0,0.0,0.0,2.0,1.0,1.0,0.0,360763.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0069,Customer 0069,Manufacturing,Enterprise,East India,Prospect,Active,2026-05-03,2.0,2.0,369560.0,24.0,37.92,0.0,2.0,1.0,1.0,1.0,0.0,0.0,1.0,2.0,0.0,2.0,0.0,369560.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0070,Customer 0070,Retail,Large,International,Prospect,Inactive,2022-02-26,2.0,1.0,214279.0,24.0,1.42,19.0,3.0,1.0,3.0,3.0,0.0,2.0,1.0,2.0,0.0,1.0,1.0,214279.0,1.0,0.0,1.0,0.0,No,Yes,Yes,Yes,Yes,Yes,5,High Risk
+CUST0071,Customer 0071,Healthcare,Large,South India,Prospect,Active,2022-08-11,3.0,2.0,282638.0,36.0,25.94,12.0,1.0,1.0,0.0,2.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,40483.0,1.0,0.0,1.0,0.0,No,Yes,No,Yes,No,Yes,3,Medium Risk
+CUST0072,Customer 0072,Real Estate,Enterprise,East India,Prospect,Inactive,2025-05-26,1.0,1.0,25671.0,12.0,14.92,0.0,1.0,0.0,0.0,3.0,2.0,1.0,0.0,1.0,0.0,1.0,0.0,25671.0,1.0,0.0,0.0,1.0,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0073,Customer 0073,Professional Services,Small,West India,Customer,Inactive,2022-04-01,2.0,0.0,53842.0,24.0,4.04,22.0,3.0,0.0,3.0,1.0,0.0,1.0,0.0,2.0,0.0,0.0,2.0,53842.0,1.0,1.0,0.0,0.0,No,No,Yes,No,Yes,No,2,Medium Risk
+CUST0074,Customer 0074,Telecommunications,Small,Central India,Customer,Inactive,2024-06-02,2.0,2.0,343603.0,24.0,18.75,9.0,2.0,0.0,0.0,2.0,0.0,2.0,0.0,2.0,0.0,2.0,0.0,343603.0,1.0,1.0,0.0,1.0,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0075,Customer 0075,Healthcare,Large,Central India,Prospect,Active,2026-01-14,,,,,,,3.0,1.0,0.0,1.0,0.0,0.0,1.0,,,,,,2.0,0.0,2.0,2.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0076,Customer 0076,Retail,Large,International,Prospect,Inactive,2024-04-04,1.0,0.0,13615.0,12.0,11.83,6.0,1.0,0.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,13615.0,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0077,Customer 0077,Retail,Medium,South India,Prospect,Inactive,2025-10-19,,,,,,,3.0,0.0,1.0,3.0,3.0,0.0,0.0,,,,,,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0078,Customer 0078,Finance,Large,West India,Customer,Inactive,2023-08-11,1.0,0.0,275149.0,12.0,0.0,12.0,2.0,1.0,2.0,3.0,0.0,3.0,0.0,,,,,,1.0,1.0,0.0,0.0,Yes,Yes,Yes,No,No,No,3,Medium Risk
+CUST0079,Customer 0079,Manufacturing,Enterprise,Central India,Prospect,Inactive,2024-06-23,1.0,1.0,65436.0,12.0,30.33,5.0,2.0,0.0,1.0,3.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,65436.0,1.0,1.0,0.0,0.0,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0080,Customer 0080,Logistics,Medium,Central India,Prospect,Active,2025-09-11,,,,,,,1.0,0.0,1.0,6.0,2.0,0.0,2.0,,,,,,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0081,Customer 0081,Healthcare,Large,Central India,Prospect,Active,2026-08-04,1.0,1.0,182615.0,12.0,9.75,0.0,3.0,1.0,1.0,6.0,1.0,2.0,1.0,,,,,,2.0,0.0,1.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0082,Customer 0082,Manufacturing,Large,South India,Customer,Active,2022-02-20,,,,,,,,,,2.0,0.0,0.0,1.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0083,Customer 0083,Information Technology,Medium,West India,Customer,Inactive,2024-04-28,2.0,0.0,139060.0,24.0,19.75,14.0,4.0,3.0,0.0,3.0,0.0,2.0,0.0,2.0,2.0,0.0,0.0,139060.0,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0084,Customer 0084,Real Estate,Medium,International,Prospect,Inactive,2024-03-29,,,,,,,2.0,1.0,0.0,2.0,1.0,0.0,0.0,,,,,,2.0,1.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0085,Customer 0085,Manufacturing,Medium,International,Customer,Active,2026-05-14,,,,,,,2.0,0.0,0.0,2.0,0.0,1.0,1.0,,,,,,3.0,1.0,1.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0086,Customer 0086,Telecommunications,Medium,South India,Prospect,Active,2025-02-15,,,,,,,2.0,0.0,1.0,3.0,2.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0087,Customer 0087,Manufacturing,Small,West India,Customer,Inactive,2025-09-29,1.0,1.0,24294.0,12.0,5.92,8.0,,,,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,24294.0,1.0,0.0,1.0,0.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0088,Customer 0088,Professional Services,Large,West India,Prospect,Inactive,2022-11-22,,,,,,,2.0,0.0,1.0,4.0,1.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0089,Customer 0089,Logistics,Enterprise,East India,Customer,Inactive,2026-04-18,,,,,,,,,,6.0,0.0,1.0,1.0,,,,,,2.0,0.0,2.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0090,Customer 0090,Professional Services,Enterprise,International,Customer,Inactive,2024-06-19,2.0,0.0,303043.0,24.0,0.0,24.0,3.0,1.0,1.0,,,,,1.0,1.0,0.0,0.0,288009.0,2.0,1.0,1.0,2.0,Yes,Yes,No,No,No,Yes,3,Medium Risk
+CUST0091,Customer 0091,Healthcare,Large,South India,Prospect,Inactive,2023-10-17,,,,,,,3.0,0.0,1.0,4.0,0.0,2.0,1.0,,,,,,1.0,1.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0092,Customer 0092,Professional Services,Small,South India,Customer,Active,2024-02-24,5.0,2.0,798318.0,60.0,12.95,38.0,2.0,0.0,1.0,2.0,0.0,0.0,1.0,4.0,2.0,2.0,0.0,771398.0,2.0,0.0,2.0,2.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0093,Customer 0093,Finance,Medium,North India,Prospect,Inactive,2023-11-09,,,,,,,2.0,0.0,2.0,,,,,,,,,,1.0,1.0,0.0,0.0,No,No,No,No,No,No,0,Low Risk
+CUST0094,Customer 0094,Professional Services,Enterprise,West India,Customer,Active,2026-09-02,,,,,,,,,,3.0,2.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0095,Customer 0095,Telecommunications,Enterprise,Central India,Customer,Inactive,2024-09-03,1.0,0.0,209033.0,12.0,25.58,2.0,,,,3.0,1.0,0.0,2.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0096,Customer 0096,Information Technology,Large,East India,Prospect,Inactive,2025-01-07,1.0,0.0,223560.0,12.0,4.08,8.0,4.0,0.0,4.0,2.0,0.0,0.0,2.0,,,,,,2.0,1.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0097,Customer 0097,Professional Services,Medium,West India,Customer,Inactive,2024-06-11,,,,,,,3.0,2.0,1.0,4.0,0.0,3.0,1.0,,,,,,1.0,0.0,1.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0098,Customer 0098,Logistics,Small,West India,Prospect,Inactive,2026-01-23,1.0,0.0,112189.0,12.0,30.42,4.0,2.0,0.0,1.0,3.0,0.0,1.0,1.0,,,,,,1.0,1.0,0.0,0.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0099,Customer 0099,Finance,Enterprise,South India,Customer,Inactive,2025-04-27,,,,,,,2.0,2.0,1.0,3.0,0.0,0.0,3.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0100,Customer 0100,Real Estate,Small,North India,Prospect,Active,2026-11-11,1.0,0.0,15864.0,12.0,7.08,10.0,2.0,0.0,1.0,,,,,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0101,Customer 0101,Logistics,Medium,North India,Prospect,Inactive,2023-11-02,1.0,0.0,26976.0,12.0,11.58,9.0,2.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,26976.0,3.0,0.0,3.0,2.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0102,Customer 0102,Manufacturing,Enterprise,East India,Prospect,Inactive,2023-07-24,,,,,,,4.0,0.0,3.0,2.0,1.0,0.0,0.0,,,,,,1.0,1.0,0.0,0.0,No,No,No,No,No,No,0,Low Risk
+CUST0103,Customer 0103,Telecommunications,Large,North India,Prospect,Active,2026-03-15,1.0,0.0,45596.0,12.0,19.67,4.0,,,,2.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,45596.0,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0104,Customer 0104,Professional Services,Small,East India,Customer,Active,2026-05-19,1.0,0.0,297946.0,12.0,9.75,8.0,1.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,297946.0,2.0,1.0,1.0,0.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0105,Customer 0105,Information Technology,Small,South India,Customer,Active,2025-06-26,,,,,,,1.0,0.0,1.0,3.0,0.0,1.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0106,Customer 0106,Finance,Medium,South India,Prospect,Active,2025-03-01,5.0,2.0,498098.0,60.0,14.52,35.0,3.0,1.0,2.0,1.0,0.0,1.0,0.0,5.0,1.0,2.0,2.0,498098.0,1.0,0.0,1.0,1.0,No,Yes,Yes,Yes,Yes,Yes,5,High Risk
+CUST0107,Customer 0107,Manufacturing,Enterprise,International,Prospect,Inactive,2022-12-10,1.0,0.0,187501.0,12.0,8.5,8.0,1.0,0.0,1.0,4.0,2.0,1.0,0.0,1.0,1.0,0.0,0.0,187501.0,2.0,0.0,1.0,2.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0108,Customer 0108,Real Estate,Small,South India,Prospect,Active,2025-03-31,4.0,0.0,530447.0,48.0,11.42,37.0,1.0,0.0,0.0,4.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,14884.0,1.0,0.0,1.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0109,Customer 0109,Information Technology,Large,Central India,Prospect,Inactive,2026-01-04,,,,,,,1.0,0.0,1.0,1.0,0.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0110,Customer 0110,Manufacturing,Small,Central India,Customer,Active,2025-11-28,,,,,,,3.0,1.0,2.0,4.0,0.0,0.0,3.0,,,,,,1.0,1.0,0.0,0.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0111,Customer 0111,Retail,Small,Central India,Customer,Inactive,2024-12-27,2.0,2.0,112659.0,24.0,22.67,7.0,1.0,0.0,0.0,2.0,1.0,0.0,1.0,2.0,0.0,2.0,0.0,112659.0,1.0,0.0,1.0,0.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0112,Customer 0112,Telecommunications,Large,North India,Prospect,Active,2026-10-06,1.0,0.0,287537.0,12.0,30.58,4.0,4.0,1.0,2.0,7.0,4.0,0.0,1.0,1.0,1.0,0.0,0.0,287537.0,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0113,Customer 0113,Telecommunications,Enterprise,North India,Prospect,Inactive,2025-07-25,1.0,0.0,29348.0,12.0,12.08,8.0,1.0,1.0,1.0,4.0,0.0,1.0,2.0,1.0,0.0,0.0,1.0,29348.0,,,,,No,Yes,Yes,No,Yes,No,3,Medium Risk
+CUST0114,Customer 0114,Logistics,Medium,West India,Customer,Inactive,2025-06-15,4.0,2.0,556868.0,48.0,4.94,37.0,2.0,1.0,1.0,6.0,3.0,2.0,1.0,2.0,0.0,1.0,1.0,251989.0,1.0,1.0,0.0,0.0,No,Yes,Yes,Yes,Yes,No,4,High Risk
+CUST0115,Customer 0115,Professional Services,Enterprise,West India,Prospect,Inactive,2023-10-23,1.0,0.0,227627.0,12.0,27.42,0.0,5.0,1.0,1.0,7.0,1.0,2.0,3.0,,,,,,2.0,1.0,1.0,2.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0116,Customer 0116,Manufacturing,Small,East India,Prospect,Active,2026-03-17,1.0,0.0,14876.0,12.0,7.25,9.0,,,,3.0,1.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0117,Customer 0117,Logistics,Enterprise,East India,Customer,Inactive,2026-10-09,2.0,0.0,38225.0,24.0,4.79,15.0,2.0,2.0,1.0,4.0,0.0,2.0,1.0,2.0,1.0,0.0,1.0,38225.0,2.0,1.0,1.0,1.0,No,Yes,Yes,No,Yes,Yes,4,High Risk
+CUST0118,Customer 0118,Education,Medium,West India,Customer,Inactive,2026-06-22,,,,,,,3.0,1.0,2.0,3.0,0.0,2.0,0.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0119,Customer 0119,Retail,Large,East India,Prospect,Active,2024-11-24,1.0,0.0,280392.0,12.0,3.0,11.0,1.0,0.0,1.0,2.0,0.0,0.0,0.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0120,Customer 0120,Manufacturing,Small,South India,Prospect,Inactive,2025-02-11,,,,,,,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0121,Customer 0121,Manufacturing,Enterprise,International,Prospect,Inactive,2026-06-12,3.0,1.0,180430.0,36.0,12.17,16.0,1.0,0.0,1.0,4.0,0.0,1.0,0.0,,,,,,3.0,1.0,2.0,2.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0122,Customer 0122,Information Technology,Small,East India,Customer,Inactive,2025-11-17,2.0,1.0,164560.0,24.0,14.96,12.0,,,,4.0,2.0,0.0,1.0,,,,,,2.0,0.0,2.0,2.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0123,Customer 0123,Manufacturing,Large,International,Prospect,Inactive,2025-02-07,2.0,2.0,401077.0,24.0,21.75,12.0,3.0,0.0,2.0,4.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,174626.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0124,Customer 0124,Professional Services,Large,West India,Prospect,Inactive,2025-12-10,1.0,1.0,244241.0,12.0,31.67,0.0,4.0,1.0,3.0,5.0,1.0,0.0,3.0,1.0,0.0,1.0,0.0,244241.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0125,Customer 0125,Logistics,Large,East India,Prospect,Active,2022-09-05,,,,,,,1.0,0.0,1.0,4.0,1.0,1.0,1.0,,,,,,4.0,0.0,4.0,2.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0126,Customer 0126,Manufacturing,Large,North India,Customer,Active,2023-03-20,,,,,,,4.0,2.0,3.0,1.0,1.0,0.0,0.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0127,Customer 0127,Logistics,Large,International,Prospect,Active,2026-09-02,2.0,2.0,95848.0,24.0,13.58,11.0,1.0,0.0,1.0,5.0,3.0,1.0,0.0,2.0,0.0,2.0,0.0,95848.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0128,Customer 0128,Manufacturing,Large,South India,Prospect,Active,2023-09-12,2.0,1.0,64266.0,24.0,2.21,21.0,2.0,0.0,0.0,3.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,45742.0,1.0,1.0,0.0,0.0,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0129,Customer 0129,Information Technology,Medium,East India,Customer,Active,2025-02-07,1.0,0.0,42843.0,12.0,7.5,5.0,2.0,1.0,1.0,3.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,42843.0,2.0,1.0,1.0,1.0,No,Yes,Yes,No,Yes,Yes,4,High Risk
+CUST0130,Customer 0130,Retail,Medium,International,Prospect,Active,2026-11-23,2.0,1.0,114204.0,24.0,17.04,12.0,3.0,1.0,3.0,4.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,29984.0,1.0,1.0,0.0,1.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0131,Customer 0131,Information Technology,Large,West India,Prospect,Inactive,2023-11-29,2.0,1.0,309543.0,24.0,28.5,12.0,,,,5.0,0.0,2.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0132,Customer 0132,Finance,Small,East India,Prospect,Active,2026-08-11,,,,,,,2.0,0.0,2.0,6.0,1.0,0.0,3.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0133,Customer 0133,Healthcare,Enterprise,West India,Customer,Active,2022-11-07,1.0,0.0,21288.0,12.0,13.75,8.0,2.0,0.0,1.0,1.0,1.0,0.0,0.0,,,,,,1.0,0.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0134,Customer 0134,Finance,Large,North India,Customer,Active,2025-02-16,3.0,0.0,311175.0,36.0,20.11,6.0,2.0,1.0,0.0,3.0,1.0,1.0,0.0,3.0,1.0,1.0,1.0,311175.0,2.0,1.0,1.0,2.0,No,Yes,Yes,Yes,Yes,Yes,5,High Risk
+CUST0135,Customer 0135,Telecommunications,Medium,Central India,Prospect,Inactive,2024-06-25,3.0,1.0,337126.0,36.0,10.22,17.0,5.0,2.0,2.0,3.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,267254.0,2.0,2.0,0.0,1.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0136,Customer 0136,Retail,Enterprise,East India,Customer,Active,2026-04-12,2.0,1.0,45434.0,24.0,6.88,18.0,2.0,0.0,0.0,4.0,0.0,3.0,0.0,1.0,1.0,0.0,0.0,18575.0,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0137,Customer 0137,Manufacturing,Medium,East India,Customer,Active,2023-05-07,1.0,1.0,12121.0,12.0,20.5,0.0,3.0,0.0,1.0,2.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,12121.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0138,Customer 0138,Finance,Small,South India,Customer,Inactive,2024-07-11,1.0,0.0,278834.0,12.0,8.83,1.0,1.0,1.0,1.0,3.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,278834.0,2.0,0.0,2.0,1.0,No,Yes,No,No,Yes,Yes,3,Medium Risk
+CUST0139,Customer 0139,Real Estate,Enterprise,East India,Customer,Active,2023-08-14,,,,,,,2.0,0.0,2.0,4.0,0.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0140,Customer 0140,Retail,Enterprise,North India,Customer,Inactive,2026-06-02,1.0,0.0,230062.0,12.0,0.0,12.0,1.0,0.0,1.0,2.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,230062.0,,,,,Yes,No,No,No,No,No,1,Low Risk
+CUST0141,Customer 0141,Real Estate,Medium,West India,Customer,Active,2025-08-19,,,,,,,4.0,0.0,1.0,2.0,1.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0142,Customer 0142,Finance,Large,South India,Customer,Active,2022-12-06,1.0,1.0,25236.0,12.0,24.83,0.0,3.0,0.0,2.0,3.0,2.0,1.0,0.0,,,,,,1.0,0.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0143,Customer 0143,Retail,Large,West India,Customer,Inactive,2025-11-11,1.0,0.0,253088.0,12.0,0.0,12.0,3.0,1.0,2.0,4.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,253088.0,,,,,Yes,Yes,No,No,No,No,2,Medium Risk
+CUST0144,Customer 0144,Retail,Enterprise,East India,Prospect,Inactive,2022-06-14,1.0,0.0,75572.0,12.0,0.0,12.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,75572.0,1.0,0.0,0.0,0.0,Yes,No,No,No,No,No,1,Low Risk
+CUST0145,Customer 0145,Real Estate,Small,West India,Prospect,Inactive,2022-02-22,,,,,,,2.0,1.0,1.0,4.0,1.0,1.0,1.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0146,Customer 0146,Healthcare,Medium,International,Customer,Inactive,2025-03-26,2.0,1.0,192864.0,24.0,11.29,7.0,2.0,0.0,2.0,6.0,2.0,3.0,1.0,1.0,1.0,0.0,0.0,179125.0,1.0,1.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0147,Customer 0147,Information Technology,Medium,West India,Prospect,Inactive,2023-01-07,,,,,,,,,,5.0,1.0,1.0,1.0,,,,,,2.0,1.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0148,Customer 0148,Real Estate,Enterprise,International,Prospect,Active,2024-08-20,,,,,,,3.0,1.0,1.0,1.0,0.0,0.0,0.0,,,,,,2.0,0.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0149,Customer 0149,Education,Enterprise,East India,Prospect,Active,2026-10-23,,,,,,,,,,4.0,0.0,4.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0150,Customer 0150,Finance,Large,West India,Prospect,Inactive,2025-09-18,,,,,,,4.0,3.0,3.0,5.0,1.0,2.0,2.0,,,,,,1.0,0.0,1.0,0.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0151,Customer 0151,Telecommunications,Small,West India,Customer,Inactive,2023-06-01,2.0,1.0,66401.0,24.0,15.88,6.0,3.0,1.0,2.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,12288.0,1.0,0.0,1.0,1.0,No,Yes,Yes,Yes,No,Yes,4,High Risk
+CUST0152,Customer 0152,Education,Small,West India,Customer,Inactive,2024-04-26,1.0,0.0,89292.0,12.0,0.0,12.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,,,,,,,,,,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0153,Customer 0153,Information Technology,Medium,Central India,Prospect,Inactive,2025-07-04,,,,,,,1.0,0.0,0.0,3.0,1.0,1.0,0.0,,,,,,3.0,1.0,2.0,2.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0154,Customer 0154,Logistics,Small,South India,Prospect,Active,2023-08-13,2.0,1.0,36155.0,24.0,22.58,11.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,21626.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0155,Customer 0155,Logistics,Enterprise,North India,Customer,Active,2025-12-24,1.0,1.0,199985.0,12.0,6.58,0.0,1.0,1.0,1.0,,,,,1.0,0.0,1.0,0.0,199985.0,1.0,0.0,1.0,1.0,No,Yes,No,Yes,No,Yes,3,Medium Risk
+CUST0156,Customer 0156,Finance,Large,Central India,Customer,Inactive,2022-07-10,5.0,2.0,296203.0,60.0,25.68,13.0,,,,8.0,2.0,1.0,3.0,2.0,1.0,1.0,0.0,101253.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0157,Customer 0157,Manufacturing,Small,West India,Customer,Active,2024-10-17,3.0,1.0,330564.0,36.0,18.03,21.0,2.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,271831.0,1.0,0.0,1.0,0.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0158,Customer 0158,Retail,Large,West India,Prospect,Inactive,2023-05-15,2.0,1.0,88301.0,24.0,7.25,12.0,4.0,1.0,3.0,2.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,41972.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0159,Customer 0159,Logistics,Medium,West India,Customer,Active,2026-11-05,,,,,,,5.0,0.0,1.0,4.0,0.0,1.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0160,Customer 0160,Healthcare,Large,West India,Prospect,Inactive,2026-08-08,,,,,,,3.0,1.0,1.0,3.0,0.0,1.0,1.0,,,,,,1.0,0.0,1.0,0.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0161,Customer 0161,Information Technology,Large,International,Prospect,Inactive,2026-11-08,1.0,1.0,86484.0,12.0,43.67,1.0,1.0,0.0,1.0,8.0,1.0,3.0,4.0,1.0,0.0,1.0,0.0,86484.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0162,Customer 0162,Finance,Enterprise,Central India,Prospect,Inactive,2023-11-12,2.0,0.0,271492.0,24.0,0.0,24.0,,,,4.0,2.0,2.0,0.0,,,,,,1.0,1.0,0.0,1.0,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0163,Customer 0163,Professional Services,Enterprise,West India,Prospect,Active,2025-11-29,1.0,1.0,171106.0,12.0,13.75,0.0,3.0,2.0,1.0,2.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,171106.0,3.0,1.0,1.0,2.0,No,Yes,No,Yes,No,Yes,3,Medium Risk
+CUST0164,Customer 0164,Manufacturing,Enterprise,South India,Prospect,Active,2023-10-14,1.0,0.0,45785.0,12.0,0.0,12.0,,,,6.0,1.0,2.0,2.0,,,,,,,,,,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0165,Customer 0165,Logistics,Enterprise,West India,Customer,Inactive,2022-03-17,3.0,1.0,133154.0,36.0,16.14,7.0,2.0,1.0,1.0,1.0,1.0,0.0,0.0,2.0,0.0,1.0,1.0,119720.0,,,,,No,Yes,No,Yes,Yes,No,3,Medium Risk
+CUST0166,Customer 0166,Finance,Large,North India,Prospect,Active,2024-12-13,1.0,0.0,123905.0,12.0,0.0,12.0,4.0,1.0,3.0,7.0,0.0,5.0,1.0,1.0,1.0,0.0,0.0,123905.0,,,,,Yes,Yes,Yes,No,No,No,3,Medium Risk
+CUST0167,Customer 0167,Logistics,Small,International,Customer,Inactive,2026-11-19,3.0,1.0,351866.0,36.0,17.56,18.0,2.0,0.0,2.0,,,,,1.0,1.0,0.0,0.0,180749.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0168,Customer 0168,Finance,Small,West India,Prospect,Inactive,2025-06-30,3.0,0.0,89966.0,36.0,14.17,24.0,,,,3.0,1.0,1.0,0.0,3.0,3.0,0.0,0.0,89966.0,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0169,Customer 0169,Telecommunications,Small,East India,Prospect,Inactive,2025-07-07,,,,,,,5.0,2.0,1.0,3.0,1.0,0.0,2.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0170,Customer 0170,Logistics,Small,Central India,Customer,Active,2025-07-16,3.0,0.0,498630.0,36.0,4.61,23.0,6.0,2.0,4.0,4.0,2.0,2.0,0.0,3.0,1.0,0.0,2.0,498630.0,,,,,No,Yes,Yes,No,Yes,No,3,Medium Risk
+CUST0171,Customer 0171,Retail,Medium,International,Customer,Inactive,2022-07-21,2.0,1.0,148745.0,24.0,10.17,15.0,1.0,0.0,1.0,2.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,101235.0,3.0,2.0,0.0,0.0,No,No,No,No,No,No,0,Low Risk
+CUST0172,Customer 0172,Healthcare,Enterprise,South India,Prospect,Active,2022-04-05,1.0,0.0,86488.0,12.0,12.5,7.0,1.0,0.0,0.0,2.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,86488.0,1.0,1.0,0.0,0.0,No,No,No,No,No,No,0,Low Risk
+CUST0173,Customer 0173,Education,Small,East India,Prospect,Inactive,2024-06-01,,,,,,,5.0,2.0,2.0,1.0,0.0,0.0,1.0,,,,,,3.0,0.0,3.0,2.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0174,Customer 0174,Finance,Medium,Central India,Prospect,Active,2022-12-15,,,,,,,1.0,0.0,1.0,5.0,2.0,2.0,0.0,,,,,,1.0,0.0,0.0,0.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0175,Customer 0175,Finance,Small,Central India,Prospect,Active,2024-10-16,2.0,1.0,52773.0,24.0,28.25,10.0,2.0,0.0,1.0,2.0,0.0,0.0,2.0,2.0,1.0,1.0,0.0,52773.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0176,Customer 0176,Real Estate,Medium,South India,Prospect,Inactive,2024-07-30,6.0,4.0,741741.0,72.0,18.88,29.0,3.0,1.0,1.0,1.0,0.0,1.0,0.0,5.0,1.0,3.0,1.0,691944.0,,,,,No,Yes,Yes,Yes,Yes,No,4,High Risk
+CUST0177,Customer 0177,Retail,Small,West India,Prospect,Active,2022-06-01,,,,,,,1.0,0.0,0.0,3.0,0.0,1.0,1.0,,,,,,5.0,1.0,4.0,3.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0178,Customer 0178,Logistics,Large,Central India,Prospect,Inactive,2025-11-14,1.0,1.0,38613.0,12.0,1.33,8.0,3.0,1.0,0.0,4.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,38613.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0179,Customer 0179,Retail,Enterprise,East India,Customer,Inactive,2026-10-14,,,,,,,3.0,2.0,0.0,3.0,0.0,3.0,0.0,,,,,,1.0,0.0,1.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0180,Customer 0180,Logistics,Small,South India,Prospect,Inactive,2025-03-23,2.0,0.0,141009.0,24.0,0.0,24.0,5.0,2.0,4.0,3.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,54682.0,1.0,1.0,0.0,0.0,Yes,Yes,Yes,No,No,No,3,Medium Risk
+CUST0181,Customer 0181,Retail,Large,North India,Prospect,Inactive,2022-01-17,2.0,0.0,233929.0,24.0,0.0,24.0,,,,3.0,1.0,2.0,0.0,2.0,2.0,0.0,0.0,233929.0,,,,,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0182,Customer 0182,Real Estate,Small,Central India,Prospect,Inactive,2026-05-08,,,,,,,3.0,1.0,0.0,,,,,,,,,,1.0,1.0,0.0,1.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0183,Customer 0183,Manufacturing,Large,South India,Customer,Inactive,2025-10-20,1.0,1.0,71949.0,12.0,30.0,0.0,1.0,0.0,0.0,3.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,71949.0,1.0,1.0,0.0,1.0,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0184,Customer 0184,Finance,Small,International,Customer,Inactive,2026-06-04,1.0,0.0,227219.0,12.0,0.0,12.0,2.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,227219.0,,,,,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0185,Customer 0185,Logistics,Small,Central India,Prospect,Active,2022-07-04,3.0,1.0,87518.0,36.0,20.58,17.0,2.0,0.0,0.0,5.0,1.0,1.0,2.0,1.0,0.0,1.0,0.0,24048.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0186,Customer 0186,Retail,Large,International,Prospect,Active,2023-02-16,1.0,0.0,208688.0,12.0,0.0,12.0,,,,5.0,2.0,0.0,2.0,1.0,0.0,0.0,1.0,208688.0,,,,,Yes,No,No,No,Yes,No,2,Medium Risk
+CUST0187,Customer 0187,Finance,Large,Central India,Prospect,Active,2023-06-11,,,,,,,3.0,1.0,2.0,4.0,0.0,0.0,3.0,,,,,,1.0,0.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0188,Customer 0188,Logistics,Large,International,Prospect,Active,2024-08-17,2.0,1.0,496563.0,24.0,0.42,22.0,3.0,1.0,1.0,3.0,0.0,1.0,1.0,2.0,1.0,1.0,0.0,496563.0,1.0,0.0,1.0,1.0,No,Yes,Yes,Yes,No,Yes,4,High Risk
+CUST0189,Customer 0189,Healthcare,Medium,South India,Prospect,Inactive,2022-07-04,,,,,,,1.0,0.0,0.0,4.0,1.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0190,Customer 0190,Telecommunications,Small,East India,Customer,Inactive,2024-01-25,,,,,,,1.0,0.0,1.0,3.0,0.0,2.0,0.0,,,,,,2.0,0.0,2.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0191,Customer 0191,Retail,Enterprise,International,Prospect,Active,2025-10-14,1.0,0.0,67102.0,12.0,22.08,5.0,1.0,0.0,0.0,3.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0,67102.0,1.0,0.0,1.0,0.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0192,Customer 0192,Manufacturing,Enterprise,North India,Prospect,Active,2025-08-19,1.0,0.0,20837.0,12.0,7.08,10.0,,,,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,20837.0,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0193,Customer 0193,Healthcare,Enterprise,International,Prospect,Inactive,2022-08-27,1.0,0.0,149120.0,12.0,26.33,0.0,,,,1.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,149120.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0194,Customer 0194,Finance,Small,North India,Prospect,Inactive,2022-08-26,,,,,,,,,,4.0,0.0,1.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0195,Customer 0195,Healthcare,Medium,Central India,Customer,Inactive,2024-07-18,2.0,0.0,328295.0,24.0,17.96,14.0,3.0,0.0,1.0,4.0,1.0,0.0,0.0,2.0,2.0,0.0,0.0,328295.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0196,Customer 0196,Education,Enterprise,Central India,Customer,Inactive,2025-09-03,1.0,1.0,190186.0,12.0,25.42,0.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,,,,,,3.0,2.0,1.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0197,Customer 0197,Healthcare,Enterprise,Central India,Prospect,Inactive,2022-03-09,,,,,,,4.0,2.0,3.0,2.0,2.0,0.0,0.0,,,,,,1.0,1.0,0.0,0.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0198,Customer 0198,Education,Medium,West India,Prospect,Active,2026-10-18,,,,,,,2.0,1.0,0.0,2.0,1.0,1.0,0.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0199,Customer 0199,Education,Small,International,Prospect,Inactive,2022-05-05,3.0,1.0,236483.0,36.0,5.72,24.0,1.0,0.0,0.0,5.0,2.0,2.0,0.0,2.0,1.0,0.0,1.0,218370.0,3.0,1.0,2.0,3.0,No,No,Yes,No,Yes,Yes,3,Medium Risk
+CUST0200,Customer 0200,Telecommunications,Large,South India,Customer,Inactive,2022-07-07,1.0,1.0,13539.0,12.0,1.08,11.0,1.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,13539.0,1.0,0.0,1.0,0.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0201,Customer 0201,Manufacturing,Small,North India,Prospect,Active,2022-09-15,1.0,1.0,23653.0,12.0,21.25,5.0,2.0,2.0,1.0,5.0,0.0,4.0,1.0,,,,,,1.0,1.0,0.0,0.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0202,Customer 0202,Real Estate,Medium,North India,Customer,Active,2026-07-24,1.0,1.0,236485.0,12.0,7.5,3.0,1.0,0.0,1.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,236485.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0203,Customer 0203,Manufacturing,Large,South India,Customer,Inactive,2026-10-25,1.0,0.0,131531.0,12.0,10.92,2.0,2.0,1.0,1.0,4.0,0.0,0.0,3.0,1.0,1.0,0.0,0.0,131531.0,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0204,Customer 0204,Finance,Medium,Central India,Prospect,Active,2022-08-14,1.0,0.0,29971.0,12.0,12.58,7.0,1.0,0.0,1.0,7.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,29971.0,2.0,1.0,1.0,1.0,No,No,No,No,Yes,Yes,2,Medium Risk
+CUST0205,Customer 0205,Information Technology,Medium,North India,Prospect,Active,2025-04-20,1.0,0.0,245372.0,12.0,0.0,12.0,1.0,0.0,1.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,245372.0,,,,,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0206,Customer 0206,Education,Small,South India,Prospect,Active,2022-09-17,2.0,2.0,105184.0,24.0,28.5,8.0,1.0,0.0,1.0,4.0,0.0,1.0,2.0,1.0,0.0,1.0,0.0,23971.0,2.0,1.0,1.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0207,Customer 0207,Telecommunications,Small,International,Customer,Inactive,2024-07-07,2.0,1.0,49558.0,24.0,16.42,12.0,3.0,1.0,1.0,3.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,26683.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0208,Customer 0208,Education,Small,West India,Customer,Active,2026-01-29,2.0,1.0,372596.0,24.0,19.04,2.0,2.0,2.0,2.0,3.0,2.0,0.0,0.0,2.0,1.0,1.0,0.0,372596.0,2.0,1.0,1.0,1.0,No,Yes,No,Yes,No,Yes,3,Medium Risk
+CUST0209,Customer 0209,Professional Services,Large,West India,Customer,Active,2024-09-07,,,,,,,2.0,0.0,1.0,2.0,1.0,0.0,0.0,,,,,,2.0,1.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0210,Customer 0210,Telecommunications,Enterprise,International,Customer,Inactive,2025-12-29,1.0,1.0,12314.0,12.0,14.75,1.0,2.0,1.0,1.0,4.0,3.0,0.0,0.0,,,,,,1.0,0.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0211,Customer 0211,Logistics,Small,North India,Prospect,Active,2022-05-15,2.0,1.0,406171.0,24.0,8.75,13.0,4.0,1.0,2.0,7.0,2.0,0.0,3.0,1.0,1.0,0.0,0.0,142800.0,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0212,Customer 0212,Finance,Large,Central India,Prospect,Inactive,2025-05-08,1.0,1.0,83579.0,12.0,5.17,9.0,2.0,0.0,1.0,2.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,83579.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0213,Customer 0213,Professional Services,Large,West India,Prospect,Active,2026-06-13,1.0,0.0,26374.0,12.0,4.0,11.0,6.0,1.0,6.0,2.0,2.0,0.0,0.0,1.0,1.0,0.0,0.0,26374.0,1.0,1.0,0.0,1.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0214,Customer 0214,Healthcare,Medium,West India,Prospect,Active,2024-04-27,1.0,0.0,249824.0,12.0,0.0,12.0,,,,3.0,0.0,0.0,0.0,,,,,,1.0,1.0,0.0,1.0,Yes,No,No,No,No,No,1,Low Risk
+CUST0215,Customer 0215,Education,Enterprise,West India,Prospect,Active,2023-10-03,3.0,0.0,458962.0,36.0,23.17,11.0,3.0,0.0,1.0,4.0,2.0,1.0,1.0,1.0,0.0,0.0,1.0,204299.0,1.0,0.0,1.0,1.0,No,No,Yes,No,Yes,Yes,3,Medium Risk
+CUST0216,Customer 0216,Telecommunications,Large,International,Prospect,Inactive,2022-11-09,,,,,,,3.0,1.0,0.0,3.0,2.0,0.0,0.0,,,,,,1.0,0.0,1.0,1.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0217,Customer 0217,Logistics,Small,North India,Customer,Active,2024-06-03,2.0,0.0,231314.0,24.0,0.79,23.0,,,,5.0,2.0,1.0,1.0,2.0,2.0,0.0,0.0,231314.0,1.0,1.0,0.0,0.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0218,Customer 0218,Healthcare,Large,South India,Customer,Inactive,2025-10-04,1.0,1.0,291604.0,12.0,14.5,3.0,1.0,0.0,0.0,3.0,0.0,2.0,1.0,1.0,0.0,1.0,0.0,291604.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0219,Customer 0219,Healthcare,Enterprise,East India,Prospect,Active,2023-08-13,3.0,1.0,318795.0,36.0,6.11,28.0,,,,2.0,1.0,1.0,0.0,2.0,1.0,1.0,0.0,297785.0,2.0,1.0,1.0,2.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0220,Customer 0220,Real Estate,Large,East India,Customer,Active,2022-11-13,,,,,,,4.0,2.0,2.0,2.0,1.0,0.0,0.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0221,Customer 0221,Logistics,Medium,North India,Prospect,Inactive,2022-08-24,1.0,0.0,71927.0,12.0,0.0,12.0,3.0,0.0,0.0,2.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,71927.0,2.0,2.0,0.0,1.0,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0222,Customer 0222,Retail,Medium,West India,Customer,Inactive,2022-03-01,,,,,,,3.0,2.0,2.0,2.0,0.0,1.0,0.0,,,,,,1.0,0.0,0.0,0.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0223,Customer 0223,Finance,Large,International,Prospect,Inactive,2023-12-20,2.0,1.0,249298.0,24.0,4.25,12.0,,,,5.0,3.0,1.0,1.0,2.0,1.0,1.0,0.0,249298.0,1.0,0.0,1.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0224,Customer 0224,Information Technology,Medium,South India,Prospect,Active,2022-10-18,,,,,,,2.0,0.0,2.0,3.0,0.0,2.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0225,Customer 0225,Information Technology,Small,International,Customer,Inactive,2024-05-09,1.0,0.0,189842.0,12.0,0.0,12.0,3.0,1.0,3.0,5.0,2.0,1.0,1.0,,,,,,5.0,2.0,3.0,3.0,Yes,Yes,Yes,No,No,Yes,4,High Risk
+CUST0226,Customer 0226,Logistics,Large,South India,Prospect,Inactive,2026-01-17,,,,,,,,,,2.0,0.0,1.0,1.0,,,,,,1.0,0.0,1.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0227,Customer 0227,Education,Small,North India,Customer,Active,2026-03-26,1.0,0.0,107489.0,12.0,0.0,12.0,5.0,1.0,4.0,4.0,0.0,0.0,2.0,1.0,1.0,0.0,0.0,107489.0,,,,,Yes,Yes,No,No,No,No,2,Medium Risk
+CUST0228,Customer 0228,Real Estate,Small,International,Customer,Inactive,2024-06-26,,,,,,,1.0,0.0,0.0,3.0,0.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0229,Customer 0229,Telecommunications,Enterprise,Central India,Prospect,Inactive,2023-07-14,1.0,1.0,21821.0,12.0,9.58,10.0,2.0,1.0,1.0,3.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,21821.0,2.0,1.0,1.0,2.0,No,Yes,Yes,Yes,No,Yes,4,High Risk
+CUST0230,Customer 0230,Manufacturing,Small,East India,Prospect,Active,2023-08-04,1.0,0.0,16134.0,12.0,0.0,12.0,1.0,1.0,0.0,2.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,16134.0,,,,,Yes,Yes,No,No,No,No,2,Medium Risk
+CUST0231,Customer 0231,Real Estate,Enterprise,Central India,Prospect,Active,2023-03-28,4.0,2.0,503317.0,48.0,13.9,20.0,1.0,0.0,0.0,4.0,1.0,2.0,1.0,2.0,0.0,1.0,1.0,131326.0,2.0,1.0,1.0,1.0,No,No,Yes,Yes,Yes,Yes,4,High Risk
+CUST0232,Customer 0232,Telecommunications,Small,North India,Customer,Inactive,2023-03-09,,,,,,,1.0,0.0,0.0,5.0,1.0,2.0,1.0,,,,,,2.0,0.0,2.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0233,Customer 0233,Finance,Large,East India,Prospect,Active,2022-01-16,,,,,,,4.0,0.0,2.0,5.0,0.0,2.0,1.0,,,,,,1.0,1.0,0.0,0.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0234,Customer 0234,Logistics,Enterprise,South India,Customer,Inactive,2024-12-26,1.0,1.0,13286.0,12.0,15.83,0.0,2.0,1.0,2.0,3.0,0.0,2.0,0.0,1.0,0.0,1.0,0.0,13286.0,2.0,1.0,1.0,0.0,No,Yes,Yes,Yes,No,Yes,4,High Risk
+CUST0235,Customer 0235,Manufacturing,Large,North India,Prospect,Active,2024-06-12,,,,,,,3.0,0.0,1.0,1.0,0.0,0.0,1.0,,,,,,1.0,0.0,1.0,0.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0236,Customer 0236,Information Technology,Enterprise,North India,Prospect,Inactive,2025-03-20,,,,,,,,,,8.0,1.0,2.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0237,Customer 0237,Telecommunications,Enterprise,East India,Customer,Inactive,2022-02-12,1.0,0.0,73024.0,12.0,0.0,12.0,1.0,1.0,1.0,2.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,73024.0,,,,,Yes,Yes,Yes,No,No,No,3,Medium Risk
+CUST0238,Customer 0238,Education,Medium,Central India,Prospect,Inactive,2022-06-30,,,,,,,4.0,1.0,4.0,4.0,0.0,2.0,1.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0239,Customer 0239,Telecommunications,Small,South India,Prospect,Inactive,2024-12-09,,,,,,,2.0,1.0,2.0,4.0,3.0,0.0,1.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0240,Customer 0240,Healthcare,Enterprise,East India,Prospect,Active,2023-11-14,,,,,,,3.0,1.0,2.0,3.0,0.0,0.0,2.0,,,,,,1.0,1.0,0.0,0.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0241,Customer 0241,Finance,Small,Central India,Customer,Active,2026-05-09,1.0,1.0,27473.0,12.0,21.33,4.0,2.0,0.0,0.0,2.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,27473.0,1.0,0.0,1.0,1.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0242,Customer 0242,Education,Large,International,Customer,Active,2022-07-30,1.0,0.0,114103.0,12.0,10.0,4.0,1.0,0.0,0.0,2.0,1.0,0.0,1.0,,,,,,2.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0243,Customer 0243,Finance,Large,South India,Customer,Active,2026-04-06,1.0,1.0,36777.0,12.0,62.5,0.0,1.0,0.0,0.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,36777.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0244,Customer 0244,Healthcare,Medium,International,Prospect,Inactive,2026-03-26,3.0,1.0,451585.0,36.0,14.61,21.0,1.0,0.0,0.0,2.0,0.0,1.0,0.0,2.0,1.0,1.0,0.0,327156.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0245,Customer 0245,Real Estate,Enterprise,International,Prospect,Inactive,2022-11-06,1.0,1.0,20447.0,12.0,22.83,0.0,2.0,0.0,1.0,5.0,2.0,2.0,1.0,1.0,0.0,1.0,0.0,20447.0,2.0,1.0,1.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0246,Customer 0246,Logistics,Small,West India,Prospect,Inactive,2026-06-19,,,,,,,1.0,1.0,0.0,3.0,1.0,1.0,1.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0247,Customer 0247,Retail,Small,East India,Customer,Inactive,2024-08-03,3.0,2.0,355939.0,36.0,18.42,9.0,1.0,0.0,0.0,4.0,3.0,0.0,1.0,2.0,1.0,1.0,0.0,292055.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0248,Customer 0248,Logistics,Small,North India,Prospect,Inactive,2022-06-07,,,,,,,1.0,0.0,1.0,4.0,1.0,2.0,0.0,,,,,,1.0,1.0,0.0,0.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0249,Customer 0249,Healthcare,Enterprise,West India,Customer,Inactive,2026-07-17,1.0,0.0,26909.0,12.0,0.0,12.0,2.0,0.0,1.0,3.0,0.0,2.0,1.0,1.0,1.0,0.0,0.0,26909.0,1.0,0.0,1.0,0.0,Yes,No,Yes,No,No,Yes,3,Medium Risk
+CUST0250,Customer 0250,Real Estate,Medium,East India,Prospect,Active,2022-05-07,2.0,0.0,275788.0,24.0,4.04,18.0,4.0,3.0,3.0,2.0,1.0,0.0,0.0,2.0,2.0,0.0,0.0,275788.0,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0251,Customer 0251,Logistics,Small,East India,Customer,Active,2022-03-22,,,,,,,3.0,1.0,2.0,4.0,2.0,0.0,1.0,,,,,,1.0,1.0,0.0,0.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0252,Customer 0252,Manufacturing,Enterprise,West India,Customer,Inactive,2024-02-03,2.0,0.0,64455.0,24.0,0.0,24.0,4.0,1.0,1.0,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,50829.0,1.0,0.0,1.0,1.0,Yes,Yes,No,No,No,Yes,3,Medium Risk
+CUST0253,Customer 0253,Retail,Enterprise,West India,Prospect,Active,2026-06-05,,,,,,,3.0,1.0,0.0,5.0,1.0,1.0,1.0,,,,,,2.0,1.0,1.0,0.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0254,Customer 0254,Education,Small,East India,Customer,Inactive,2023-08-05,,,,,,,3.0,1.0,2.0,6.0,0.0,3.0,3.0,,,,,,1.0,0.0,1.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0255,Customer 0255,Retail,Medium,East India,Customer,Active,2023-12-18,3.0,3.0,114758.0,36.0,19.5,14.0,3.0,1.0,2.0,3.0,1.0,0.0,2.0,1.0,0.0,1.0,0.0,82437.0,1.0,1.0,0.0,0.0,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0256,Customer 0256,Retail,Enterprise,South India,Customer,Inactive,2025-02-18,1.0,0.0,84839.0,12.0,25.83,3.0,3.0,0.0,1.0,6.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,84839.0,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0257,Customer 0257,Telecommunications,Large,South India,Customer,Inactive,2024-11-07,2.0,1.0,63728.0,24.0,16.17,1.0,2.0,0.0,0.0,3.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,38192.0,1.0,1.0,0.0,0.0,No,No,No,Yes,No,No,1,Low Risk
+CUST0258,Customer 0258,Education,Small,East India,Prospect,Active,2023-03-15,2.0,0.0,272915.0,24.0,0.0,24.0,4.0,3.0,3.0,4.0,1.0,0.0,2.0,2.0,2.0,0.0,0.0,272915.0,1.0,1.0,0.0,0.0,Yes,Yes,No,No,No,No,2,Medium Risk
+CUST0259,Customer 0259,Education,Enterprise,South India,Customer,Active,2022-11-14,,,,,,,1.0,0.0,0.0,3.0,2.0,0.0,0.0,,,,,,1.0,1.0,0.0,0.0,No,No,No,No,No,No,0,Low Risk
+CUST0260,Customer 0260,Healthcare,Large,North India,Customer,Inactive,2026-11-30,,,,,,,2.0,0.0,1.0,3.0,1.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0261,Customer 0261,Real Estate,Medium,Central India,Prospect,Active,2022-11-29,1.0,1.0,59285.0,12.0,32.42,0.0,,,,2.0,1.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0262,Customer 0262,Finance,Medium,International,Prospect,Active,2024-04-21,1.0,1.0,111509.0,12.0,37.25,0.0,1.0,0.0,1.0,4.0,1.0,2.0,0.0,1.0,0.0,1.0,0.0,111509.0,2.0,1.0,1.0,2.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0263,Customer 0263,Education,Medium,West India,Prospect,Inactive,2023-04-25,,,,,,,2.0,0.0,1.0,2.0,1.0,0.0,1.0,,,,,,1.0,0.0,1.0,0.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0264,Customer 0264,Professional Services,Medium,East India,Prospect,Active,2024-01-24,,,,,,,1.0,0.0,0.0,3.0,1.0,1.0,0.0,,,,,,1.0,0.0,1.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0265,Customer 0265,Real Estate,Enterprise,West India,Prospect,Inactive,2024-10-26,1.0,0.0,215226.0,12.0,1.5,11.0,2.0,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,215226.0,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0266,Customer 0266,Professional Services,Enterprise,South India,Customer,Active,2026-11-23,2.0,1.0,495814.0,24.0,0.0,24.0,3.0,1.0,2.0,1.0,0.0,0.0,1.0,2.0,1.0,1.0,0.0,495814.0,,,,,Yes,Yes,No,Yes,No,No,3,Medium Risk
+CUST0267,Customer 0267,Retail,Small,International,Prospect,Inactive,2025-02-09,5.0,4.0,808612.0,60.0,16.92,23.0,,,,4.0,2.0,0.0,1.0,4.0,0.0,4.0,0.0,609873.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0268,Customer 0268,Healthcare,Small,East India,Customer,Active,2023-07-13,3.0,1.0,537793.0,36.0,21.58,17.0,3.0,1.0,2.0,2.0,1.0,1.0,0.0,3.0,2.0,1.0,0.0,537793.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0269,Customer 0269,Logistics,Medium,West India,Customer,Active,2026-07-31,1.0,0.0,152619.0,12.0,0.0,12.0,2.0,0.0,1.0,3.0,1.0,0.0,2.0,1.0,0.0,0.0,1.0,152619.0,,,,,Yes,No,No,No,Yes,No,2,Medium Risk
+CUST0270,Customer 0270,Logistics,Large,North India,Prospect,Active,2024-03-22,,,,,,,1.0,0.0,0.0,1.0,1.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0271,Customer 0271,Professional Services,Large,South India,Prospect,Active,2024-02-07,,,,,,,3.0,1.0,2.0,3.0,1.0,1.0,1.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0272,Customer 0272,Manufacturing,Small,East India,Customer,Inactive,2026-06-09,1.0,1.0,20153.0,12.0,3.08,10.0,,,,2.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,20153.0,1.0,0.0,1.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0273,Customer 0273,Finance,Medium,North India,Prospect,Inactive,2025-11-26,2.0,0.0,121311.0,24.0,0.0,24.0,2.0,0.0,1.0,2.0,2.0,0.0,0.0,1.0,1.0,0.0,0.0,73357.0,2.0,1.0,1.0,2.0,Yes,No,No,No,No,Yes,2,Medium Risk
+CUST0274,Customer 0274,Finance,Enterprise,West India,Customer,Active,2022-02-08,1.0,0.0,21817.0,12.0,64.67,0.0,2.0,1.0,1.0,5.0,0.0,1.0,2.0,1.0,0.0,1.0,0.0,21817.0,1.0,0.0,1.0,1.0,No,Yes,Yes,Yes,No,Yes,4,High Risk
+CUST0275,Customer 0275,Retail,Medium,South India,Prospect,Active,2026-05-09,1.0,0.0,22378.0,12.0,12.58,3.0,4.0,1.0,4.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,22378.0,1.0,0.0,1.0,0.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0276,Customer 0276,Retail,Medium,East India,Customer,Active,2023-05-04,,,,,,,1.0,0.0,0.0,2.0,1.0,0.0,0.0,,,,,,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0277,Customer 0277,Telecommunications,Enterprise,North India,Customer,Inactive,2025-05-07,1.0,0.0,172463.0,12.0,10.83,4.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0278,Customer 0278,Professional Services,Small,International,Customer,Active,2023-08-20,2.0,1.0,89502.0,24.0,13.29,12.0,,,,1.0,1.0,0.0,0.0,2.0,1.0,1.0,0.0,89502.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0279,Customer 0279,Telecommunications,Small,Central India,Prospect,Active,2025-03-14,2.0,2.0,271132.0,24.0,10.38,8.0,4.0,2.0,2.0,2.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,195897.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0280,Customer 0280,Telecommunications,Medium,International,Customer,Inactive,2022-05-19,,,,,,,2.0,0.0,1.0,2.0,0.0,0.0,0.0,,,,,,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0281,Customer 0281,Professional Services,Small,West India,Prospect,Active,2025-07-25,1.0,1.0,190109.0,12.0,20.83,3.0,2.0,0.0,0.0,,,,,1.0,0.0,1.0,0.0,190109.0,2.0,1.0,1.0,0.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0282,Customer 0282,Telecommunications,Large,East India,Customer,Inactive,2026-06-03,4.0,3.0,179863.0,48.0,0.65,46.0,3.0,2.0,2.0,1.0,0.0,0.0,0.0,3.0,1.0,2.0,0.0,109431.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0283,Customer 0283,Healthcare,Large,South India,Customer,Inactive,2022-10-01,1.0,0.0,246563.0,12.0,2.58,11.0,2.0,0.0,1.0,2.0,1.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0284,Customer 0284,Information Technology,Large,Central India,Prospect,Active,2026-08-28,4.0,1.0,393477.0,48.0,16.04,24.0,2.0,0.0,1.0,6.0,2.0,2.0,1.0,4.0,1.0,1.0,2.0,393477.0,2.0,0.0,2.0,1.0,No,No,Yes,Yes,Yes,Yes,4,High Risk
+CUST0285,Customer 0285,Logistics,Enterprise,International,Customer,Active,2022-05-10,1.0,0.0,221121.0,12.0,0.0,12.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,221121.0,,,,,Yes,No,No,No,No,No,1,Low Risk
+CUST0286,Customer 0286,Logistics,Small,East India,Customer,Active,2026-06-09,1.0,0.0,232531.0,12.0,0.0,12.0,1.0,0.0,0.0,3.0,0.0,0.0,1.0,,,,,,,,,,Yes,No,No,No,No,No,1,Low Risk
+CUST0287,Customer 0287,Manufacturing,Small,East India,Prospect,Inactive,2026-07-28,1.0,1.0,48437.0,12.0,1.5,11.0,2.0,0.0,2.0,5.0,1.0,1.0,1.0,1.0,0.0,1.0,0.0,48437.0,1.0,0.0,1.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0288,Customer 0288,Professional Services,Enterprise,East India,Customer,Active,2023-08-09,2.0,0.0,444542.0,24.0,10.38,9.0,2.0,1.0,0.0,1.0,0.0,0.0,1.0,2.0,1.0,0.0,1.0,444542.0,,,,,No,Yes,No,No,Yes,No,2,Medium Risk
+CUST0289,Customer 0289,Education,Small,International,Prospect,Inactive,2022-09-12,2.0,2.0,147071.0,24.0,13.04,6.0,,,,6.0,1.0,1.0,2.0,2.0,0.0,2.0,0.0,147071.0,2.0,0.0,2.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0290,Customer 0290,Education,Enterprise,West India,Prospect,Inactive,2023-11-26,2.0,0.0,338263.0,24.0,15.58,2.0,2.0,1.0,2.0,3.0,1.0,0.0,1.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0291,Customer 0291,Finance,Enterprise,International,Prospect,Inactive,2026-06-21,1.0,0.0,74028.0,12.0,1.0,11.0,3.0,1.0,3.0,3.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,74028.0,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0292,Customer 0292,Professional Services,Large,North India,Prospect,Active,2024-05-31,,,,,,,1.0,1.0,1.0,5.0,2.0,1.0,0.0,,,,,,2.0,1.0,1.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0293,Customer 0293,Real Estate,Medium,Central India,Prospect,Inactive,2022-07-30,2.0,1.0,269245.0,24.0,9.17,12.0,2.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,210726.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0294,Customer 0294,Healthcare,Large,International,Prospect,Inactive,2024-07-02,2.0,2.0,215164.0,24.0,28.67,0.0,,,,4.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,37932.0,1.0,0.0,1.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0295,Customer 0295,Real Estate,Enterprise,South India,Prospect,Inactive,2024-07-04,2.0,1.0,191469.0,24.0,23.12,5.0,1.0,0.0,1.0,5.0,1.0,1.0,2.0,1.0,0.0,1.0,0.0,175964.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0296,Customer 0296,Information Technology,Large,Central India,Prospect,Inactive,2025-08-02,,,,,,,4.0,1.0,2.0,1.0,0.0,1.0,0.0,,,,,,1.0,0.0,1.0,0.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0297,Customer 0297,Information Technology,Small,International,Prospect,Inactive,2024-11-16,1.0,0.0,12894.0,12.0,0.0,12.0,3.0,1.0,0.0,5.0,1.0,2.0,1.0,,,,,,1.0,0.0,1.0,1.0,Yes,Yes,Yes,No,No,Yes,4,High Risk
+CUST0298,Customer 0298,Finance,Small,South India,Prospect,Active,2022-09-16,1.0,0.0,17169.0,12.0,14.67,5.0,6.0,0.0,1.0,3.0,2.0,0.0,1.0,1.0,1.0,0.0,0.0,17169.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0299,Customer 0299,Healthcare,Medium,International,Prospect,Inactive,2024-02-24,,,,,,,5.0,1.0,4.0,1.0,1.0,0.0,0.0,,,,,,2.0,1.0,1.0,1.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0300,Customer 0300,Real Estate,Small,Central India,Customer,Inactive,2024-01-30,1.0,0.0,19902.0,12.0,0.0,12.0,2.0,0.0,2.0,2.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,19902.0,1.0,0.0,1.0,0.0,Yes,No,No,No,No,Yes,2,Medium Risk
+CUST0301,Customer 0301,Education,Enterprise,North India,Customer,Inactive,2024-03-26,2.0,0.0,153440.0,24.0,5.12,16.0,2.0,0.0,1.0,4.0,2.0,0.0,1.0,2.0,1.0,0.0,1.0,153440.0,2.0,0.0,1.0,1.0,No,No,No,No,Yes,Yes,2,Medium Risk
+CUST0302,Customer 0302,Education,Large,South India,Customer,Active,2026-02-15,1.0,0.0,174997.0,12.0,0.0,12.0,,,,2.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,174997.0,2.0,0.0,2.0,1.0,Yes,No,No,No,No,Yes,2,Medium Risk
+CUST0303,Customer 0303,Finance,Enterprise,Central India,Prospect,Active,2023-06-21,2.0,1.0,272643.0,24.0,1.88,20.0,,,,1.0,0.0,0.0,0.0,2.0,1.0,1.0,0.0,272643.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0304,Customer 0304,Retail,Enterprise,South India,Prospect,Inactive,2023-02-14,3.0,1.0,119160.0,36.0,3.28,30.0,4.0,2.0,1.0,3.0,2.0,0.0,0.0,3.0,0.0,2.0,1.0,119160.0,,,,,No,Yes,No,Yes,Yes,No,3,Medium Risk
+CUST0305,Customer 0305,Healthcare,Medium,North India,Prospect,Active,2025-12-31,,,,,,,5.0,1.0,4.0,3.0,1.0,0.0,1.0,,,,,,1.0,0.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0306,Customer 0306,Logistics,Small,International,Prospect,Inactive,2025-12-24,1.0,1.0,28074.0,12.0,23.75,6.0,1.0,0.0,0.0,3.0,1.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0307,Customer 0307,Healthcare,Large,East India,Customer,Active,2026-06-14,,,,,,,2.0,1.0,2.0,3.0,2.0,1.0,0.0,,,,,,1.0,1.0,0.0,1.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0308,Customer 0308,Education,Medium,North India,Customer,Active,2023-04-30,1.0,0.0,272597.0,12.0,0.0,12.0,1.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,272597.0,,,,,Yes,No,No,No,No,No,1,Low Risk
+CUST0309,Customer 0309,Logistics,Small,East India,Prospect,Inactive,2026-07-04,,,,,,,2.0,0.0,1.0,3.0,1.0,1.0,0.0,,,,,,1.0,1.0,0.0,0.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0310,Customer 0310,Professional Services,Medium,Central India,Customer,Active,2023-09-26,1.0,1.0,168068.0,12.0,12.08,0.0,2.0,1.0,0.0,3.0,0.0,0.0,2.0,,,,,,2.0,1.0,1.0,1.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0311,Customer 0311,Telecommunications,Enterprise,Central India,Prospect,Inactive,2026-08-14,1.0,0.0,234108.0,12.0,5.17,7.0,2.0,0.0,0.0,5.0,1.0,0.0,2.0,,,,,,1.0,1.0,0.0,0.0,No,No,No,No,No,No,0,Low Risk
+CUST0312,Customer 0312,Real Estate,Small,South India,Prospect,Active,2024-07-10,2.0,0.0,266163.0,24.0,5.33,20.0,1.0,0.0,0.0,3.0,1.0,2.0,0.0,1.0,1.0,0.0,0.0,62409.0,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0313,Customer 0313,Logistics,Large,South India,Customer,Active,2024-06-05,,,,,,,1.0,0.0,1.0,3.0,0.0,1.0,0.0,,,,,,1.0,1.0,0.0,0.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0314,Customer 0314,Professional Services,Small,North India,Customer,Inactive,2022-12-04,2.0,0.0,247671.0,24.0,0.0,24.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,131311.0,1.0,1.0,0.0,1.0,Yes,No,No,No,No,No,1,Low Risk
+CUST0315,Customer 0315,Finance,Large,International,Customer,Inactive,2024-11-28,,,,,,,,,,1.0,0.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0316,Customer 0316,Retail,Small,East India,Customer,Inactive,2022-09-14,1.0,0.0,81849.0,12.0,11.17,9.0,5.0,2.0,4.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,81849.0,2.0,1.0,1.0,2.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0317,Customer 0317,Retail,Small,Central India,Customer,Active,2022-12-17,,,,,,,3.0,0.0,0.0,4.0,1.0,1.0,1.0,,,,,,1.0,1.0,0.0,0.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0318,Customer 0318,Real Estate,Large,Central India,Customer,Active,2022-06-16,,,,,,,2.0,0.0,1.0,2.0,1.0,1.0,0.0,,,,,,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0319,Customer 0319,Information Technology,Large,International,Customer,Inactive,2025-06-19,,,,,,,1.0,0.0,1.0,6.0,2.0,1.0,3.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0320,Customer 0320,Information Technology,Enterprise,International,Prospect,Inactive,2024-09-16,1.0,1.0,70059.0,12.0,11.42,6.0,1.0,0.0,0.0,2.0,2.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0321,Customer 0321,Manufacturing,Enterprise,East India,Prospect,Active,2025-11-11,1.0,0.0,28619.0,12.0,0.0,12.0,2.0,1.0,2.0,3.0,2.0,0.0,1.0,1.0,1.0,0.0,0.0,28619.0,,,,,Yes,Yes,No,No,No,No,2,Medium Risk
+CUST0322,Customer 0322,Information Technology,Medium,West India,Prospect,Inactive,2024-08-09,1.0,1.0,156949.0,12.0,33.75,0.0,3.0,1.0,0.0,4.0,0.0,2.0,1.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0323,Customer 0323,Manufacturing,Large,Central India,Customer,Inactive,2026-10-31,1.0,0.0,29049.0,12.0,9.75,7.0,2.0,0.0,2.0,7.0,4.0,1.0,2.0,,,,,,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0324,Customer 0324,Education,Large,West India,Customer,Inactive,2024-11-20,2.0,1.0,64161.0,24.0,8.04,20.0,,,,6.0,1.0,2.0,3.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0325,Customer 0325,Professional Services,Small,East India,Customer,Inactive,2022-09-08,,,,,,,2.0,0.0,1.0,1.0,0.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0326,Customer 0326,Retail,Enterprise,South India,Customer,Active,2022-04-14,,,,,,,2.0,0.0,1.0,4.0,1.0,0.0,1.0,,,,,,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0327,Customer 0327,Retail,Enterprise,Central India,Prospect,Active,2026-11-08,3.0,1.0,551677.0,36.0,4.0,22.0,1.0,0.0,1.0,5.0,2.0,1.0,1.0,2.0,1.0,1.0,0.0,478828.0,1.0,1.0,0.0,1.0,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0328,Customer 0328,Finance,Large,Central India,Prospect,Active,2026-04-12,1.0,0.0,21390.0,12.0,0.0,12.0,1.0,0.0,1.0,6.0,1.0,1.0,3.0,1.0,0.0,0.0,1.0,21390.0,2.0,0.0,2.0,1.0,Yes,No,Yes,No,Yes,Yes,4,High Risk
+CUST0329,Customer 0329,Finance,Enterprise,Central India,Prospect,Inactive,2026-12-06,1.0,1.0,76845.0,12.0,5.42,11.0,1.0,0.0,0.0,5.0,0.0,0.0,4.0,1.0,0.0,1.0,0.0,76845.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0330,Customer 0330,Retail,Enterprise,North India,Customer,Inactive,2024-11-01,1.0,0.0,37075.0,12.0,14.75,0.0,,,,2.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,37075.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0331,Customer 0331,Logistics,Medium,South India,Prospect,Active,2022-04-14,2.0,1.0,56885.0,24.0,14.38,9.0,1.0,0.0,1.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,15694.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0332,Customer 0332,Retail,Enterprise,Central India,Prospect,Inactive,2025-01-04,,,,,,,3.0,0.0,2.0,5.0,2.0,2.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0333,Customer 0333,Information Technology,Small,West India,Customer,Inactive,2026-01-29,2.0,1.0,210353.0,24.0,21.96,4.0,4.0,2.0,3.0,3.0,0.0,0.0,1.0,2.0,0.0,1.0,1.0,210353.0,2.0,0.0,2.0,2.0,No,Yes,No,Yes,Yes,Yes,4,High Risk
+CUST0334,Customer 0334,Education,Enterprise,East India,Customer,Inactive,2022-04-15,1.0,0.0,88580.0,12.0,22.5,5.0,3.0,1.0,3.0,5.0,0.0,1.0,2.0,1.0,1.0,0.0,0.0,88580.0,3.0,2.0,1.0,2.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0335,Customer 0335,Real Estate,Medium,East India,Prospect,Active,2024-03-02,3.0,1.0,422205.0,36.0,17.06,18.0,4.0,0.0,2.0,2.0,1.0,1.0,0.0,2.0,0.0,1.0,1.0,127943.0,1.0,0.0,1.0,0.0,No,No,Yes,Yes,Yes,Yes,4,High Risk
+CUST0336,Customer 0336,Professional Services,Enterprise,Central India,Prospect,Active,2022-09-21,4.0,2.0,400942.0,48.0,17.88,16.0,,,,5.0,2.0,0.0,2.0,3.0,2.0,1.0,0.0,338427.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0337,Customer 0337,Healthcare,Enterprise,East India,Prospect,Inactive,2026-03-27,1.0,0.0,257159.0,12.0,0.0,12.0,2.0,0.0,1.0,5.0,2.0,2.0,0.0,1.0,1.0,0.0,0.0,257159.0,,,,,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0338,Customer 0338,Finance,Medium,Central India,Prospect,Active,2022-04-03,1.0,1.0,41203.0,12.0,22.25,0.0,3.0,1.0,1.0,4.0,0.0,1.0,2.0,1.0,0.0,1.0,0.0,41203.0,1.0,1.0,0.0,0.0,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0339,Customer 0339,Information Technology,Medium,International,Prospect,Inactive,2024-11-29,3.0,1.0,53252.0,36.0,3.11,24.0,2.0,0.0,0.0,6.0,2.0,0.0,3.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0340,Customer 0340,Logistics,Medium,Central India,Customer,Inactive,2025-06-09,2.0,1.0,111336.0,24.0,5.5,20.0,6.0,5.0,5.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,55776.0,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0341,Customer 0341,Education,Medium,West India,Prospect,Inactive,2024-11-04,,,,,,,,,,7.0,1.0,0.0,3.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0342,Customer 0342,Professional Services,Enterprise,International,Prospect,Inactive,2026-07-29,,,,,,,1.0,0.0,1.0,2.0,0.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0343,Customer 0343,Information Technology,Large,East India,Customer,Inactive,2025-04-10,1.0,1.0,27390.0,12.0,27.17,0.0,2.0,1.0,0.0,2.0,1.0,0.0,1.0,,,,,,1.0,0.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0344,Customer 0344,Retail,Small,Central India,Prospect,Inactive,2025-09-04,,,,,,,4.0,1.0,3.0,3.0,0.0,0.0,2.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0345,Customer 0345,Real Estate,Medium,International,Customer,Inactive,2022-12-16,1.0,0.0,15201.0,12.0,1.67,11.0,3.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,15201.0,1.0,0.0,0.0,0.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0346,Customer 0346,Professional Services,Enterprise,South India,Customer,Active,2025-03-18,,,,,,,2.0,1.0,1.0,4.0,2.0,2.0,0.0,,,,,,1.0,1.0,0.0,0.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0347,Customer 0347,Healthcare,Medium,North India,Prospect,Inactive,2024-05-07,2.0,0.0,113429.0,24.0,0.0,24.0,1.0,0.0,1.0,5.0,0.0,1.0,3.0,2.0,1.0,0.0,1.0,113429.0,2.0,1.0,0.0,0.0,Yes,No,Yes,No,Yes,No,3,Medium Risk
+CUST0348,Customer 0348,Finance,Enterprise,International,Customer,Inactive,2024-10-24,,,,,,,2.0,1.0,1.0,3.0,2.0,1.0,0.0,,,,,,2.0,0.0,2.0,0.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0349,Customer 0349,Real Estate,Enterprise,International,Customer,Active,2024-11-28,,,,,,,1.0,0.0,1.0,3.0,0.0,1.0,2.0,,,,,,1.0,1.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0350,Customer 0350,Manufacturing,Large,International,Prospect,Inactive,2023-10-05,2.0,0.0,44291.0,24.0,0.0,24.0,3.0,0.0,2.0,3.0,0.0,2.0,1.0,2.0,1.0,0.0,1.0,44291.0,,,,,Yes,No,Yes,No,Yes,No,3,Medium Risk
+CUST0351,Customer 0351,Finance,Enterprise,Central India,Prospect,Inactive,2025-10-16,3.0,0.0,234924.0,36.0,3.81,33.0,2.0,1.0,0.0,2.0,0.0,1.0,0.0,2.0,2.0,0.0,0.0,208405.0,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0352,Customer 0352,Retail,Enterprise,South India,Customer,Inactive,2025-02-16,2.0,1.0,181118.0,24.0,22.67,12.0,3.0,2.0,1.0,3.0,0.0,2.0,1.0,1.0,0.0,1.0,0.0,112095.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0353,Customer 0353,Retail,Medium,East India,Prospect,Active,2025-11-14,1.0,0.0,20979.0,12.0,0.0,12.0,2.0,0.0,1.0,3.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,20979.0,1.0,0.0,1.0,1.0,Yes,No,Yes,No,No,Yes,3,Medium Risk
+CUST0354,Customer 0354,Logistics,Large,West India,Prospect,Inactive,2023-08-13,2.0,2.0,86741.0,24.0,18.38,1.0,4.0,1.0,2.0,3.0,0.0,1.0,1.0,,,,,,1.0,1.0,0.0,0.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0355,Customer 0355,Healthcare,Enterprise,West India,Prospect,Active,2023-08-18,1.0,0.0,119397.0,12.0,0.0,12.0,1.0,0.0,1.0,3.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,119397.0,3.0,2.0,1.0,3.0,Yes,No,Yes,No,Yes,Yes,4,High Risk
+CUST0356,Customer 0356,Information Technology,Large,International,Customer,Inactive,2024-06-24,,,,,,,5.0,0.0,1.0,1.0,0.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0357,Customer 0357,Retail,Enterprise,South India,Customer,Inactive,2025-02-25,,,,,,,2.0,0.0,0.0,1.0,1.0,0.0,0.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0358,Customer 0358,Retail,Medium,North India,Customer,Active,2022-04-14,2.0,0.0,126885.0,24.0,0.0,24.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,2.0,2.0,0.0,0.0,126885.0,,,,,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0359,Customer 0359,Professional Services,Medium,International,Customer,Active,2022-07-25,,,,,,,3.0,2.0,3.0,3.0,1.0,1.0,1.0,,,,,,1.0,0.0,1.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0360,Customer 0360,Telecommunications,Large,International,Prospect,Active,2025-10-27,1.0,1.0,295792.0,12.0,23.08,8.0,2.0,0.0,2.0,2.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,295792.0,1.0,1.0,0.0,1.0,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0361,Customer 0361,Finance,Small,Central India,Customer,Inactive,2025-08-30,,,,,,,3.0,1.0,2.0,6.0,3.0,1.0,2.0,,,,,,1.0,1.0,0.0,1.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0362,Customer 0362,Logistics,Enterprise,International,Customer,Inactive,2023-10-20,1.0,0.0,272027.0,12.0,8.58,7.0,1.0,1.0,0.0,4.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,272027.0,1.0,1.0,0.0,0.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0363,Customer 0363,Retail,Small,North India,Customer,Active,2022-12-25,1.0,1.0,24319.0,12.0,6.42,5.0,2.0,0.0,0.0,2.0,0.0,2.0,0.0,1.0,0.0,1.0,0.0,24319.0,2.0,1.0,1.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0364,Customer 0364,Telecommunications,Medium,North India,Prospect,Inactive,2023-01-17,3.0,0.0,299778.0,36.0,26.5,18.0,2.0,0.0,2.0,1.0,0.0,1.0,0.0,2.0,1.0,1.0,0.0,254360.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0365,Customer 0365,Retail,Small,North India,Prospect,Active,2023-11-18,1.0,0.0,235605.0,12.0,0.0,12.0,2.0,0.0,1.0,4.0,3.0,0.0,1.0,1.0,0.0,0.0,1.0,235605.0,,,,,Yes,No,No,No,Yes,No,2,Medium Risk
+CUST0366,Customer 0366,Retail,Enterprise,International,Prospect,Active,2026-10-09,,,,,,,,,,2.0,0.0,0.0,2.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0367,Customer 0367,Professional Services,Enterprise,East India,Customer,Active,2023-11-09,,,,,,,2.0,1.0,2.0,1.0,0.0,0.0,0.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0368,Customer 0368,Finance,Enterprise,International,Prospect,Active,2022-01-29,,,,,,,1.0,0.0,1.0,3.0,1.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0369,Customer 0369,Education,Large,Central India,Customer,Active,2025-06-05,3.0,3.0,169960.0,36.0,17.22,10.0,3.0,0.0,2.0,1.0,0.0,1.0,0.0,2.0,0.0,2.0,0.0,53447.0,3.0,1.0,2.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0370,Customer 0370,Telecommunications,Enterprise,Central India,Prospect,Active,2024-03-31,1.0,0.0,203040.0,12.0,0.0,12.0,2.0,1.0,0.0,3.0,0.0,2.0,1.0,1.0,1.0,0.0,0.0,203040.0,,,,,Yes,Yes,Yes,No,No,No,3,Medium Risk
+CUST0371,Customer 0371,Healthcare,Medium,South India,Prospect,Inactive,2023-05-24,,,,,,,1.0,1.0,0.0,1.0,0.0,0.0,0.0,,,,,,3.0,0.0,3.0,1.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0372,Customer 0372,Information Technology,Large,West India,Customer,Inactive,2026-03-24,1.0,0.0,133610.0,12.0,29.08,1.0,2.0,0.0,1.0,5.0,1.0,0.0,4.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0373,Customer 0373,Retail,Large,East India,Customer,Inactive,2025-08-31,1.0,0.0,12482.0,12.0,0.0,12.0,4.0,0.0,3.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,12482.0,,,,,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0374,Customer 0374,Education,Medium,North India,Customer,Inactive,2023-09-21,1.0,0.0,26237.0,12.0,0.0,12.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,26237.0,1.0,1.0,0.0,1.0,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0375,Customer 0375,Finance,Enterprise,International,Prospect,Active,2025-08-01,1.0,1.0,28518.0,12.0,37.92,0.0,2.0,0.0,2.0,4.0,1.0,3.0,0.0,1.0,0.0,1.0,0.0,28518.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0376,Customer 0376,Retail,Large,Central India,Customer,Active,2022-10-01,2.0,1.0,145580.0,24.0,4.5,18.0,5.0,2.0,3.0,2.0,0.0,1.0,0.0,2.0,1.0,1.0,0.0,145580.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0377,Customer 0377,Logistics,Medium,West India,Prospect,Inactive,2025-12-08,,,,,,,1.0,0.0,0.0,3.0,1.0,2.0,0.0,,,,,,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0378,Customer 0378,Professional Services,Enterprise,Central India,Customer,Active,2025-10-25,1.0,0.0,40818.0,12.0,4.75,10.0,2.0,0.0,0.0,2.0,0.0,1.0,1.0,,,,,,1.0,1.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0379,Customer 0379,Real Estate,Small,Central India,Prospect,Inactive,2022-06-09,3.0,0.0,498698.0,36.0,6.36,25.0,2.0,0.0,0.0,2.0,0.0,1.0,1.0,3.0,3.0,0.0,0.0,498698.0,1.0,1.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0380,Customer 0380,Real Estate,Small,North India,Customer,Active,2022-12-03,,,,,,,,,,3.0,1.0,1.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0381,Customer 0381,Education,Enterprise,North India,Customer,Inactive,2022-07-06,,,,,,,2.0,0.0,1.0,4.0,1.0,1.0,1.0,,,,,,1.0,1.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0382,Customer 0382,Professional Services,Enterprise,North India,Prospect,Active,2024-11-17,1.0,0.0,17501.0,12.0,9.08,0.0,4.0,0.0,1.0,2.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,17501.0,1.0,0.0,1.0,0.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0383,Customer 0383,Telecommunications,Enterprise,Central India,Customer,Inactive,2025-10-09,,,,,,,1.0,0.0,0.0,5.0,2.0,1.0,1.0,,,,,,1.0,1.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0384,Customer 0384,Retail,Small,West India,Prospect,Active,2026-03-08,,,,,,,1.0,1.0,0.0,2.0,1.0,1.0,0.0,,,,,,2.0,0.0,0.0,1.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0385,Customer 0385,Manufacturing,Small,North India,Prospect,Inactive,2025-12-05,1.0,0.0,81552.0,12.0,11.08,3.0,2.0,1.0,1.0,3.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,81552.0,1.0,0.0,0.0,1.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0386,Customer 0386,Healthcare,Small,North India,Prospect,Active,2023-08-11,1.0,1.0,65538.0,12.0,45.08,0.0,1.0,0.0,0.0,2.0,0.0,1.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0387,Customer 0387,Telecommunications,Medium,South India,Prospect,Inactive,2024-02-23,,,,,,,2.0,0.0,0.0,1.0,0.0,0.0,0.0,,,,,,1.0,0.0,0.0,0.0,No,No,No,No,No,No,0,Low Risk
+CUST0388,Customer 0388,Logistics,Enterprise,West India,Customer,Active,2025-08-31,,,,,,,4.0,0.0,0.0,4.0,1.0,1.0,2.0,,,,,,2.0,1.0,1.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0389,Customer 0389,Education,Small,South India,Prospect,Active,2026-01-30,1.0,0.0,268971.0,12.0,0.0,12.0,5.0,1.0,0.0,4.0,1.0,2.0,0.0,1.0,1.0,0.0,0.0,268971.0,,,,,Yes,Yes,Yes,No,No,No,3,Medium Risk
+CUST0390,Customer 0390,Manufacturing,Small,North India,Prospect,Inactive,2025-10-11,1.0,0.0,60211.0,12.0,0.0,12.0,3.0,0.0,2.0,3.0,0.0,1.0,1.0,1.0,0.0,0.0,1.0,60211.0,2.0,1.0,1.0,0.0,Yes,No,Yes,No,Yes,Yes,4,High Risk
+CUST0391,Customer 0391,Professional Services,Enterprise,Central India,Prospect,Active,2023-05-22,3.0,1.0,230745.0,36.0,4.81,25.0,2.0,1.0,1.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,0.0,181309.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0392,Customer 0392,Logistics,Large,South India,Prospect,Active,2026-11-28,1.0,0.0,18646.0,12.0,11.58,8.0,2.0,0.0,1.0,3.0,1.0,0.0,1.0,1.0,1.0,0.0,0.0,18646.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0393,Customer 0393,Healthcare,Small,International,Prospect,Active,2023-05-08,3.0,2.0,723642.0,36.0,19.75,18.0,6.0,1.0,2.0,4.0,1.0,1.0,2.0,1.0,0.0,1.0,0.0,184567.0,1.0,0.0,1.0,1.0,No,Yes,Yes,Yes,No,Yes,4,High Risk
+CUST0394,Customer 0394,Manufacturing,Small,North India,Customer,Inactive,2025-05-09,,,,,,,1.0,1.0,1.0,3.0,0.0,1.0,1.0,,,,,,1.0,1.0,0.0,0.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0395,Customer 0395,Information Technology,Medium,International,Customer,Inactive,2024-06-17,2.0,0.0,75465.0,24.0,0.0,24.0,,,,3.0,3.0,0.0,0.0,2.0,1.0,0.0,1.0,75465.0,,,,,Yes,No,No,No,Yes,No,2,Medium Risk
+CUST0396,Customer 0396,Manufacturing,Medium,North India,Customer,Inactive,2023-04-25,1.0,1.0,19484.0,12.0,3.67,10.0,4.0,1.0,1.0,4.0,1.0,1.0,2.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0397,Customer 0397,Real Estate,Large,Central India,Prospect,Active,2023-09-11,2.0,1.0,66255.0,24.0,11.62,9.0,3.0,1.0,0.0,5.0,0.0,2.0,2.0,1.0,0.0,1.0,0.0,47519.0,2.0,1.0,1.0,2.0,No,Yes,Yes,Yes,No,Yes,4,High Risk
+CUST0398,Customer 0398,Finance,Medium,West India,Prospect,Inactive,2022-05-05,1.0,1.0,43374.0,12.0,4.0,11.0,5.0,1.0,3.0,4.0,1.0,2.0,1.0,1.0,0.0,1.0,0.0,43374.0,2.0,0.0,2.0,1.0,No,Yes,Yes,Yes,No,Yes,4,High Risk
+CUST0399,Customer 0399,Professional Services,Medium,International,Prospect,Inactive,2022-04-07,1.0,0.0,82100.0,12.0,3.08,10.0,1.0,1.0,0.0,7.0,1.0,4.0,2.0,1.0,0.0,0.0,1.0,82100.0,1.0,0.0,0.0,0.0,No,Yes,Yes,No,Yes,No,3,Medium Risk
+CUST0400,Customer 0400,Education,Enterprise,Central India,Prospect,Inactive,2024-04-16,1.0,1.0,63131.0,12.0,32.17,4.0,1.0,1.0,1.0,6.0,3.0,0.0,3.0,1.0,0.0,1.0,0.0,63131.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0401,Customer 0401,Finance,Large,West India,Customer,Inactive,2023-05-09,1.0,0.0,133274.0,12.0,0.0,12.0,4.0,0.0,4.0,1.0,1.0,0.0,0.0,,,,,,,,,,Yes,No,No,No,No,No,1,Low Risk
+CUST0402,Customer 0402,Manufacturing,Large,International,Customer,Inactive,2022-04-29,,,,,,,1.0,0.0,0.0,2.0,1.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0403,Customer 0403,Professional Services,Enterprise,West India,Customer,Inactive,2023-05-13,1.0,0.0,24596.0,12.0,0.0,12.0,1.0,0.0,0.0,2.0,2.0,0.0,0.0,1.0,1.0,0.0,0.0,24596.0,1.0,1.0,0.0,0.0,Yes,No,No,No,No,No,1,Low Risk
+CUST0404,Customer 0404,Retail,Medium,East India,Customer,Inactive,2026-10-01,2.0,1.0,127942.0,24.0,9.88,18.0,4.0,0.0,1.0,1.0,1.0,0.0,0.0,2.0,1.0,1.0,0.0,127942.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0405,Customer 0405,Education,Small,Central India,Customer,Active,2023-07-04,1.0,0.0,12200.0,12.0,7.75,3.0,3.0,0.0,0.0,2.0,0.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0406,Customer 0406,Telecommunications,Small,North India,Customer,Active,2024-09-08,2.0,1.0,91453.0,24.0,15.83,3.0,1.0,0.0,1.0,5.0,0.0,2.0,0.0,2.0,0.0,1.0,1.0,91453.0,1.0,0.0,1.0,1.0,No,No,Yes,Yes,Yes,Yes,4,High Risk
+CUST0407,Customer 0407,Manufacturing,Large,East India,Customer,Active,2023-01-25,1.0,0.0,19283.0,12.0,0.0,12.0,1.0,0.0,0.0,,,,,1.0,0.0,0.0,1.0,19283.0,1.0,1.0,0.0,0.0,Yes,No,No,No,Yes,No,2,Medium Risk
+CUST0408,Customer 0408,Healthcare,Enterprise,South India,Customer,Inactive,2023-05-06,1.0,1.0,178133.0,12.0,8.83,7.0,2.0,0.0,1.0,4.0,0.0,1.0,2.0,,,,,,2.0,2.0,0.0,1.0,No,No,Yes,No,No,No,1,Low Risk
+CUST0409,Customer 0409,Professional Services,Large,East India,Prospect,Inactive,2024-12-28,1.0,1.0,70750.0,12.0,1.75,10.0,4.0,1.0,1.0,3.0,0.0,0.0,2.0,1.0,0.0,1.0,0.0,70750.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0410,Customer 0410,Education,Large,East India,Prospect,Inactive,2024-08-12,3.0,0.0,103282.0,36.0,0.0,36.0,2.0,0.0,1.0,6.0,0.0,3.0,2.0,2.0,2.0,0.0,0.0,58598.0,1.0,0.0,1.0,0.0,Yes,No,Yes,No,No,Yes,3,Medium Risk
+CUST0411,Customer 0411,Healthcare,Enterprise,East India,Customer,Inactive,2023-10-03,1.0,0.0,74444.0,12.0,0.0,12.0,2.0,0.0,0.0,2.0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,74444.0,,,,,Yes,No,No,No,No,No,1,Low Risk
+CUST0412,Customer 0412,Telecommunications,Small,Central India,Customer,Active,2022-02-03,,,,,,,6.0,1.0,4.0,4.0,0.0,1.0,1.0,,,,,,2.0,0.0,2.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0413,Customer 0413,Retail,Enterprise,East India,Customer,Active,2023-11-07,2.0,1.0,344657.0,24.0,11.12,20.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,280883.0,1.0,0.0,0.0,0.0,No,No,No,No,No,No,0,Low Risk
+CUST0414,Customer 0414,Manufacturing,Enterprise,Central India,Customer,Inactive,2025-02-01,,,,,,,1.0,0.0,0.0,2.0,0.0,0.0,1.0,,,,,,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0415,Customer 0415,Education,Large,West India,Prospect,Inactive,2022-12-11,,,,,,,,,,1.0,1.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0416,Customer 0416,Education,Medium,South India,Prospect,Active,2025-01-15,,,,,,,,,,2.0,1.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0417,Customer 0417,Information Technology,Small,North India,Customer,Active,2024-04-24,1.0,0.0,109609.0,12.0,3.83,8.0,2.0,0.0,0.0,5.0,2.0,0.0,1.0,1.0,1.0,0.0,0.0,109609.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0418,Customer 0418,Finance,Medium,North India,Customer,Active,2023-03-24,2.0,1.0,209181.0,24.0,20.88,3.0,6.0,1.0,3.0,2.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,193009.0,,,,,No,Yes,No,Yes,No,No,2,Medium Risk
+CUST0419,Customer 0419,Professional Services,Enterprise,East India,Customer,Inactive,2025-09-12,3.0,2.0,99178.0,36.0,10.25,15.0,3.0,1.0,2.0,4.0,1.0,1.0,2.0,1.0,0.0,1.0,0.0,27259.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0420,Customer 0420,Logistics,Small,North India,Prospect,Active,2022-02-04,3.0,1.0,102657.0,36.0,20.92,13.0,4.0,1.0,1.0,6.0,1.0,2.0,2.0,3.0,2.0,1.0,0.0,102657.0,3.0,2.0,0.0,1.0,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0421,Customer 0421,Professional Services,Large,Central India,Prospect,Active,2024-10-25,,,,,,,1.0,1.0,0.0,5.0,2.0,0.0,1.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0422,Customer 0422,Telecommunications,Medium,North India,Customer,Active,2023-05-09,3.0,1.0,447296.0,36.0,10.53,20.0,1.0,0.0,0.0,2.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,74163.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0423,Customer 0423,Manufacturing,Large,East India,Prospect,Inactive,2022-06-11,,,,,,,1.0,1.0,1.0,1.0,0.0,0.0,0.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0424,Customer 0424,Education,Enterprise,West India,Customer,Active,2023-09-07,,,,,,,1.0,0.0,0.0,2.0,0.0,1.0,1.0,,,,,,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0425,Customer 0425,Healthcare,Small,North India,Prospect,Inactive,2024-02-12,2.0,2.0,73173.0,24.0,21.25,8.0,3.0,1.0,2.0,,,,,2.0,0.0,2.0,0.0,73173.0,1.0,0.0,1.0,0.0,No,Yes,No,Yes,No,Yes,3,Medium Risk
+CUST0426,Customer 0426,Professional Services,Enterprise,North India,Customer,Active,2022-06-19,,,,,,,1.0,0.0,0.0,4.0,0.0,2.0,2.0,,,,,,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0427,Customer 0427,Logistics,Enterprise,International,Prospect,Active,2024-12-17,1.0,0.0,88248.0,12.0,47.33,0.0,2.0,0.0,1.0,3.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,88248.0,2.0,0.0,2.0,1.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0428,Customer 0428,Information Technology,Medium,South India,Prospect,Inactive,2022-04-06,,,,,,,3.0,1.0,1.0,3.0,0.0,1.0,0.0,,,,,,1.0,1.0,0.0,1.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0429,Customer 0429,Healthcare,Large,Central India,Customer,Active,2026-10-08,4.0,1.0,397944.0,48.0,6.27,37.0,1.0,0.0,0.0,4.0,1.0,2.0,0.0,3.0,2.0,1.0,0.0,313698.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0430,Customer 0430,Education,Small,South India,Customer,Inactive,2022-06-07,1.0,0.0,112853.0,12.0,0.0,12.0,1.0,1.0,1.0,2.0,0.0,0.0,0.0,,,,,,1.0,0.0,1.0,1.0,Yes,Yes,No,No,No,Yes,3,Medium Risk
+CUST0431,Customer 0431,Retail,Medium,Central India,Customer,Inactive,2025-10-18,,,,,,,1.0,0.0,0.0,2.0,1.0,1.0,0.0,,,,,,2.0,1.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0432,Customer 0432,Professional Services,Large,West India,Customer,Active,2024-10-22,,,,,,,1.0,0.0,1.0,1.0,0.0,1.0,0.0,,,,,,2.0,1.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0433,Customer 0433,Education,Small,North India,Prospect,Active,2026-09-14,1.0,0.0,23756.0,12.0,3.33,8.0,5.0,0.0,3.0,2.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,23756.0,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0434,Customer 0434,Healthcare,Large,Central India,Prospect,Inactive,2022-03-02,,,,,,,,,,4.0,2.0,2.0,0.0,,,,,,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0435,Customer 0435,Retail,Enterprise,West India,Customer,Inactive,2025-02-06,,,,,,,,,,1.0,0.0,0.0,0.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0436,Customer 0436,Telecommunications,Enterprise,South India,Prospect,Active,2026-05-01,1.0,0.0,157878.0,12.0,0.0,12.0,3.0,2.0,3.0,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,157878.0,1.0,0.0,1.0,1.0,Yes,Yes,No,No,No,Yes,3,Medium Risk
+CUST0437,Customer 0437,Real Estate,Large,South India,Customer,Active,2023-07-03,4.0,0.0,226266.0,48.0,6.08,37.0,,,,1.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,16839.0,,,,,No,No,Yes,No,Yes,No,2,Medium Risk
+CUST0438,Customer 0438,Finance,Enterprise,International,Customer,Inactive,2023-10-11,4.0,1.0,110712.0,48.0,8.58,29.0,4.0,0.0,1.0,1.0,0.0,1.0,0.0,3.0,1.0,1.0,1.0,96089.0,,,,,No,No,Yes,Yes,Yes,No,3,Medium Risk
+CUST0439,Customer 0439,Education,Small,North India,Customer,Inactive,2024-06-29,,,,,,,2.0,0.0,0.0,4.0,2.0,0.0,2.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0440,Customer 0440,Education,Large,North India,Customer,Active,2023-01-19,1.0,0.0,26018.0,12.0,20.67,5.0,2.0,1.0,2.0,5.0,2.0,0.0,2.0,1.0,1.0,0.0,0.0,26018.0,2.0,1.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0441,Customer 0441,Telecommunications,Enterprise,Central India,Prospect,Active,2022-02-23,,,,,,,1.0,0.0,0.0,2.0,1.0,0.0,1.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0442,Customer 0442,Healthcare,Large,Central India,Customer,Inactive,2026-11-04,,,,,,,2.0,0.0,1.0,1.0,0.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0443,Customer 0443,Telecommunications,Small,East India,Prospect,Inactive,2026-05-15,2.0,1.0,337112.0,24.0,5.04,12.0,1.0,0.0,1.0,8.0,0.0,4.0,1.0,1.0,0.0,1.0,0.0,283320.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0444,Customer 0444,Healthcare,Medium,Central India,Customer,Inactive,2022-12-14,1.0,1.0,22424.0,12.0,19.67,0.0,3.0,1.0,1.0,3.0,0.0,1.0,2.0,,,,,,1.0,0.0,1.0,1.0,No,Yes,Yes,No,No,Yes,3,Medium Risk
+CUST0445,Customer 0445,Finance,Large,East India,Prospect,Inactive,2022-10-26,,,,,,,2.0,0.0,0.0,1.0,0.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0446,Customer 0446,Healthcare,Medium,West India,Prospect,Inactive,2023-09-06,,,,,,,1.0,0.0,0.0,3.0,0.0,1.0,1.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0447,Customer 0447,Logistics,Small,East India,Prospect,Active,2026-01-16,1.0,0.0,118807.0,12.0,0.0,12.0,,,,3.0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,118807.0,1.0,1.0,0.0,1.0,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0448,Customer 0448,Logistics,Medium,West India,Customer,Active,2023-09-16,2.0,1.0,77474.0,24.0,27.21,12.0,5.0,1.0,2.0,2.0,0.0,1.0,1.0,2.0,0.0,1.0,1.0,77474.0,1.0,1.0,0.0,1.0,No,Yes,Yes,Yes,Yes,No,4,High Risk
+CUST0449,Customer 0449,Information Technology,Enterprise,East India,Prospect,Inactive,2024-06-20,,,,,,,1.0,0.0,0.0,,,,,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0450,Customer 0450,Education,Enterprise,International,Customer,Inactive,2023-10-19,2.0,1.0,252144.0,24.0,23.5,12.0,3.0,1.0,2.0,3.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,61136.0,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0451,Customer 0451,Real Estate,Medium,West India,Prospect,Active,2024-03-26,2.0,1.0,104479.0,24.0,11.46,12.0,2.0,1.0,0.0,3.0,0.0,2.0,0.0,1.0,0.0,1.0,0.0,78912.0,1.0,0.0,1.0,1.0,No,Yes,Yes,Yes,No,Yes,4,High Risk
+CUST0452,Customer 0452,Education,Large,International,Prospect,Active,2023-10-30,3.0,1.0,422713.0,36.0,14.17,22.0,2.0,0.0,2.0,,,,,2.0,0.0,1.0,1.0,188723.0,1.0,1.0,0.0,1.0,No,No,No,Yes,Yes,No,2,Medium Risk
+CUST0453,Customer 0453,Telecommunications,Large,West India,Prospect,Active,2025-02-28,3.0,3.0,121991.0,36.0,19.03,6.0,4.0,1.0,0.0,3.0,0.0,2.0,1.0,1.0,0.0,1.0,0.0,28537.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0454,Customer 0454,Manufacturing,Medium,International,Customer,Inactive,2025-12-21,2.0,0.0,360500.0,24.0,7.21,15.0,2.0,0.0,0.0,1.0,0.0,0.0,0.0,2.0,2.0,0.0,0.0,360500.0,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0455,Customer 0455,Manufacturing,Enterprise,East India,Customer,Inactive,2025-10-10,3.0,0.0,306173.0,36.0,21.81,16.0,3.0,1.0,1.0,1.0,0.0,0.0,0.0,2.0,1.0,0.0,1.0,281709.0,1.0,0.0,1.0,0.0,No,Yes,No,No,Yes,Yes,3,Medium Risk
+CUST0456,Customer 0456,Logistics,Medium,International,Prospect,Active,2023-06-02,,,,,,,1.0,0.0,1.0,1.0,0.0,0.0,0.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0457,Customer 0457,Finance,Enterprise,West India,Customer,Inactive,2025-05-09,1.0,0.0,221818.0,12.0,0.0,12.0,1.0,1.0,1.0,3.0,2.0,0.0,0.0,,,,,,,,,,Yes,Yes,No,No,No,No,2,Medium Risk
+CUST0458,Customer 0458,Logistics,Enterprise,Central India,Prospect,Active,2026-06-08,2.0,1.0,314612.0,24.0,17.58,12.0,,,,7.0,1.0,1.0,0.0,2.0,1.0,1.0,0.0,314612.0,1.0,1.0,0.0,0.0,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0459,Customer 0459,Education,Small,North India,Customer,Inactive,2022-12-07,1.0,1.0,27941.0,12.0,2.92,11.0,2.0,2.0,2.0,3.0,1.0,1.0,0.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0460,Customer 0460,Real Estate,Small,Central India,Prospect,Inactive,2026-06-19,2.0,0.0,140658.0,24.0,15.12,14.0,2.0,0.0,1.0,2.0,2.0,0.0,0.0,1.0,1.0,0.0,0.0,125154.0,1.0,0.0,1.0,0.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0461,Customer 0461,Telecommunications,Small,North India,Customer,Inactive,2023-03-31,2.0,1.0,298946.0,24.0,8.21,12.0,,,,3.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,282361.0,3.0,2.0,0.0,2.0,No,No,No,No,No,No,0,Low Risk
+CUST0462,Customer 0462,Professional Services,Medium,West India,Prospect,Inactive,2024-08-06,,,,,,,2.0,1.0,2.0,3.0,2.0,0.0,1.0,,,,,,1.0,0.0,1.0,0.0,No,Yes,No,No,No,Yes,2,Medium Risk
+CUST0463,Customer 0463,Real Estate,Medium,East India,Customer,Inactive,2022-08-03,,,,,,,3.0,1.0,2.0,5.0,0.0,1.0,4.0,,,,,,1.0,1.0,0.0,0.0,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0464,Customer 0464,Retail,Enterprise,North India,Customer,Active,2023-12-15,,,,,,,4.0,0.0,4.0,,,,,,,,,,1.0,1.0,0.0,1.0,No,No,No,No,No,No,0,Low Risk
+CUST0465,Customer 0465,Retail,Large,West India,Customer,Inactive,2023-12-15,,,,,,,1.0,0.0,1.0,3.0,0.0,2.0,0.0,,,,,,2.0,0.0,1.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0466,Customer 0466,Logistics,Small,West India,Prospect,Inactive,2022-05-18,,,,,,,3.0,0.0,2.0,2.0,0.0,0.0,1.0,,,,,,1.0,0.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0467,Customer 0467,Retail,Small,International,Customer,Active,2026-10-06,2.0,0.0,265179.0,24.0,3.29,18.0,1.0,0.0,1.0,4.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,19332.0,,,,,No,No,No,No,Yes,No,1,Low Risk
+CUST0468,Customer 0468,Education,Small,International,Customer,Active,2024-11-22,4.0,2.0,370337.0,48.0,21.1,16.0,,,,5.0,1.0,0.0,3.0,3.0,1.0,2.0,0.0,246931.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0469,Customer 0469,Finance,Medium,East India,Prospect,Inactive,2023-04-20,1.0,0.0,245103.0,12.0,4.25,10.0,2.0,0.0,1.0,2.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,245103.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0470,Customer 0470,Telecommunications,Medium,South India,Prospect,Inactive,2022-03-01,2.0,0.0,44563.0,24.0,0.0,24.0,1.0,0.0,0.0,3.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,18033.0,1.0,1.0,0.0,1.0,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0471,Customer 0471,Real Estate,Medium,West India,Prospect,Inactive,2022-01-10,2.0,0.0,127151.0,24.0,9.88,16.0,3.0,0.0,2.0,3.0,0.0,1.0,1.0,2.0,2.0,0.0,0.0,127151.0,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0472,Customer 0472,Manufacturing,Medium,East India,Customer,Active,2026-06-26,2.0,1.0,249427.0,24.0,6.67,17.0,3.0,1.0,2.0,4.0,0.0,2.0,1.0,1.0,0.0,1.0,0.0,230071.0,,,,,No,Yes,Yes,Yes,No,No,3,Medium Risk
+CUST0473,Customer 0473,Professional Services,Medium,East India,Prospect,Active,2024-07-26,1.0,1.0,21340.0,12.0,14.33,8.0,2.0,0.0,0.0,5.0,4.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0474,Customer 0474,Healthcare,Large,International,Prospect,Inactive,2025-05-07,2.0,0.0,239779.0,24.0,11.29,14.0,2.0,0.0,1.0,3.0,0.0,1.0,1.0,1.0,1.0,0.0,0.0,227155.0,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0475,Customer 0475,Telecommunications,Enterprise,Central India,Customer,Inactive,2023-12-22,1.0,0.0,220683.0,12.0,0.0,12.0,,,,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,220683.0,,,,,Yes,No,Yes,No,No,No,2,Medium Risk
+CUST0476,Customer 0476,Logistics,Medium,International,Prospect,Active,2025-10-08,,,,,,,1.0,0.0,0.0,2.0,0.0,1.0,1.0,,,,,,1.0,0.0,1.0,1.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0477,Customer 0477,Finance,Large,North India,Customer,Inactive,2022-08-28,,,,,,,4.0,1.0,4.0,1.0,0.0,1.0,0.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0478,Customer 0478,Finance,Large,International,Customer,Inactive,2024-05-06,,,,,,,1.0,1.0,0.0,10.0,3.0,0.0,1.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0479,Customer 0479,Real Estate,Medium,Central India,Prospect,Inactive,2023-01-16,,,,,,,,,,1.0,0.0,1.0,0.0,,,,,,,,,,No,No,Yes,No,No,No,1,Low Risk
+CUST0480,Customer 0480,Logistics,Medium,Central India,Customer,Inactive,2023-08-15,,,,,,,1.0,0.0,0.0,1.0,0.0,0.0,0.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0481,Customer 0481,Finance,Medium,East India,Prospect,Active,2026-11-08,1.0,0.0,289941.0,12.0,0.0,12.0,1.0,0.0,1.0,5.0,1.0,0.0,2.0,1.0,1.0,0.0,0.0,289941.0,,,,,Yes,No,No,No,No,No,1,Low Risk
+CUST0482,Customer 0482,Education,Small,West India,Customer,Active,2026-07-28,1.0,1.0,83694.0,12.0,8.75,0.0,1.0,0.0,0.0,2.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,83694.0,,,,,No,No,No,Yes,No,No,1,Low Risk
+CUST0483,Customer 0483,Telecommunications,Enterprise,West India,Prospect,Inactive,2025-12-25,1.0,1.0,13015.0,12.0,22.83,4.0,4.0,0.0,3.0,3.0,0.0,0.0,2.0,,,,,,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0484,Customer 0484,Logistics,Enterprise,South India,Customer,Active,2026-06-18,1.0,1.0,23803.0,12.0,11.5,0.0,2.0,0.0,2.0,6.0,0.0,1.0,4.0,1.0,0.0,1.0,0.0,23803.0,1.0,1.0,0.0,0.0,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0485,Customer 0485,Manufacturing,Large,North India,Prospect,Active,2025-01-06,,,,,,,2.0,0.0,1.0,2.0,0.0,1.0,0.0,,,,,,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0486,Customer 0486,Retail,Medium,West India,Prospect,Active,2025-03-18,,,,,,,3.0,1.0,1.0,2.0,0.0,0.0,1.0,,,,,,1.0,0.0,0.0,0.0,No,Yes,No,No,No,No,1,Low Risk
+CUST0487,Customer 0487,Healthcare,Large,Central India,Prospect,Active,2026-04-06,2.0,0.0,91505.0,24.0,11.88,15.0,1.0,0.0,0.0,2.0,0.0,0.0,1.0,2.0,1.0,0.0,1.0,91505.0,3.0,2.0,1.0,3.0,No,No,No,No,Yes,Yes,2,Medium Risk
+CUST0488,Customer 0488,Logistics,Medium,West India,Customer,Active,2023-09-02,,,,,,,3.0,0.0,3.0,3.0,0.0,1.0,1.0,,,,,,1.0,0.0,1.0,0.0,No,No,Yes,No,No,Yes,2,Medium Risk
+CUST0489,Customer 0489,Information Technology,Enterprise,East India,Prospect,Active,2024-06-18,1.0,1.0,86693.0,12.0,52.75,0.0,2.0,0.0,1.0,3.0,2.0,1.0,0.0,1.0,0.0,1.0,0.0,86693.0,2.0,1.0,1.0,1.0,No,No,Yes,Yes,No,Yes,3,Medium Risk
+CUST0490,Customer 0490,Healthcare,Medium,South India,Prospect,Inactive,2022-12-06,2.0,0.0,394286.0,24.0,10.96,14.0,1.0,0.0,0.0,,,,,2.0,2.0,0.0,0.0,394286.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0491,Customer 0491,Real Estate,Medium,South India,Customer,Active,2025-03-13,,,,,,,2.0,0.0,2.0,2.0,1.0,0.0,0.0,,,,,,2.0,1.0,1.0,1.0,No,No,No,No,No,Yes,1,Low Risk
+CUST0492,Customer 0492,Education,Large,Central India,Customer,Inactive,2025-12-12,3.0,2.0,351557.0,36.0,9.47,16.0,4.0,1.0,1.0,2.0,0.0,0.0,1.0,,,,,,,,,,No,Yes,No,No,No,No,1,Low Risk
+CUST0493,Customer 0493,Retail,Large,Central India,Prospect,Active,2022-10-05,2.0,1.0,128510.0,24.0,3.92,19.0,5.0,0.0,3.0,4.0,2.0,0.0,0.0,1.0,1.0,0.0,0.0,84806.0,,,,,No,No,No,No,No,No,0,Low Risk
+CUST0494,Customer 0494,Telecommunications,Small,East India,Customer,Active,2023-05-27,5.0,1.0,820864.0,60.0,8.68,46.0,3.0,0.0,1.0,,,,,5.0,3.0,2.0,0.0,820864.0,2.0,1.0,1.0,0.0,No,No,No,Yes,No,Yes,2,Medium Risk
+CUST0495,Customer 0495,Finance,Large,South India,Prospect,Inactive,2022-10-19,1.0,0.0,52213.0,12.0,0.0,12.0,1.0,0.0,1.0,2.0,0.0,1.0,1.0,,,,,,2.0,1.0,1.0,1.0,Yes,No,Yes,No,No,Yes,3,Medium Risk
+CUST0496,Customer 0496,Real Estate,Large,International,Prospect,Inactive,2024-07-14,1.0,1.0,158520.0,12.0,10.92,6.0,3.0,0.0,2.0,4.0,0.0,2.0,1.0,1.0,0.0,1.0,0.0,158520.0,,,,,No,No,Yes,Yes,No,No,2,Medium Risk
+CUST0497,Customer 0497,Healthcare,Small,West India,Prospect,Inactive,2024-07-20,3.0,0.0,400551.0,36.0,11.67,13.0,1.0,0.0,1.0,2.0,0.0,1.0,1.0,2.0,1.0,0.0,1.0,337502.0,,,,,No,No,Yes,No,Yes,No,2,Medium Risk
+CUST0498,Customer 0498,Logistics,Large,Central India,Customer,Active,2026-02-05,1.0,0.0,45867.0,12.0,32.5,1.0,1.0,1.0,0.0,3.0,1.0,1.0,1.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0499,Customer 0499,Logistics,Large,North India,Prospect,Active,2024-05-29,,,,,,,5.0,1.0,3.0,2.0,0.0,2.0,0.0,,,,,,,,,,No,Yes,Yes,No,No,No,2,Medium Risk
+CUST0500,Customer 0500,Manufacturing,Enterprise,East India,Prospect,Inactive,2023-11-23,1.0,1.0,22396.0,12.0,33.75,0.0,,,,5.0,3.0,0.0,0.0,1.0,0.0,1.0,0.0,22396.0,,,,,No,No,No,Yes,No,No,1,Low Risk
